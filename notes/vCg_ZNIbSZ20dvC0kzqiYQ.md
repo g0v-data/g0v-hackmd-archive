@@ -221,6 +221,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 - 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 臺北市條通 濕地一樓的文宣品橋面
+- 待詢問 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
+- 待詢問公館誠品
 - 台北場所清單 https://storemap.puma.taipei/
 - 待詢問 永和小小書房
 - 待詢問 永和綠書店
