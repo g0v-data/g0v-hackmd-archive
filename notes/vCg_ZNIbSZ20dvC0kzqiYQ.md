@@ -224,6 +224,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 待詢問 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
 - 待詢問公館誠品
 - 台北場所清單 https://storemap.puma.taipei/
+- 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
 - 待詢問 永和小小書房
 - 待詢問 永和綠書店
     - 20251221 chewei 致贈給牯嶺街書香市集攤位_綠書店

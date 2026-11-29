@@ -2,7 +2,8 @@
 
 | Tag | 文章數 | 最新更新時間
 | --- | ------ | ------------
-| [未分類](tags/%E6%9C%AA%E5%88%86%E9%A1%9E.md) | 44023 | 2026-11-29T11:53:22+00:00 |
+| [未分類](tags/%E6%9C%AA%E5%88%86%E9%A1%9E.md) | 44024 | 2026-11-29T12:43:13+00:00 |
+| [詐騙](tags/%E8%A9%90%E9%A8%99.md) | 1 | 2026-11-29T12:12:06+00:00 |
 | [digital-resilience](tags/digital-resilience.md) | 57 | 2026-11-29T08:50:23+00:00 |
 | [ resilience](tags/%20resilience.md) | 19 | 2026-11-29T08:50:23+00:00 |
 | [ internet-shutdown](tags/%20internet-shutdown.md) | 18 | 2026-11-29T08:50:23+00:00 |
@@ -109,7 +110,6 @@
 | [ReSchool](tags/ReSchool.md) | 1 | 2026-07-27T01:21:35+00:00 |
 | [ Japan](tags/%20Japan.md) | 1 | 2026-07-26T10:06:41+00:00 |
 | [child](tags/child.md) | 1 | 2026-07-23T07:41:15+00:00 |
-| [詐騙](tags/%E8%A9%90%E9%A8%99.md) | 1 | 2026-07-22T05:29:47+00:00 |
 | [privacy](tags/privacy.md) | 23 | 2026-07-16T12:34:03+00:00 |
 | [ new-safeID](tags/%20new-safeID.md) | 4 | 2026-07-16T12:34:03+00:00 |
 | [ administrative-appeal](tags/%20administrative-appeal.md) | 4 | 2026-07-16T12:34:03+00:00 |

@@ -65,6 +65,8 @@ https://ec.ltn.com.tw/article/breakingnews/4900354
 - 【移？老娘開新房第4季第3集｜讓移工變成打擊詐騙的好幫手】
     - https://www.facebook.com/tasat2003/posts/pfbid0qTisgCuwKozhjEGSTpuRfjPWa6r2gLen1DecANFVwmi8iKN5wgHXQPGNYvZLLtn4l
 - 悠遊卡 https://www.facebook.com/share/p/1Adtg5Wbd9/
+
+
 ### 通報
 
 - 數發部《網路詐騙通報查詢網》App 
@@ -89,6 +91,10 @@ https://photos.app.goo.gl/8LyqssznnaxWsV2S8
 - 2025 年北投社區大學課程，蠻有巧思結合生活場域與詐騙議題面向，參訪地方廣播電台認識電台詐騙、走訪臺灣銀行認識金融詐騙、走訪西門町認識援交詐騙、參觀司法院認識司法程序、走訪媽媽嘴咖啡店了解犯罪事件現場、走訪高齡社區認識高齡者的生活世界與受騙風險、走訪農禪寺洗滌身心靈
     - https://bt.btcc.org.tw/course/m_course_detail.php?u=e07961ce10eb5fbc0bf22c7d05d218dc&fbclid=IwZXh0bgNhZW0CMTAAAR1OLlmjgYsEFuK-oS3wNTA1vBPVD2nRTHmcvwmhhsFWX7x2B0NsQu7fxRE_aem_03ARkAobHWDLz6XCTsMy0A
 
+### 車手剋星
+
+https://www.facebook.com/share/p/1CeM4cf86u/
+
 ### 詐騙包裹退費教學
 - 「詐騙包裹退費自救聯盟」退費教學 https://www.facebook.com/share/p/EMchXKigV3jGpFv3/
 - https://dlacp.gov.taipei/cp.aspx?n=2DE8CDCF6C2A7528
@@ -101,6 +107,8 @@ https://photos.app.goo.gl/8LyqssznnaxWsV2S8
 - 幣安 2024 年反詐騙退款計畫年終報告
     - https://www.binance.com/zh-TC/blog/all/8565376682770785375
 - 玄米>「虛擬資產反洗錢協會」這個組織，他們在去年底也有為警政單位教授「幣流分析」的課程
+- 加密貨幣遭駭，進行凍結流程
+https://www.facebook.com/share/1JWUYVi17w/
 
 ### 私密影像外流防止
 - 專題報導：青春煉獄：網路獵騙性私密影像事件簿
