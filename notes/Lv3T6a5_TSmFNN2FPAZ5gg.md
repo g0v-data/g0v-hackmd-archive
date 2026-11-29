@@ -1,11 +1,11 @@
 ---
 title: "Compte rendu des TP R5.ROM.11 : Automatisation et virtualisation des réseaux"
 ---
+# HOUNDEGLA Samson 
+**BUT3 RT IUT Châtellerault**
+## Compte rendu des TP1-5 R5.ROM.11 : Automatisation et virtualisation des réseaux
  
-# Compte rendu des TP R5.ROM.11 : Automatisation et virtualisation des réseaux
- 
-**Samson** · 26 novembre 2026
- 
+
 [TOC]
  
 ## Introduction
@@ -77,16 +77,16 @@ configure terminal
 - Le compte `root`, de privilège 15, dispose des droits nécessaires à l'automatisation.
 **Capture 0.1** : vérification du service SSH avec `show ip ssh`.
  
-**[IMAGE 1 : glisser ici le fichier 01-show-ip-ssh.jpg]**
- 
+ ![](https://g0v.hackmd.io/_uploads/ByekXcJckXe.jpg)
+
 **Mon constat :** SSH est activé en version 1.99. Le routeur accepte donc SSHv2 tout en restant compatible avec SSHv1 ; la commande `ip ssh version 2` permettrait de n'autoriser que SSHv2.
  
 Les méthodes d'authentification sont la clé publique, le clavier interactif et le mot de passe. Les chiffrements proposés sont de type AES (GCM et CTR), avec des codes d'authentification SHA-2. Le délai d'authentification est de 120 secondes, avec 3 essais. La clé RSA affichée porte le nom `TP-self-signed-133611044`.
  
 **Capture 0.1 bis** : état des interfaces avec `show ip interface brief`.
  
-**[IMAGE 2 : glisser ici le fichier 02-show-ip-int-brief.jpg]**
- 
+ ![](https://g0v.hackmd.io/_uploads/rJkScyqJXe.jpg)
+
 **Mon constat :** l'interface GigabitEthernet1 porte l'adresse 172.18.11.25, configurée manuellement (`manual`). Son état est `up/up` : elle est active et opérationnelle. La ligne `netconf-yang`, visible au-dessus à la fin de la configuration, montre que NETCONF est déjà activé en vue du TP4.
  
 **Capture 0.1 ter** : comptes locaux (secret haché masqué).
@@ -110,8 +110,8 @@ Ces commandes permettent de contrôler l'adresse de la VM et sa route par défau
  
 **Capture 0.2** : interface `ens18` et table de routage de DEVASC.
  
-**[IMAGE 3 : glisser ici le fichier 03-devasc-ip-a.png]**
- 
+ ![](https://g0v.hackmd.io/_uploads/H1SPckqJ7x.png)
+
 ```text
 2: ens18: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
     link/ether bc:24:11:ce:0f:13 brd ff:ff:ff:ff:ff:ff
@@ -181,8 +181,8 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 1/1/1 ms
  
 **Mon constat :** les cinq paquets reçoivent une réponse (100 %), avec un temps aller-retour de 1 ms. La capture suivante montre aussi une connexion SSH de DEVASC vers R1, puis un ping dans l'autre sens : 3 paquets envoyés, 3 reçus, aucune perte. La communication fonctionne donc dans les deux sens.
  
-**[IMAGE 4 : glisser ici le fichier 04-ssh-ping.png]**
- 
+ ![](https://g0v.hackmd.io/_uploads/B1Gq51qJ7e.png)
+
 ### 7. Vérification des outils
  
 ```bash
@@ -737,8 +737,8 @@ Content-Type: text/html
  
 **Capture 2.7** : page affichée par le navigateur de DEVASC à l'adresse `192.0.2.3:8081`.
  
-**[IMAGE 5 : glisser ici le fichier 05-apache-8081.png]**
- 
+ ![](https://g0v.hackmd.io/_uploads/S1l-sjy5yXl.png)
+
 **Mon constat :** le navigateur affiche la page par défaut d'Apache2 sous Ubuntu (« It works! ») sur le port 8081, ce qui confirme visuellement le résultat de `curl`. La mention « Not secure » est cohérente avec un accès en HTTP, sans chiffrement.
  
 ### Ce que ce TP m'a appris
@@ -1496,8 +1496,9 @@ Le message `end of file` indique que le routeur a atteint la fin du message sans
  
 **Capture 5.5** : PUT sur `interface=Loopback1`, réponse `201 Created`, puis vérification sur R1.
  
-**[IMAGE 6 : glisser ici le fichier 06-postman-put-201.png]**
- 
+
+ ![](https://g0v.hackmd.io/_uploads/H15q31cJme.png)
+
 ```text
 R1#show ip interface brief
 Interface              IP-Address      OK? Method Status                Protocol
@@ -1677,7 +1678,6 @@ La CLI est simple à prendre en main, mais ses sorties textuelles et sa gestion 
  
 | TP | Difficulté | Cause et résolution |
 | --- | --- | --- |
-| TP1 | Le playbook IPv6 indique encore `changed=1` quand je le relance. | Cause probable : la différence de casse des adresses. Non vérifiée par une correction. |
 | TP3 | pyang signale `ietf-yang-types` introuvable. | Dépendance absente du dossier ; l'arborescence s'affiche quand même. |
 | TP4 | `get_config` renvoie `unknown-element` sur la balise `filter`. | Espace de noms manquant ; filtre passé sous la forme `("subtree", ...)` et espace de noms ajouté à `config`. |
 | TP5 | La racine RESTCONF répond `access-denied`. | Authentification corrigée dans Postman. |
