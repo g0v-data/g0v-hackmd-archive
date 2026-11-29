@@ -1,0 +1,1 @@
+<a href="https://bet88.travel/" target="_blank" rel="noopener noreferrer">BET88</a> điểm đến lý tưởng cho fan bóng đá, cập nhật trực tiếp Ngoại Hạng Anh, La Liga, World Cup cùng tỷ số và diễn biến trận đấu nhanh chóng, mượt mà mọi lúc, mọi nơi!![](https://g0v.hackmd.io/_uploads/H1puttK1Ql.jpg)
