@@ -21,11 +21,12 @@ tags: jothon,
 
 - 縣府計劃處
 - 豐漁水產 https://www.facebook.com/AzureAlliance/posts/pfbid0y2Tu6zRUM6xcXKkYx6345b5iHPUaSs6xJhsei5W4XsfHJ2kvcd8RgM9A75edrHYml?locale=zh_TW
+- 微醺農場 https://www.facebook.com/share/1Cnof1PMsg/
 
 ### 活動場地蒐集筆記
 * 飛雀餐桌行動 https://maps.app.goo.gl/hGAyN7GqHKxYDuuF8 
     * 由雲林在地農業飲食工作者組成的社群，不定期會有飲食文化交流活動，他們之前也跟敏迪合作過敏迪小聚，對跨社群交流應該滿有經驗
-    * 背後的主事者是[御鼎興醬油](https://maps.app.goo.gl/KMpiTQ1aY4u28P2L7)的三代
+    * [御鼎興醬油](https://maps.app.goo.gl/KMpiTQ1aY4u28P2L7)
     * https://reurl.cc/O62ly3
 * 虎尾建國眷村 https://maps.app.goo.gl/CvB7RkdMwQp5ptrE8 
     * 裡面很多空間
