@@ -1,0 +1,1 @@
+Get the top news, scores, highlights and latest trending topics in FBS college football here at footballdaily.us
