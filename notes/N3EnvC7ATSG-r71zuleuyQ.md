@@ -34,172 +34,10 @@ https://linktr.ee/g0vjothon
 
 ## 近期活動 🔥 報名中 / 搶票中<br>Registration 🙂 Feel Free to Reserve Time to Attend
 
-### 2026.11 
-
-**注意這個月是投票月**
 
 ---
 
-11/02 AI Monday 線上活動
-- 時間：11/02 週一晚上 20:00-21:30
-- 線上會議網址與活動共筆：https://g0v.hackmd.io/@jothon/ai/
-- 講題一：抵禦資訊操弄的開源實踐：Cofacts 群眾查核平台的經驗與挑戰
-    - 講者：Billion 
-    - 講題簡介：在面對錯誤資訊之時，我們期望透過工具的開發，提供有意願的公民資料收集與效率的幫助。人機合作，群眾協作，讓協作者在自己習慣的空間創造社會影響力。Billion 在 2016 年共同發起 Cofacts 真的假的專案。她長期在婚姻平權、開放與自由的領域深耕多元的倡議與對話，比鄰也開發對抗不實訊息的培力課程。她專精公民科技與數位民主活動，曾獲選美國國務院專業人才交流計畫之學友與去中心化網路學友專案。
-- 講題二：From AI to Alliance 集眾之智，共創健康生活
-    - 講者：Ann, JC, Wei, YU
-    - 講題簡介：AI應用在醫療還沒起步就會遇到如何落地的挑戰。從合作的場域與醫療人員、繁瑣的法規與倫理試驗委員會、前端/後端/使用者經驗/和醫療機構介接，築起一層又一層的門檻。來聽聽過去這一年，甘蔗汁小隊是如何用低成本、佛系開拓出一個可行的路徑吧！
-- 講題三：一個人寫公民科技指引太累啦！把我跟 AI 寫作流程做成 Skill 的經驗分享
-    - 講者：Claire
-    - 講題簡介：一個人能整理的公民科技資源文章有限。因此我用 AI 加速寫作，並把整個流程封裝成一套可重複使用的開源 Skill，確保內容扎實、品質穩定。這場短講會分享我如何設計人機分工：讓 AI 處理耗時的整理，人專心把關核心重點。
-
-
----
-
-11/4 週三下午 ⚖️ 〈開源授權還重要嗎？從開源管理到 AI 合規開發工程〉
-- Lucien 現為群牧開源管理顧問有限公司負責人、OSLN.tw 台灣開源法律網絡共同創辦人，長期投入開源授權、智慧財產權與企業開源管理實務。這次將從 BSD、GPL 等不同開源授權出發，搭配 Wine、淨室開發工程（Clean-room Engineering）等實務概念，帶大家重新理解 #AICoding 時代的開源管理。成熟的開源專案，長期以來就是許多企業共同開發產品的重要基礎。在 AI 時代，企業更可以思考如何善用這些共同累積的成果，把開發資源投入更有價值的地方，同時逐步建立適合自身團隊的 #AI合規開發工程。AI 可以幫助我們改變開發方式；開源則讓企業不必每一次都從零開始。
-- 📅 2026.11.04（三）14:00–17:00｜13:30 開始進場
-- 📍 大港創艦 MEGABAY 新創基地－飛行甲板，高雄市苓雅區自強三路 3 號 19 樓（85 大樓）
-- 🔗 立即報名｜https://s.moda.gov.tw/XHLFJbiJkJJw
-
----
-
-11/06 週五【第10屆《科技發展與法律規範學術研討會》形構數位自我：資料、資本與正義】
-- 時間：2026年11月6日（五）
-- 地點：中央研究院人文社會科學館北棟三樓第一會議室
-- 詳細資訊：https://www.facebook.com/story.php?story_fbid=pfbid0v1gXdKmCHWaTt7UpQCSQ4TFEjBaMsZcTsjWUFtYPWq3yAwp9AmwMSGEhs3ubrdWKl&id=100063789742948&mibextid=NOb6eG
-- 議程講題轉貼：
-    - Sociological Critique of Generative AI 生成式 AI 的社會學批判
-    - Foundation Models, Sovereign Power, Law, and the Struggle for Dominance in Universal Infrastructure 基礎模型的權力分析：主權權力、法律與基礎設施的主導權爭奪
-    - Collective Data Bias: An Ontology through the Lens of Social Network 集體資料偏誤：透過社會網絡視角解析的本體
-    - How Biased AI Vaccine Information Deepens Health Inequity Across Communities of Unequal Trust 帶立場偏向的大型語言模型疫苗資訊如何在低信任社群加深健康不平等
-    - Industry-led Crawler Regulation  and the Threat to the Open Web 產業主導的爬蟲規範與開放網路的危機
-    - Voice Cloning and the Bounded Fluidity of Vocal Data: Toward a Relational Governance AI 聲音複製：聲音資料之有界性流動及關係性治理之初探
-    - Data Governance of Digital Advertising-Driven Business Models: Starting from the EU Meta ‘Pay or Consent’ Case 數位廣告驅動商業模式之資料治理：從歐盟臉書「付費或同意」案出發
-    - Ambient intelligence and regulation: some legal metamorphoses through the lens of two dichotomies 情境智能與規範體制：兩組對立視角下之若干法律蛻變
-
-
---- 
-
-2026/11/08 Sun. g0v 第柒拾伍次投出未來黑客松 G0Vote Hackath75n
-- 活動時間 Time：2026/11/08 週日 Sun. 10:30-17:30
-- 活動地點 Location：g0v 台北社群空間 / 台北市中正區重慶南路三段2號 g0v Community Hub, Taipei   / No. 2, Section 3, Chongqing South Road, Zhongzheng District, Taipei City
-- 活動流程 Event Schedule
-    - 10:20-10:30 報到 Check-in
-    - 10:30-11:00 活動開場，公民科技資料庫介紹 Opening & Civic Tech Database Introduction
-    - 11:00-12:00 提案時間，每個提案 3 分鐘 Project Pitching (3 mins per pitch)
-    - 12:00 午餐 Lunch
-    - 14:00-14:40 短講時間，每個短講 8 分鐘 Talks (8 mins per talk)
-    - 16:30-17:30 成果報告，每個報告 5 分鐘 Project Wrap-up (5 mins per presentation)
-    - 17:30 活動結束 Event Ends
-    - 17:30-20:30 場地開放自由使用 Venue Open for Free Networking / Hacking
-- 活動共筆與報名網址 Registration：https://g0v.hackmd.io/@jothon/g0v-hackath75n/
-- Live stream on YouTube 活動直播 https://www.youtube.com/@g0vTW/
-- g0v Slack Chat Room 文字聊天頻道 https://g0v.hackmd.io/@jothon/joing0vslack
-
-
----
-
-11/09 OpenStreetMap x Wikidata 月聚會 #94
-- 時間：2026-11-09 (一) 19:30-21:30
-- 地點：請特別注意！摩茲工寮已經搬遷到臺北市中正區重慶南路一段 99 號 11 樓 1105 室(鄰近二二八和平公園)
-- 免報名、自由入場
-
----
-
-11/12 週四晚上 F4: functional thursday 社群活動 ▶︎主題：Functional Programming 在 Patch Theory 中的應用
-- Version control systems，例如 Git，是開發過程中不可或缺的工具。在多人協作的過程中，merge conflict 總是難以避免。有沒有其他方式能讓我們更好的合併 branches，更準確地辨識變更之間的衝突？這次分享想從常見的 version control systems 出發，探討 diff 用於 merge 上的限制。接著進一步介紹 patch theory 的概念，以及 Darcs 是怎麼利用它來管理變更，functional programming 又是怎麼協助我們的。
-- ▶︎分享者：葉宥均，交大資工大三的學生，正在接觸 patch theory。
-- 地點：g0v 台北社群空間
-- 地址: 台北市中正區重慶南路三段2號2樓202室
-- https://luma.com/u8yi2zy4
-- https://www.facebook.com/groups/functioanl.thursday/
-
----
-
-11/12 週四晚上 g0v 國會松｜報導者如何從開放資料追出深度報導？——從揭露政商關係到監督民代問政
-- 政治獻金、政府標案、議會提案與立委發言這些資訊都已經公開了，可是散落在不同資料庫中，我們該如何串連成值得追查的新聞線索呢？《報導者》最新推出的2026地方大選專題中，數據記者運用 #AI 整理政治獻金、政府標案與企業關係等資料，透過跨資料庫交叉比對，追查地方政治派系與企業之間的關係。這次 g0v 國會松與《報導者》合作，邀請了《報導者》AI 專案經理兼數據記者 簡毅慧，以及歐噴公司創辦人 Ronny 王向榮從 #新聞調查 與 #資料工程 兩個角度，分享如何結合記者的調查眼光、AI 與開放資料從海量資訊中找出新聞線索，讓公開資料成為監督權力的工具。
-- 活動資訊
-    - 時間：11/12（四）19:00 - 21:00
-    - 地點：NPO HUB Taipei（台北市中正區重慶南路三段 2 號 2 樓，近捷運中正紀念堂站）
-    - 報名連結：reurl.cc/vGzg3o
-    - 本次活動開放實體票和線上票，實體名額有限，請確定會出席的夥伴再報名參與喔！
-
----
-
-11/13 週五傍晚｜TWIGF 南部學生讀書會・高雄場
-- 🌐 從網路治理到 ICANN：誰有權決定網際網路的未來？
-    - 網際網路看似是一個開放、去中心化的全球網絡，但究竟是誰在管理網際網路？誰有權決定網域名稱、IP 位址等關鍵資源的分配？政府、企業、技術社群與公民社會，又應該如何參與其中？
-    - 這些問題不只是技術議題，更涉及全球治理、國家主權、公共政策，以及數位時代的權力分配。
-    - 今年 TWIGF（Taiwan Internet Governance Forum）將在高雄舉辦南部學生讀書會，邀請對 Internet Governance（網路治理）有興趣的青年學生與各界朋友，一起透過閱讀與討論，認識網際網路治理的歷史、制度與未來挑戰。
-- 📖 本次讀書會選書：Milton L. Mueller (2025). Declaring Independence in Cyberspace: Internet Self-Governance and the End of US Control of ICANN. The MIT Press.
-    - 這本書以 ICANN 的治理發展為核心，探討網際網路如何逐步走向全球多方利害關係人治理（Multistakeholder Governance），以及美國政府在網際網路關鍵資源治理中角色的轉變。特別是在 AI、數位主權與地緣政治快速變化的今天，重新理解網際網路治理的制度演進，也有助於我們思考下一個世代的數位治理挑戰。
-- 📍 活動資訊
-    - 📅 日期：2026 年 11 月 13 日（星期五）傍晚 16:00–17:30
-    - 🏢 地點：Le Phare 共享空間－西子灣會議室
-    - 🚄 地址：高鐵新左營站 4 樓（高雄市左營區站前北路 1 號 4 樓）
-- 📩 報名方式：請直接寄信至：hltseng@mail.nutn.edu.tw
-    - 來信請註明「報名參加 TWIGF 讀書會」，並提供以下資訊：姓名、學校／公司（或服務單位）、聯絡方式
-
----
-11/15 SITCON 台中聚會
-- https://www.instagram.com/p/DfhjD7hE2Ig/?rpxt=MTByY2s5YzNieHR0aw==
-
----
-
-11/15 週日晚上 台南場｜維基志工招募會
-- 維基的參與不限於維基百科，也不只有文字寫作。整理資料、分享影像、協助宣傳、記錄活動，或陪伴新手加入社群，都是讓知識持續累積、讓更多人參與的方法。尤其在 AI 快速改變資訊生產與傳播的今天，我們一方面更需要可靠的內容，另一方面也更需要珍惜「人」在知識中的價值。這次招募，希望讓這些人找到彼此，一起把關心的事化為行動。招募會將介紹志工工作、後續培訓、媒合及獎勵方式，也帶你認識現有的維基社群。不需要已有經驗，也不用先決定要做什麼，歡迎帶著好奇與想法來交流，找到適合自己的參與方式。
-- 日期：11/15（日）18:30-20:30 (可提前半小時報到入場)
-- 地點：好想工作室（台南市中西區友愛街117號2F）
-- 報名連結：https://reurl.cc/NO7409
-- 台灣知識種子計畫：https://www.facebook.com/WSOTK
-- 本場次由台南新芽協會、好想工作室協力辦理
-
----
-
-11/15 週日晚上 Threads 假帳、境外網軍、洋流我看見的2026 #選舉 #資訊戰
-- 講者：
-    - 主持：劉致昕
-    - 特別嘉賓：林元輝(胡子白)
-    - 真的假的 Cofacts
-    - 沃草 Watchout
-    - 台灣民主實驗室
-    - IORG 台灣資訊環境研究中心
-    - FactLink 數位素養實驗室
-    - 台灣事實查核中心
-- 詳細資訊： https://www.facebook.com/share/p/1A4ZmyKpvz/
-- 轉貼文字：台灣閱聽人在資訊環境中面臨的挑戰跟困難，這兩代研究者，登上同一個台，面對大眾，當天會有什麼樣的討論、對話，台下的你們又會問出什麼樣的問題呢？
-
----
-
-11/18 週三晚上【完全歐噴政治｜選前查一下你家選票上的人】YouTube 線上直播
-- 11/28 就要投票了。你家選票上的名字，你認識幾個？縣市長、議員、鄉鎮市長、代表、村里長，選票上很多名字我們其實不認識。但他們以前選過什麼、得過幾票，現任議員在議會說過什麼，都是查得到的公開資料。歐噴就是 Open。11/18（三）晚上七點半，我們在 YouTube 直播，用「完全歐噴政治」手把手教大家怎麼查，由歐噴產品經理 James 主講：
-    - 選你住的縣市，這次所有候選人一次看完
-    - 點名字，看他以前選過什麼、得過幾票
-    - 現任議員，還能看他在議會說過什麼
-- 歐噴公司創辦人 Ronny 也會補充，並回答大家的問題。我們不評分、不推薦，只教你怎麼查，判斷交給你。
-- 📌 想在現場提問：請先報名。報名截止後，我們會把線上會議室連結寄給你。📌 只想看直播：不用報名，YouTube 直播所有人都能看。
-- 👉 報名：https://forms.gle/Sjb3V9AWSEaepkfp9
-- ⏰ 報名截止：11/16（一）晚上 12:00
-- 📺 YouTube 直播連結會在活動前公布
-- https://www.facebook.com/share/p/1PwFSMK8Zb/
-
----
-
-11/19 週四晚上 網路自由小聚 🌍 十月底的巴塞隆納，全球開放科技社群聚在一起談了什麼？11/19 網路自由小聚，帶你回顧現場！
-- 第二屆 Barcelona Open Tech Week 從 10 月 26 日起連續一週，研究者、開發者、政策制定者和公民團體在同一座城市，談開放科技、數位人權與民主創新。週中登場的 Mozilla Festival（MozFest），今年主題「Wilding」，在老紡織廠改建的空間裡，討論怎麼讓科技回到人的手上。當 AI 與數位基礎建設愈來愈集中，開放社群和公民社會還能做什麼？以城市為出發點，如何把開放科技推動成公共政策？這次網路自由小聚，我們請到親身參與的夥伴分享現場觀察，如果你也在現場，趕快來搶麥！如果剛好錯過沒參加，來這邊身歷其境！連結處報名！！也歡迎轉給身邊關心開放科技、數位人權的朋友 🙌
-- 時間：11/19（四）19:30
-- 地點：摩茲工寮 / 台北市中正區重慶南路一段99號1105室世界大樓11樓
-- https://ocftw.kktix.cc/events/internetfreedom-nov2026
-
----
-
-11/24 週二晚上 Kaohsiung | Claude Meetup
-- JC Lee (Turing Space Head of Product)：產品團隊如何和 Claude 大軍相愛相殺，倍增工作的速度與產能
-- GGM (Cofacts 貢獻者／Skymizer 共同創辦人)：像做 Code Review 一樣做事實查核，以及 AI 在流程中真正幫上忙的地方
-- Summit (Linker Vision Head of Delivery)：以團隊在公司專案上運用 Claude 的實際案例，為 BYOD 時段開場
-- https://www.facebook.com/share/p/1Eb2ZXihof/
-- https://luma.com/claude-kaohsiung-1
+### 2026.12
 
 11/28-12/20 孤娘的無人機藝 展出
 - CRC 加入 C-Lab 2026 CREATORS 計劃之後，領銜藝術家 李紫彤 和團隊成員，進行了上山下海的田野、後人類戰爭的討論、還有各種階段的作品產出，終於，現在要推出完整概念的展覽 →→ 從孤娘出發，在交會 AI、無人機與數位戰爭中，探討科技與權力的之間的灰色地帶。
@@ -207,36 +45,6 @@ https://linktr.ee/g0vjothon
 - https://www.facebook.com/permalink.php?story_fbid=pfbid02anT7tiYqigWmhdoNBVenHpW3kj6imEbPFx5WBwxd1ny1ew2NM9DJisfwQptg7Qxdl&id=61587673071547
 
 ---
-
-11/29 週日下午 數位韌性松
-- 🗳️前一天先去投票，無論投票結果怎麼樣都會繼續加油的第拾柒次數位韌性松 📶
-- 這次數位韌性松邀請了一位生活在基輔四年多的台灣人，來跟大家分享戰時生活的一週樣貌。烏克蘭遭俄羅斯入侵快 1800 天，近五個年頭。不對侵略者低頭的人們，生活不斷充滿著來自敵國的侵擾，首都一天加起來只有六小時供電，他們是怎麼在隨時都可能來襲的炮火下生活，又怎麼準備、怎麼應對、怎麼實踐屬於烏克蘭人的韌性？根據 BBC 的報導，這座城市至今依舊每天承受平均十次的空襲轟炸，但仍有當地的商家、企業、機構選擇留下。無時不身處在侵略威脅中的台灣人，或許都能來一起瞭解烏克蘭的普通人做了哪些準備，又付出了哪些代價。
-- 總之活動會著重討論在戰爭中：普通人怎麼躲空襲、普通人的戰爭生活、普通人怎麼在炮火裡面上班、普通人怎麼去防空洞、普通人的防空洞測評、普通人的食衣住行育樂、水電燃氣污水基礎設施，還有台灣人有辦法怎麼準備
-- 這次的小松歡迎協作、共筆、持續維護大家的專案！
-    - 分享者：曹雨昕，是個台灣記者，他自 2022 年起即長期居住在基輔，腳步遍及烏克蘭各地。1128 投完票之後又要打包行囊回到烏克蘭。
-    - 🍕韌性避難食物派對 🍞細心準備防災避難包的你，有定期檢查裡面的食物是否過期了嗎？接下來每次數位韌性松，都將提醒大家出門前檢查自己家中防災避難包，看看哪個食物飲料快過期了，不用浪費食物，也不用讓自己接下來三個禮拜天天吃同樣的零食罐頭，因為可以全部帶來黑客松現場與夥伴們分享！（感謝 Irvin Chen 的點子）
-    - 🌰 前次數位韌性松成果分享🌰 除此之外，還有一連串跟數位韌性及防災息息相關的專案，都將在這一次的數位韌性松進行，請參考最下方的 g0v HackMD 共筆！
-- 🔌 數位韌性松在做什麼 🔌 台灣四面環海，因此網路需要依賴海底電纜，若遇到天災（地震、颱風）、人禍（拖底漁船抽沙船破壞，被鄰居切斷...）都可能會造成全島網路大斷線。網路已經是生活不可或缺的一部份，要如何提升島內的網路韌性，假如遇到連線國外網路中斷，甚至本地都沒有網路可用時，要如何讓大家仍然有安全穩定傳遞資訊的管道，安心生活呢？這就是數位韌性松要處理的議題囉！不僅更新和分享避難所位置，也探索新技術以應對災害時的通訊斷網，努力讓每個人在危機時刻都能找到安全避難。
-- 🌟 適合參加對象：想為數位韌性出一份力的人！
-- 📅 日期時間：2026 年 11 月 29 號（日）13:00~17:00 UTC+8
-- 📍 地點：NPO HUB Taipei / 台北 NPO 聚落 2F
-- ℹ️ 數位韌性松共筆：https://digiresi.g0v.tw/
-- 📝 KKTIX 報名連結：https://g0v-digiresi.kktix.cc/events/digiresith17n
-- Post and social media graphics composed by paulpengtw. Photos taken by 曹雨昕(all rights reversed). Reviewed by ronnywang, chihao and YI HUANG in accordance to g0v SNS g0vernance
-
----
-
-11/30 週一晚上 從 OpenChain CRA 檢核表看各國團隊如何準備
-- 今年第一場 OpenChain 臺灣社群小聚，我們聊了歐盟《網路韌性法》（CRA）對臺灣企業的影響。11/30（一）晚上，想接著跟大家聊聊實際的準備工作。如果你手上有一項準備銷往歐盟的產品，或是最近開始收到客戶寄來的資安問卷，你們團隊是從哪裡開始的？有哪些問題，現在還想找人一起解？
-- 這次我們特別邀請到來自波蘭的 Łukasz Kister。他是歐盟執委會 CRA 專家小組成員，會和大家聊聊跨國合作的經驗。像是一項產品在臺灣開發，用到不同供應商的元件，再由合作夥伴銷往歐盟，過程中有哪些事值得提早和海外客戶、供應商談？
-- 我們社群的老朋友、OpenChain Ambassador 林上智（SZ Lin），則會帶大家一起讀 OpenChain 釋出的 CRA 檢核表。從軟體物料清單（SBOM）、漏洞處理到技術文件，大家可以對照手上的產品，看看哪些紀錄已經有了，哪些還要找同事或供應商一起補上。這次特別想邀請這段時間和 OCF 一起聊過企業開源的夥伴，也想邀請正在處理產品資安、回覆客戶合規要求的朋友，來聽聽彼此的做法。我們留了 45 分鐘聊大家自己的案例。報名時可以寫下你們試過的做法，或是那個一直想問「其他公司都怎麼處理？」的問題。分享時要不要提到公司或客戶名稱，都可以自己決定。剛開始認識 CRA 的朋友，也歡迎一起來聽聽！
-- 📅 11/30（一）18:30–20:30，18:00 開放報到
-- 📍 IEAT 會議中心 302 會議室（臺北市中山區松江路 350 號）
-- 👉 https://www.facebook.com/share/p/1A9YmCquop/
-
----
-
-### 2026.12
 
 12/03 週四晚上 台灣資料科學社群版聚 - 台北場 十二月聚會
 - 活動報名網址：https://www.accupass.com/event/2611030323381134308029
@@ -251,7 +59,7 @@ https://linktr.ee/g0vjothon
     - 20:00 開發者角度探索媒體創新：中央社 MCP 開發紀實
         - 何家慈｜資訊暨創新中心 媒體實驗室工程師@中央通訊社
         - 家慈目前為中央社資訊暨創新中心媒體實驗室工程師，畢業於國立台灣大學新聞所、陽明交通大學生物資訊及系統生物研究所。中央社是畢業後的第一份工作，兩年來在中央社媒體實驗室一起做了不少「AI實驗」，摸索下一個時代的新聞體驗。家慈將從開發者視角出發，聊聊「中央社 MCP」這個嶄新、從未有的媒體創新之路。演講將分享 MCP 開發歷程、技術架構、產品思考等，以及實際開發過程中面臨的技術挑戰與反思。
-    - 20:40-21:15 QA交流
+
 
 ---
 
@@ -298,6 +106,16 @@ https://linktr.ee/g0vjothon
 - 執行單位：開放文化基金會
 - 報名截止：115 年 11 月 25 日
 - 報名連結：https://forms.gle/bfqg4FEnYstEnX276
+
+---
+
+12/06 週日下午 2026 ’Ariri no sowal no ‘Amis Mipatalahekal to tilid saki Pinasanga’ no Tamdaw a Fenek
+2026 阿美語 Wikidata 人工智慧應用辭彙表發表會
+- 第一份阿美語的人工智慧詞彙表即將發
+- 時間：12/06 週日下午 1:30-5:00
+- 地點：臺北市重慶南路三段2號2樓
+- 報名網址：
+wikidatatw.kktix.cc/events/ami2026
 
 ---
 

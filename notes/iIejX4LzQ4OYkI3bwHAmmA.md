@@ -1,11 +1,11 @@
 ---
 tags: vTaiwan
 ---
-# 20261ㄉ 小松
+# 20261202 小松
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter, Thompson 
+參與者 Participants:  
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)

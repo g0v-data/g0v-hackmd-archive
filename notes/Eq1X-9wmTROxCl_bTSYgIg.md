@@ -5,12 +5,13 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter, Thompson 
+參與者 Participants: Peter, Thompson, tim, bestian 
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
 
 自我介紹：
+![](https://g0v.hackmd.io/_uploads/SJ-h1fj1Qe.png)
 
 
 
