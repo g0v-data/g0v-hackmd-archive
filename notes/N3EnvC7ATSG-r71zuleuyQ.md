@@ -153,8 +153,10 @@ wikidatatw.kktix.cc/events/ami2026
 
 ---
 
-12/10 週四晚上 F4: functional thursday 社群活動
+12/10 週四晚上 F4: functional thursday 社群活動 ▶︎主題：陣列程式設計：示範與介紹
 - https://www.facebook.com/groups/functioanl.thursday/
+- 12 月 Functional Thursday 請到一位精通 APL 系列語言的貴賓。來看看這類傳說中超精簡、超燒腦，整批整批地處理資料結構的語言！▶︎主題：陣列程式設計：示範與介紹；陣列程式設計是一種3+1 2 3是4 5 6的風格。APL是一種基於數學符號的陣列程式語言。k，BQN跟Uiua基於APL。我們將用簡短的陣列程式示範生命遊戲和龍形曲線，然後介紹有簡單組合子邏輯的陣列程式設計。
+- ▶︎分享者：Max Sun，在財富管理公司寫APL。前SIGPLAN製播組。喜歡思考工具：TLA+，Uiua，幾何代數，REPL
 
 ---
 
