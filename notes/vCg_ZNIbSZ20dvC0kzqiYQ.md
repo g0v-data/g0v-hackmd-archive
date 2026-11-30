@@ -207,22 +207,25 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261017 chewei 有提供面紙包給 臺北市大安區唐山書店，有照片可參考相簿
     - 有路過可自己補面紙包
 - 20261108 感謝 Percy 協助，分享面紙包至新北高工圖書館的零食分享區
+    - 預計寄給 percy 
 - 20261118 chewei 有提供面紙包給 臺北市中山區伊通街街區 法國信鴿書店，職員同意可以放，有照片可以參考相簿
     - 有路過可自己補面紙包，可認領此場所：chewei
 - 202611?? chewei 有路過寄放面紙包在 lightbox 攝影圖書室
     - 有路過可自己補或放信箱
     - 不曉得是否適合放沒有人書籍
 - 20261125 chewei 寄出面紙包至花蓮光復_彼心書店
-- 20261125 chewei 寄出面紙包至臺北市西門町飛地書店 
+- 20261125 chewei 寄出面紙包至臺北市西門町飛地書店；11/30 chewei 有實際擺拜訪，店員有分享 2-3 天發完 20 包，之後可評估頻率數量
 - 20261125 chewei 寄出面紙包至嘉義市東區洪雅書房
 
 
 ### 【待詢問】文宣品寄放地點
 
 - 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
+- 預計詢問 金門
 - 預計詢問 臺北市條通 濕地一樓的文宣品橋面
 - 待詢問 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
 - 待詢問公館誠品
+- 待詢問松菸誠品，臨櫃要上班時間 11:00-10:00
 - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
 - 台北場所清單 https://storemap.puma.taipei/
 - 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
