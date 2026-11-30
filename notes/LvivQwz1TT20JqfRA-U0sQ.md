@@ -19,6 +19,8 @@ https://docs.google.com/spreadsheets/d/e/2PACX-1vR2MXKhBlVH82NxDyA2W-RYijzS88vGy
     - 另有住宿空間可以訂房
 - 邸Taidang創生基地，臺東縣臺東市光明里中興路二段191號 https://www.detaidang.com.tw/space-list.html
 - 臺東藝文中心，臺東縣臺東市民族里南京路25號 https://culture.taitung.gov.tw/venue/%E8%87%BA%E6%9D%B1%E8%97%9D%E6%96%87%E4%B8%AD%E5%BF%83
+- 蘭嶼 https://www.facebook.com/share/1darHhBi7T/
+
 
 食品訂購
 - 順著流走https://www.facebook.com/share/1DVFroLnHB/

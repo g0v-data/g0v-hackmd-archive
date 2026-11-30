@@ -35,6 +35,8 @@ https://rsprc.ntu.edu.tw/web/research/research_in.jsp?lang=tw&rp_id=RP1787554609
 
 ### if 採用「生活地區街廓」作為實踐單位 GPU_Good Practice Unit
 
+議題資訊巨細靡遺 + 自己的街區自己造
+
 市政治理方式
 - 地區再生委員會
     - 捷運加蚋站服務範圍，半島型態
