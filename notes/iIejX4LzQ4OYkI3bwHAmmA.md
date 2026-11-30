@@ -52,4 +52,33 @@ https://www.vtaiwan.tw/jitsi
 
 
 ## 小小的分享
+
+### GitHub 開票指南：從提出問題到人機協作
+
+網文(事前閱讀用)： https://www.bestian.tw/articles/github_how_to_write_an_issue
+
+簡報(事前閱讀用, 有空再present)：
+https://hackmd.io/ZOg-BXlQQ-iHptfrOAtTow?view#/
+
 ### IxDF 活動
+
+Peter分享簡報的slack貼文：
+https://g0v-tw.slack.com/archives/C2Q1M4N1J/p1796001082751109
+
+
+### Civic Talk工程進展
+
+- [x] [素材庫新增「複製收集素材Prompt」按鈕及相關說明](https://github.com/g0v/civic-talk-hono/issues/248)
+- [x] [i18n加入德文翻譯](https://github.com/g0v/civic-talk-hono/issues/240)
+- [x] [加入FAQ頁面](https://github.com/g0v/civic-talk-hono/issues/246)
+
+more: 
+https://github.com/g0v/civic-talk-hono/issues
+
+### vTaiwan工程進展
+
+- [x] [i18n加入德文翻譯](https://github.com/g0v/vTaiwan-hono/issues/160)
+- [x] [新增多人可以同時開紫麥轉錄的功能支援](https://github.com/g0v/vTaiwan-hono/pull/159)
+- [x] [debug 實際會時轉錄沒有完整同步，有的與會者會在某個時間之後就看不到新的轉錄內容](https://github.com/g0v/vTaiwan-hono/issues/158)
+
+more: https://github.com/g0v/vTaiwan-hono/issues
