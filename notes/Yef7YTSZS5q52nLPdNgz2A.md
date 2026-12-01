@@ -62,7 +62,7 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.] 1210 週四晚上 F4: functional thursday 社群活動 (接洽 by chewei)
 - [No.] 1206 週日下午至晚上 wikidata 社群活動 (by chewei, allen)
 - [No.] 1205 週六上下午 CRC 數位韌性活動 (接洽 by chewei, crc 團隊)
-- [No.]
+- [No.] 1202 週三晚上 1700 - 1900 數位韌性松訪談
 - [No.] 1201 週二晚上 20:00 Cofacts 社群週會
 - [No.]
 - [No.151] 1129 週日下午 [第拾柒次數位韌性松](https://g0v.hackmd.io/@paulpengtw/DigiResiTh0n-home/%2FZY-JjtljRdqsunoqRmztCg)

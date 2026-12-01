@@ -1,4 +1,4 @@
-# reviewer3
+# Reviewer 3
 
 We thank the reviewer for the positive assessment and suggestions. New results below are mean ACC_M (%) over three runs, and RD302/MME/HMS abbreviate dataset names.
 
