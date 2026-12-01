@@ -247,6 +247,9 @@ https://youtu.be/uBGMVzYGZao
 https://youtu.be/pqh6nFKWB7k
 https://youtube.com/playlist?list=PLAa_VvKySQ8b2VdW12-OGpwf37TKiOyVf&si=fqKzTGZrNMBdy2T-
 
+從中共的繼承政治來理解鄧小平妥發動北京屠殺的原因
+https://youtu.be/EtNYNl-zgU8
+
 Ideology and Organization in Communist China 
 Franz Schurmann 1968 
 https://en.wikipedia.org/wiki/Ideology_and_Organization_in_Communist_China
