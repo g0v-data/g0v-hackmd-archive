@@ -24,6 +24,12 @@ https://g0v.hackmd.io/JlbeYf3QRI2pY02gOwIpkA?view
 《鍍金的鳥籠：中國的高科技發展與控制政治》
 https://drive.google.com/file/d/1JFSII3HOpAr9sh6_f7YDNDNcANL26krP/view?usp=drivesdk
 
+## The China Trap
+
+The China Trap, accompanied by a foreword authored by the Rt Hon Anne-Marie Trevelyan, former Minister of State for the Indo-Pacific and former Minister of State for Business, Energy and Clean Growth, conducts a detailed analysis of trade and industrial data to expose the scale of Chinese dominance across the supply chains underpinning the clean energy transition. 
+
+https://policyexchange.org.uk/publication/the-china-trap/
+
 ## Economic Impact of Engagement with Taiwan and China
 
 https://www.engagingtaiwan.ea.sinica.edu.tw/

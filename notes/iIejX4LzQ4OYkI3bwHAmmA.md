@@ -82,3 +82,17 @@ https://github.com/g0v/civic-talk-hono/issues
 - [x] [debug 實際會時轉錄沒有完整同步，有的與會者會在某個時間之後就看不到新的轉錄內容](https://github.com/g0v/vTaiwan-hono/issues/158)
 
 more: https://github.com/g0v/vTaiwan-hono/issues
+
+
+## Co-working小任務
+
+### 共筆協作改良Civic Talk的FAQ
+
+目前的FAQ頁面: https://civic.vtaiwan.tw/faq
+
+> 因為目前頁面上的問答還很少，可以把實際推廣中，常見的問題，寫在這個共筆上，我再把它整理進票裡面，改良網站內容。共筆的時候，可以只提出問題，答案大家一起想。[name=Bestian]
+
+#### 範例：
+
+Q: 平台上遇到不同意的意見，怎麼回應？可以留言回覆嗎？
+A: Civic Talk和Polis等廣聽平台相同，沒有回覆按鈕，也就降低了留言洗版和假帳號帶風向的危險。每個意見是獨立的，不需要回覆其他人，您可以投下「不同意」票，並另外寫下您自己的意見。

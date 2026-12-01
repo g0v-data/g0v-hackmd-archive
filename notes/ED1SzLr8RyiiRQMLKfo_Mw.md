@@ -242,6 +242,7 @@ https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=%22087NSYSU
 https://youtu.be/Qri2Sx216Ds
 
 許成鋼觀點
+https://youtu.be/q9fut-Y2HM8
 https://youtu.be/uBGMVzYGZao
 https://youtu.be/pqh6nFKWB7k
 https://youtube.com/playlist?list=PLAa_VvKySQ8b2VdW12-OGpwf37TKiOyVf&si=fqKzTGZrNMBdy2T-
@@ -268,3 +269,7 @@ https://www.hudson.org/politics-government/china-after-communism-preparing-post-
 https://vocus.cc/article/689e7753fd89780001414e7c
 https://youtu.be/8kN7tKjmct0
 https://youtu.be/SfAN2MfxMFI
+
+中國經濟指數
+https://mceindex.com/
+https://youtu.be/NAIAnVfIv4U

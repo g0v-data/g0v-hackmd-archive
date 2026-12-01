@@ -13,9 +13,13 @@ tags: jothon,
 - 苗栗高鐵站+苗栗市+聯合大學
 - 苑裡+大甲
 - 后里+豐原
+- 臺中逢甲大學
+- 臺中高鐵站
 
 ### 蒐集活動宣傳管道
 
+- 苗栗竹南火車站旁 中山 168
+    - https://www.facebook.com/share/1Ftggsyzvv/
 - 蒸氣試驗所 https://www.facebook.com/share/1DGaPrwvx9/
 - 西苑高中，逢甲附近的高中
 

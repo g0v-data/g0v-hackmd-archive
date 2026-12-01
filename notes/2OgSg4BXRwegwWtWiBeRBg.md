@@ -11,6 +11,7 @@ tags: China
 
 ## 待整理、分類
 
+- https://www.nids.mod.go.jp/publication/chinareport/?fbclid=IwdGRjcAVmX6djbGNrBWZfmWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf6x0QQwqtRa9TNtfRZu1hq2Y5LTGo1gmFvms6xJ1B_2HM_v_RzDnVAPz722w_aem_CSuxJ8GgOvDTsoYa6LsLZg
 - 2025.1.6 https://www.cna.com.tw/news/asoc/202501060271.aspx
     - 野柳東北方海域海底電纜3日遭1艘喀麥隆籍貨輪損壞。海巡署今天表示，從其歷史航跡研判，還無法確認真正意圖，但不排除有中國籍權宜輪進行灰色地帶侵擾的可能性
 - 2025.1.7 https://www.mirrormedia.mg/story/20250107inv002
