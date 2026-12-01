@@ -65,6 +65,10 @@ https://www.facebook.com/100000297922531/posts/pfbid031ARN1HccAAUa6NTUq3rYk8Sto1
 農耕技術
 https://youtu.be/9j4JgiDc5as
 
+
+堆肥的熱，應用
+https://www.facebook.com/share/1CUMwv32g1/
+
 土壤社團
 https://www.facebook.com/groups/108771855809888/
 幫土壤做健康檢查
