@@ -75,6 +75,9 @@ https://g0v-tw.slack.com/archives/C2Q1M4N1J/p1796001082751109
 more: 
 https://github.com/g0v/civic-talk-hono/issues
 
+使用者規劃初稿：
+https://github.com/g0v/civic-talk-hono/issues/216
+
 ### vTaiwan工程進展
 
 - [x] [i18n加入德文翻譯](https://github.com/g0v/vTaiwan-hono/issues/160)

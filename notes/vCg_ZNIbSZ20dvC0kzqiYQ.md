@@ -222,10 +222,12 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 - 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
-- 預計詢問 臺北市條通 濕地一樓的文宣品橋面
-- 待詢問 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
-- 待詢問公館誠品
-- 待詢問松菸誠品，臨櫃要上班時間 11:00-10:00
+- 預計詢問 
+    - 臺北市條通 濕地一樓的文宣品橋面
+    - https://www.instagram.com/reel/DgWoOERSsH_/?lqvp=Zng5MWlsemZ4Z2cw
+    - 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
+    - 公館誠品
+    - 松菸誠品，臨櫃要上班時間 11:00-10:00
 - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
 - 台北場所清單 https://storemap.puma.taipei/
 - 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
