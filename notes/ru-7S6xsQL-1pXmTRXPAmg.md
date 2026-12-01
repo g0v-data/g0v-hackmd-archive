@@ -50,6 +50,8 @@ https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
     - 特點設定：遭遇，巧遇，沉靜，份量
 - 黑客松鼠
     - 特點設定：降落，酷
+    - 其他參考素材蒐集
+        - https://youtube.com/shorts/3QB0LEYS6C8
 - 貓
     - 特點設定：直面世界法則，運算處理中
         - https://pets.ettoday.net/news/1346715

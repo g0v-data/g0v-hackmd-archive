@@ -220,22 +220,28 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 ### 【待詢問】文宣品寄放地點
 
+- https://team-taiwan.app/
 - 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
-- 預計詢問 
+- 預計詢問 臺北
     - 臺北市條通 濕地一樓的文宣品橋面
     - https://www.instagram.com/reel/DgWoOERSsH_/?lqvp=Zng5MWlsemZ4Z2cw
     - 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
     - 公館誠品
     - 松菸誠品，臨櫃要上班時間 11:00-10:00
-- 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
-- 台北場所清單 https://storemap.puma.taipei/
+    - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
+    - 台北場所清單 https://storemap.puma.taipei/
 - 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
-- 待詢問 永和小小書房
-- 待詢問 永和綠書店
-    - 20251221 chewei 致贈給牯嶺街書香市集攤位_綠書店
-- 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
-- 高雄苓雅 日閱書局
+- 中永和
+    - 待詢問 永和小小書房
+    - 待詢問 永和綠書店
+        - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
+- 台東
+    - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
+- 台南
+    - 政大書店
+- 高雄
+    - 高雄苓雅 日閱書局
 - 獨立書店清單
     - https://twcp.moc.gov.tw/prec-u/project/rows/%E7%8D%A8%E7%AB%8B%E6%9B%B8%E5%BA%97%E9%BB%9E%E6%95%B8%E6%94%BE%E5%A4%A7%E5%B0%88%E6%A1%88%E5%B0%88%E5%8D%80
     - https://fribooker.wordpress.com/bookstore/
@@ -243,8 +249,6 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
 - 大學，適合中文、英文、日文書籍都放
     - 政大？
-- 待詢問公館誠品書店，活動摺頁手冊區能否寄放
-- 待詢問臺南市政大書局
 - 社區大學
     - 板橋社大
     - 羅東社大、宜蘭社大
