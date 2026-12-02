@@ -230,6 +230,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 公館誠品
     - 松菸誠品，臨櫃要上班時間 11:00-10:00
     - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
+    - 萬隆 https://www.facebook.com/share/p/1Ew6zU7BWZ/
     - 台北場所清單 https://storemap.puma.taipei/
 - 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
 - 中永和
@@ -238,6 +239,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
+- 雲林
+    - 土庫 三閱書店 https://www.facebook.com/share/p/1EJ6LaeZhU/
 - 台南
     - 政大書店
     - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
