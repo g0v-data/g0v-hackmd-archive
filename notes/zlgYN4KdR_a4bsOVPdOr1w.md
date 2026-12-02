@@ -11,6 +11,7 @@ tags: jothon,
 地區
 - 竹南+頭份
 - 苗栗高鐵站+苗栗市+聯合大學
+    - https://www.facebook.com/share/p/1CWgbcrrnb/
 - 苑裡+大甲
 - 后里+豐原
 - 臺中逢甲大學

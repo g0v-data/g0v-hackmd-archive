@@ -20,6 +20,7 @@ https://youtu.be/i6sLniNcCew
 
 噶瑪蘭族
 https://www.facebook.com/share/p/1DX74wJm1o/
+https://www.facebook.com/share/p/1CcbdMR3hK/
 
 猴猴社
 https://www.facebook.com/share/p/19R1RWd4k4/
