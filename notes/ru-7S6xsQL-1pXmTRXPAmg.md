@@ -33,6 +33,14 @@ https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
 - 製作檔案注意需要用 ai 檔案格式
     - 討論串：https://g0v-slack-archive.g0v.ronny.tw/index/channel/C087CSHFK53/2026-03#ts-1773404445.8584
 
+
+捷可印
+- https://www.jcolor.com.tw/class/advertising-tissue
+- 也有「海報式面紙包尺寸：105*95 mm」
+    - 內部的紙張可延續接觸資訊
+- 也有「名片式面紙」款式，裡面有一張名片
+    - 發想：外包裝彩印，內部放一張紙卡，面紙用完還可以留著紙卡，保留接觸資訊
+
 ## 圖像設計與應用情境
 
 ### 封面內容發想蒐集 ~
@@ -52,6 +60,7 @@ https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
     - 特點設定：降落，酷
     - 其他參考素材蒐集
         - https://youtube.com/shorts/3QB0LEYS6C8
+        - https://www.facebook.com/share/r/1MShXweYWz/
 - 貓
     - 特點設定：直面世界法則，運算處理中
         - https://pets.ettoday.net/news/1346715

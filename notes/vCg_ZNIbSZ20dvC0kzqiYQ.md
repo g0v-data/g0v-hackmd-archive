@@ -240,6 +240,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
 - 台南
     - 政大書店
+    - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
 - 高雄
     - 高雄苓雅 日閱書局
 - 獨立書店清單
