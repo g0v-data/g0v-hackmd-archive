@@ -94,6 +94,12 @@ https://ai.ichefpos.com/restaurant-intelligence
 
 ### 【免費版】
 
+
+歷史教材
+https://isleoftime.com/tw
+https://www.threads.com/share/BBkfeVTvr-
+
+
 球賽的大會輔助工具
 https://www.facebook.com/share/p/1Cc9DoCfNe/
 

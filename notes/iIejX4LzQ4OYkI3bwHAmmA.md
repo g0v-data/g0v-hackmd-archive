@@ -5,7 +5,7 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants:  
+參與者 Participants:  Peter, Soth, Bestian, Tim, Thompson, Shu Yang, Josh, Allison
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
@@ -53,8 +53,8 @@ https://www.vtaiwan.tw/jitsi
 
 ## 小小的分享
 
-### vTaiwan 申請 TWNIC 的評選
-- [簡報](https://docs.google.com/presentation/d/1_IEq3ciXfiNKpFGdzzk8lF9XvnHNBakAS_UUlpL7KNo/edit?usp=sharing)
+### vTaiwan 申請 TWNIC 社群計劃贊助金的評選
+- [剛剛使用的簡報](https://docs.google.com/presentation/d/1_IEq3ciXfiNKpFGdzzk8lF9XvnHNBakAS_UUlpL7KNo/edit?usp=sharing)
 - 問題紀錄：
     - 1. 陳美靜：研究團隊有沒有思考，這個手冊是否能夠真正幫助到公共政策的品質，是否能夠進行指標與驗
     - 2. 陳美靜：是否會針對AI進行風險控管
@@ -66,8 +66,16 @@ https://www.vtaiwan.tw/jitsi
     - 8. 交大陳延昇：找到一個NGO/NPO來合作
     - 9. 交大陳延昇：如何被檢驗
     - 10. 交大陳延昇：如何避免孤兒app 
+- 訪問：
+    - 希望可以建立具有比較性的、質性的研究成果。
+    - 建立一定的程序與標準化 [name=peter]
+#### 結果呈現：
+- 紙本＋電子檔 [name=josh]
+- 可列印式網頁 [name=bestian]
 
-
+- 文獻回顧初版：
+    - https://docs.google.com/document/d/1AkFa1ZwZzg8wOczag5V_FS3Jem13SsARINBjePDiScA/edit?tab=t.0
+- [TAIDE 審議工作者使用AI最佳實踐手冊](/Kdc3j28WQJenKxwARu5e6A)
 
 ### GitHub 開票指南：從提出問題到人機協作
 
@@ -118,6 +126,16 @@ more: https://github.com/g0v/vTaiwan-hono/issues
 Q: 平台上遇到不同意的意見，怎麼回應？可以留言回覆嗎？
 A: Civic Talk和Polis等廣聽平台相同，沒有回覆按鈕，也就降低了留言洗版和假帳號帶風向的危險。每個意見是獨立的，不需要回覆其他人，您可以投下「不同意」票，並另外寫下您自己的意見。
 
+Q: 
+
+
+
+
+
+
 ## vTaiwan 審議大會成果報告
 - 上週終於抽出時間完成審議大會的成果報告了！
+- https://docs.google.com/document/d/1DHfzrLwBmlZQrF_5fMP59WYoXvOqN5ZABT6NlVB06dM/edit?usp=sharing 
+
+## 1205 審議工作者聯繫會議
 - 
