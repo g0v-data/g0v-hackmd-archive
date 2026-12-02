@@ -88,6 +88,9 @@ https://nckubikefestival.ncku.edu.tw/BikeFestival18th/forum/articles/health_3
 避免 65 度高溫飲品
 https://support-plus.med.hku.hk/q-and-a.php?id=bfd12e27-60bb-4483-b6af-22c22c79e537
 
+肩膀痛
+https://www.facebook.com/share/p/1E9tMNXVk6/
+
 啤酒肚
 https://www.facebook.com/cmgenome/posts/pfbid02ZWdpycmRXGg86jKwCeKopJQsc75mfriWYv8V78tsKBbAbJ2nzx7R9WHKNDBFig8Kl
 

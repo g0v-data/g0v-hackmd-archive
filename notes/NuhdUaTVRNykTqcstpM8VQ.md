@@ -82,6 +82,7 @@ g0v Slack Channel Guide 頻道傳送門
 #north-america 想在美國協作的可以來這邊聊天喔！
 #g0v-siliconvalley g0v 矽谷灣區小聚
 #seattle
+#los_angeles_metropolitan
 #méxico_墨西哥
 #latin-america
 #brazil
@@ -89,6 +90,8 @@ g0v Slack Channel Guide 頻道傳送門
 #ukraine
 #suomi_finland_芬蘭
 #sweden
+#kongeriket-norge_norway_挪威
+#eesti_estonia_愛沙尼亞
 #lietuvos_lithuania_立陶宛
 #polska_poland_波蘭
 #ceska_czechia_捷克
@@ -108,6 +111,7 @@ g0v Slack Channel Guide 頻道傳送門
 #israeli-palestinian-conflict
 #سُورِيَة_syria_敘利亞
 #africa
+#republic_of_south_africa
 #seychelles_塞席爾共和國
 #g0v-it https://github.com/g0v-it
 #correcting-taiwan-in-country-list_修正台灣標示
@@ -130,13 +134,14 @@ g0v Slack Channel Guide 頻道傳送門
 #fundraising-救松團-募款執行
 #impact_sroi 影響力評估
 #passp0rt 社群護照
-#寄送文宣品摺頁手冊書籍
+#logistics_寄送文宣品摺頁手冊書籍
 #booth-擺攤 申請擺攤、出攤協力
-#1024_civic_tech_day
+#civic_tech_day
 #g0v-conservation-archive-文物保存
 #community99-社群九分鐘-撰寫工作頻道
 #g0v-database-專案清單-基礎建設清單
 #civictech_database_臺灣公民科技專案與工具資料庫及行動指引
+#civictech-wish 許願池，大哉問，大造化
 #translation 翻譯頻道 i18n + l10n—translate everything.
 #localization 社群翻譯語彙庫 (glossary)，從軟體在地化需求出發，收集個別社群成員、在各自筆譯／口譯／翻譯專案使用的詞彙前進，並希望收錄不只一個語言。
 #name 專案取名稱的互助頻道 Channel for Project Naming
@@ -233,6 +238,7 @@ g0v Slack Channel Guide 頻道傳送門
 #hackit 由青少年打造的創意程式社群 https://www.hackit.one/
 #obs 開源跨平台串流媒體和錄影程式 obs 技術交流頻道
 #band 零時樂團 :musical_score:
+#music
 #hepai-harmony-ai 結合人工智慧（AI）與音樂理論的和聲學分析應用程式
 #arthon
 #stayathome 宅在家的生活資訊
