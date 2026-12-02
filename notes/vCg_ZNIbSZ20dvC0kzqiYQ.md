@@ -232,6 +232,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
     - 萬隆 https://www.facebook.com/share/p/1Ew6zU7BWZ/
     - 台北場所清單 https://storemap.puma.taipei/
+- 淡水與北海岸
+    - 淡海新市鎮，程氏古厝
 - 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
 - 中永和
     - 待詢問 永和小小書房
@@ -252,6 +254,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 自造中心
     - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
 - 大學，適合中文、英文、日文書籍都放
+    - 淡江
+    - 北科大
     - 政大？
 - 社區大學
     - 板橋社大
@@ -332,6 +336,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 待詢問
     - https://www.iseeyou.org.tw/contact
         - 待詢問
+- 台北市中山區 here
 - 新北市板橋區讀享，有固定閱覽書的樣子 https://www.facebook.com/share/p/1JY7sFEds3/ 
 - [待詢問] 桃園 
     - https://www.facebook.com/share/p/1Cu7cnsHq7/

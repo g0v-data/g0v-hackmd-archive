@@ -1,0 +1,1 @@
+[VND88](https://vnd88.social/) là thương hiệu giải trí trực tuyến với hệ thống sản phẩm đa dạng, đáp ứng nhiều nhu cầu trải nghiệm của thành viên. Nền tảng giới thiệu các sảnh casino, thể thao, game bài, bắn cá và slot nổ hũ. Bên cạnh đó, VND88 chú trọng giao diện thân thiện cùng các tiện ích hỗ trợ người dùng.
