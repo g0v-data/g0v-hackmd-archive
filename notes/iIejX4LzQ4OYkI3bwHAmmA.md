@@ -53,6 +53,22 @@ https://www.vtaiwan.tw/jitsi
 
 ## 小小的分享
 
+### vTaiwan 申請 TWNIC 的評選
+- [簡報](https://docs.google.com/presentation/d/1_IEq3ciXfiNKpFGdzzk8lF9XvnHNBakAS_UUlpL7KNo/edit?usp=sharing)
+- 問題紀錄：
+    - 1. 陳美靜：研究團隊有沒有思考，這個手冊是否能夠真正幫助到公共政策的品質，是否能夠進行指標與驗
+    - 2. 陳美靜：是否會針對AI進行風險控管
+    - 3. 陳美靜：六類的參與者，有無討論機關團體，可否追蹤
+    - 4. 詹婷怡：國際上有蠻多審議工具與方法的形成，如何更積極參與，不同regional 的互動
+    - 5. 詹婷怡：產出的結果如何被銜接與轉嫁是否有思考？
+    - 6. 交大陳延昇：把手冊界定成一個toolkit ，結合不同的工具與設計。初期規劃一個想像
+    - 7. 交大陳延昇：教育對象，有誰是真正很缺資源的人是可以被協助
+    - 8. 交大陳延昇：找到一個NGO/NPO來合作
+    - 9. 交大陳延昇：如何被檢驗
+    - 10. 交大陳延昇：如何避免孤兒app 
+
+
+
 ### GitHub 開票指南：從提出問題到人機協作
 
 網文(事前閱讀用)： https://www.bestian.tw/articles/github_how_to_write_an_issue
@@ -67,6 +83,8 @@ https://g0v-tw.slack.com/archives/C2Q1M4N1J/p1796001082751109
 
 
 ### Civic Talk工程進展
+
+- [x] [議題建立時的議題說明應可以用markdown呈現(含超連結)](https://github.com/g0v/civic-talk-hono/issues/238)
 
 - [x] [素材庫新增「複製收集素材Prompt」按鈕及相關說明](https://github.com/g0v/civic-talk-hono/issues/248)
 - [x] [i18n加入德文翻譯](https://github.com/g0v/civic-talk-hono/issues/240)
@@ -99,3 +117,7 @@ more: https://github.com/g0v/vTaiwan-hono/issues
 
 Q: 平台上遇到不同意的意見，怎麼回應？可以留言回覆嗎？
 A: Civic Talk和Polis等廣聽平台相同，沒有回覆按鈕，也就降低了留言洗版和假帳號帶風向的危險。每個意見是獨立的，不需要回覆其他人，您可以投下「不同意」票，並另外寫下您自己的意見。
+
+## vTaiwan 審議大會成果報告
+- 上週終於抽出時間完成審議大會的成果報告了！
+- 
