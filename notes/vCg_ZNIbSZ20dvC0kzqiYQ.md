@@ -50,7 +50,7 @@ tags: jothon, book
 
 文宣品
 - 面紙包 https://g0v.hackmd.io/@jothon/rkRYZt-9Ze
-- 外盒評估 
+
 
 
 ## 已知館藏位置 / 寄放與致贈紀錄
@@ -257,7 +257,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 圖書館
     - 人文類單位
     - 資訊所
-- 高中資訊社團，寄送面紙包
+- 高中
+    - 高中資訊社團，寄送面紙包
 - 青年發展署體系單位
     - https://www.facebook.com/share/p/1DngXA7HB3/?mibextid=wwXIfr
 - 縣市青年局處
@@ -291,6 +292,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 雄中圖書館
     - 台南女中圖書館
     - 臺北市內湖高中圖書館
+    - 永春高中圖書館
 - 企劃參考：國小、國中
     - https://www.facebook.com/story.php?story_fbid=pfbid0nbqfc14Woy6sXKucabxTQshTuDzRyEJDn2gByJxpge8cDiwVaU2Np8M3KMp7Hm2Ml&id=100092873463570
 - [僅供內閱] 林百貨_林時光書屋，內閱書區
