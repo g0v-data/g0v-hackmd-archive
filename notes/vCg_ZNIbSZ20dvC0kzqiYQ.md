@@ -293,10 +293,23 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - [僅供內閱] 大學圖書館，有清單嗎？
 - [僅供內閱] 大學科系圖書館
 - [僅供內閱] 高中圖書館
+    - 中山女中圖書館
+        - 有 email https://www.csghs.tp.edu.tw/category/contact/
+    - 台中一中圖書館
+        - 有 email https://tcfsh.tc.edu.tw/p/404-1076-473278.php
+    - 國立臺南女子高級中學圖書館
+        - 有 email https://www.tngs.tn.edu.tw/feedback/
+        - https://www.tngs.tn.edu.tw/department/lib/
+    - 建中圖書館
+        - https://www.ck.tp.edu.tw/nss/p/123
+        - Todo 電話詢問 能否接受贈書
     - 雄中圖書館
-    - 台南女中圖書館
+        - https://www.kshs.kh.edu.tw/Sub/content/index?Parser=1,26,71
+    - 台中女中圖書館
+        - https://itcgs.tcgs.tc.edu.tw/library
     - 臺北市內湖高中圖書館
     - 永春高中圖書館
+        - https://www.ycsh.tp.edu.tw/nss/p/C36
 - 企劃參考：國小、國中
     - https://www.facebook.com/story.php?story_fbid=pfbid0nbqfc14Woy6sXKucabxTQshTuDzRyEJDn2gByJxpge8cDiwVaU2Np8M3KMp7Hm2Ml&id=100092873463570
 - [僅供內閱] 林百貨_林時光書屋，內閱書區
