@@ -277,6 +277,7 @@ g0v Slack Channel Guide 頻道傳送門
 #councilor-service
 #support-recall 請支援造冊_立委罷免
 #刑法十八禁 對刑法上修到二十歲有興趣的朋友歡迎參與喔！
+#taiwanmemo-台灣備忘錄 
 #vtaiwan 法規與議題議論
 #statement_proof-論證平台
 #holopolis	
