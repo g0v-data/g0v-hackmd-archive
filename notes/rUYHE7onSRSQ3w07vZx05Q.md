@@ -59,6 +59,10 @@ https://www.facebook.com/yuanliyuyu/posts/pfbid08TFwek1xU4YkbEJJnVuKv6JqEzLc7eM8
 中央社 MCP
 https://ask.cna.com.tw/ask/index
 
+給工業與土地仲介的 AI 工作夥伴
+全台超過 4,500 萬筆資料・新北到屏東 14 縣市
+https://cre-hub.net/ai/connect
+
 算力租用
 https://gputw.ai/zh-TW/invite/e2xxtqe3
 
@@ -94,6 +98,8 @@ https://ai.ichefpos.com/restaurant-intelligence
 
 ### 【免費版】
 
+照片分享，動漫與電影場景取景地點
+https://www.facebook.com/share/1F2MEwDG2K/
 
 歷史教材
 https://isleoftime.com/tw
