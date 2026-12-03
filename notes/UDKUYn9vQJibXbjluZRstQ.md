@@ -23,6 +23,9 @@ tags: edu, GIS,
 ## Assistant 輔助工具
 - [webpage](https://re-school-lyart.vercel.app/)
 
+## 推薦相關議題探討網站
+- [亞洲大學人文社會科學研究中心與雲林縣政府合作建置：雲林縣少子化脆弱度數位地圖決策平台](https://schoolmap.tw/)[target=_blank]
+
 ## 聯絡我們：reschool@googlegroups.com
 - [g0v Slack 頻道<br>#edu-reschool-學校存續議題](https://g0v-slack-archive.g0v.ronny.tw/index/channel/C08NDP85ASF)
 - [FB 社團: <br>零時小學校 Sch001 學習中心](https://www.facebook.com/groups/240879797438433)[target=_blank]
