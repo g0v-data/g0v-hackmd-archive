@@ -234,7 +234,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 台北場所清單 https://storemap.puma.taipei/
 - 淡水與北海岸
     - 淡海新市鎮，程氏古厝
-- 花蓮場所清單 https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
+- 花蓮場所
+    - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
+    - https://www.facebook.com/share/1Lpt4Y8X7e/
 - 中永和
     - 待詢問 永和小小書房
     - 待詢問 永和綠書店
