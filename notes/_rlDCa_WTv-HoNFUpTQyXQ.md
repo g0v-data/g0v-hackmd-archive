@@ -1,0 +1,3 @@
+Super Rugby Pacific brings together leading professional rugby clubs from New Zealand, Australia and the Pacific in a high-intensity season of regional rivalries and knockout finals. Follow the 2027 campaign here with the team list, round-by-round fixture schedule and match preview links. Kick-off times and venues can change; check official competition sources before match day.
+
+https://allblacksnation.com/tournament/super-rugby-pacific/
