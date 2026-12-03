@@ -32,4 +32,3 @@ Việc lựa chọn nền tảng giải trí không nên chỉ dựa vào số l
 
 Nhìn chung, hãy ưu tiên những dịch vụ đáp ứng quy định pháp luật tại nơi cư trú, tuân thủ giới hạn độ tuổi và có chính sách rõ ràng. Đồng thời, cần kiểm soát ngân sách cá nhân, không sử dụng tiền vay mượn và duy trì giải trí trong giới hạn an toàn.
 
-Thêm phần hướng dẫn đăng ký XX8Viết lại tiêu đề hấp dẫn hơn
