@@ -71,6 +71,7 @@ https://www.facebook.com/share/p/1G3doQ9dcn/
 - 高雄第一科大 https://www.facebook.com/share/p/98hopTiDhYum8D5T/
 - 和平電廠 https://www.facebook.com/share/p/19TDBu9zs4/
 - 雙峰國小 https://www.facebook.com/share/p/epS4odFVrmZXjsdk/
+- 屏東總圖 https://www.facebook.com/share/p/1MUKBWssPV/
 - 小琉球 https://www.facebook.com/share/p/1CLngQAQ7R/
 - 台泥 https://www.facebook.com/share/p/16wzr82ivP/?mibextid=wwXIfr
 - 香港 https://www.facebook.com/HKWBCCG/posts/pfbid0FqxJ7z9RyjLkfQDq5tLSjVCcgdaWM1ZNQDqcraMo98hn4p9hRQn9z8Bb2udMM9kol
@@ -135,6 +136,7 @@ https://www.birdwindowcollision.info/programs
 - 太陽能設施 https://www.facebook.com/share/r/sNafmWQrWQrJbJCJ/
 - DIY彩繪筆怎麼挑？
     - https://www.facebook.com/groups/307904289925035?multi_permalinks=2013741129341334&hoisted_section_header_type=recently_seen&locale=zh_TW
+    - https://www.facebook.com/share/p/1MxL4dKJCz/
 
 韓國案例
 https://www.facebook.com/share/p/2nmtFKQ15zLsQn1W/

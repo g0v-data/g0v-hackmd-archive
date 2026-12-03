@@ -373,7 +373,9 @@ https://g0v.hackmd.io/@jothon/bookcrossing
     - https://www.library.ntpc.gov.tw/IReadYou/singlehtml/f3f7e8e97c8e4f5e922e9326c03c4636#gsc.tab=0
 - 新北市雙溪區雙溪火車站外
     - https://www.facebook.com/share/p/1d2RSLd68k/
-- 竹北市公所的公車站 https://www.facebook.com/share/p/1DcyZroZwB/
+- 竹北市公所的公車站 
+    - https://www.facebook.com/share/p/1DcyZroZwB/
+    - https://www.facebook.com/share/1WgnryQWZS/
 - 竹山客運車站的書廊空間
     - https://www.facebook.com/share/p/18b7hhmqss/
     - 待確認 是 僅供內閱 或 漂書

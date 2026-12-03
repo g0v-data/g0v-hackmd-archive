@@ -14,7 +14,8 @@ tags: edu, GIS,
 - [資料集目錄](https://docs.google.com/spreadsheets/d/16AiaOpquE1gm2PaRTNlJkqWZ3vajcGlkvaTjJ2YWRik/edit)
 
 ### 國小就學人數推估
-- [線上地圖<br>民國 130 年各國小就學人數推估](https://g0v.github.io/small_school_renaissance/)
+- [線上地圖<br>民國 130 年各國小就學人數推估](https://yellowsoar.github.io/small_school_renaissance/)[target=_blank]
+- [GitHub](https://github.com/yellowsoar/small_school_renaissance)[target=_blank]
 - [GitHub](https://github.com/g0v/small_school_renaissance)[target=_blank]
 
 ### 廢併校清單 / 分校分班名單
