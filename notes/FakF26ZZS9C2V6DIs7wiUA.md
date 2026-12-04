@@ -34,6 +34,20 @@ Actions are one of the communication types in ROS 2 and are intended for long ru
 
 ![](https://g0v.hackmd.io/_uploads/BygBtFnkg7l.png)
 
+# ROS2 QoS policies
+![](https://g0v.hackmd.io/_uploads/SJ8AmTyxXl.png)
+
+Qoc liveliness demo
+![](https://g0v.hackmd.io/_uploads/r1lF4pkx7l.png)
+
+# ROS 2 command
+![](https://g0v.hackmd.io/_uploads/Hy28UakeQl.png)
+
+![](https://g0v.hackmd.io/_uploads/Hyet_Uayl7x.png)
+
+
+
+
 
 
 
