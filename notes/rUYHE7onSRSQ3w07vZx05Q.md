@@ -182,6 +182,9 @@ https://youtube.com/shorts/VXAttXZ8H0A
 ### 【開源開放類，登載沒啥問題】登載後即刪除
 
 
+校內平板管理
+https://www.facebook.com/share/1EVq2CSjrP/
+
 https://www.blueprint.io/
 
 麵包板接線助手
