@@ -125,6 +125,9 @@ https://pcit-tw.pages.dev/
 
 ### 待分類
 
+南洋姐妹會談詐騙議題
+https://www.facebook.com/share/p/1CXJYRKK5C/
+
 用 AI 來浪費詐騙集團時間
 - https://youtu.be/ZUDBAnOPXU0
 
@@ -136,6 +139,9 @@ https://pcit-tw.pages.dev/
 
 徵文
 - https://www.2024fsc-antiscam.com/event
+
+詐騙園區
+- https://www.facebook.com/share/p/1CWJcfjE5J/
 
 被綁架至詐騙園區，脫離後的心理輔導
 - https://www.facebook.com/share/p/15dyuFMAC8/?mibextid=wwXIfr
