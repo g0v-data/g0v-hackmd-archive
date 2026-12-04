@@ -17,6 +17,9 @@ This site offers a selection of Southeast Asia maps from the University of Hawai
 https://experience.arcgis.com/experience/6295783fcb5b47ae9186247c74342b59
 https://www.facebook.com/miriam.stark/posts/pfbid02g3zSWfog84Hsm6oqoGRhDqH7fiXkrSzhBzqXSJ9mX9BwaUtwMcc9nvPo3bdFb8Vfl
 
+Civic Tech Organizations - Crowdsourced Database
+https://docs.google.com/spreadsheets/d/1zLNoGvO7GrsUIsBJWk9Ps25_BP1jGpslFB4Z6I7GfsY/edit?gid=0#gid=0
+
 # Dataset
 
 ## Shelter Map
@@ -119,21 +122,31 @@ Discord https://discord.com/invite/3FfT5kXFkY
 TMUSO 北醫大海外醫療服務團
 https://www.facebook.com/story.php?story_fbid=pfbid02VCGahrGJS3zdmosjxhXSXJmZ8vRyFTx7NLuHqqZFohcyapTxF6qwo8ATCCrLUg6Ul&id=100064690928605
 
+# East Asia
+
+Facing the Ocean https://fto.asia/
+A network of civic tech communities from Japan, South Korea, Taiwan, and beyond — connected across East Asia, working on challenges that matter.
+
 # Japan
 
 https://g0v.hackmd.io/@chewei/Japan/
 
-
 # Korea
 
 https://data.seoul.go.kr/SeoulRtd/
+
 長距離單車
 https://www.facebook.com/share/p/1JcEW3uZgz/
 
 
-# China
+# Taiwan
 
-https://g0v.hackmd.io/@china/book
+Civic Tech TW
+https://civictech.tw/
+
+Jothon
+https://g0v.hackmd.io/@jothon/intro/
+
 
 # HK
 
@@ -141,7 +154,6 @@ https://g0v.hackmd.io/@china/book
 https://docs.google.com/spreadsheets/d/1iXoayl5JYfINp_nIOHQMLrifsIk8KjtuuXH8vLO6C70/edit
 
 https://hkgeotiles.com/map
-
 
 香港浸會大學歷史系「香港空間史研究計畫」團隊完成香港歷史空間數據平台 
 hkmaps.hk
@@ -153,13 +165,14 @@ https://www.historicalwalkhk.com/
 3D
 https://3d.map.gov.hk/
 
-# Taiwan
+# China
 
-Civic Tech TW
-https://civictech.tw/
+https://g0v.hackmd.io/@china/book
 
-Jothon
-https://g0v.hackmd.io/@jothon/intro/
+
+# Kazakhstan 哈薩克
+
+https://g0v.hackmd.io/ZiI8bwJIR-muqY4qHSP8lA?view
 
 
 # Philippines
@@ -173,10 +186,26 @@ https://www.facebook.com/share/p/5YmTcLYKjjenRy8t/
 Maphy bygelo™ is an open-source 3D civic atlas of the Philippines, transforming 369 public datasets into actionable insights across 42,048 barangays. From demographics, poverty, health, hazards, and infrastructure, Maphy maps critical social realities directly onto real-world terrain, helping communities, researchers, and decision-makers better understand how people and places are connected. Built independently and fully open-source for everyone.
 Explore the map here: https://bygelo.com/maphy/
 
+
+The Philippines as a strategy game, on a map of 7,136 land hexes. Cities, incomes, harvests, audits and public works are real published figures.
+https://civ.bettergov.ph/
+https://www.facebook.com/jason.e.torres/posts/pfbid02DwcFyjnVzaCgcQHmNeMcfU1fRrLqKMmdaMDcjx2oppE3dpBe9LdPHn8oukxTCFeal?locale=zh_TW
+
+## Community
+
+BetterGov.ph is a volunteer-driven civic technology and open-source movement making Philippine government data accessible, understandable, and actionable. Developers, researchers and organizers build this portal and other free public tools in the open, and anyone can join.
+https://bettergov.ph/
+
+https://www.facebook.com/groups/qgis.ph/
+
+# Malaysia
+
+Sinar Project
+https://sinarproject.org/
+
 # Singapore
 
 A web-based digital platform to visualize and model urban microclimate simulations to support urban planning in Singapore
 - https://cde.nus.edu.sg/arch-ucdl/researches/ucdl-microclimate-digital-platform/
 - https://www.shicheng.news/zh-hant/v/PrR8z#new
-- 2025.05 有邀請推動者來台北分享圖資圖台應用，分享影片可參考以下
-https://www.facebook.com/share/p/1BMzEPf4gS/
+- 2025.05 有邀請推動者來台北分享圖資圖台應用，分享影片可參考以下 https://www.facebook.com/share/p/1BMzEPf4gS/

@@ -2,11 +2,13 @@
 tags:
 ---
 
-# 哈薩克
+# Kazakhstan 哈薩克
 
+## Inrto
 
 https://youtu.be/1aBg71-QvsE
 
+## Projects
 
 Kazakhstan Zertteu Research Institute https://zertteu.org/
 Kazakhstan ProZakup / Kun Jarygy Coalition https://www.prozakup.kz/

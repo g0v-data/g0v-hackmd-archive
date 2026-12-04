@@ -2,7 +2,7 @@
 tags: hackathon, jothon
 ---
 
-# Now Coming 2027 g0v 黑客松｜1月 ~ 5 月
+# Now Coming 2027 g0v 黑客松｜1月 ~ 5月
 
 Registration 報名網址
 https://forms.gle/9gm3Jhtn4fZQ6kZy5
