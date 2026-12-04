@@ -22,4 +22,5 @@ tags: health
 - 介紹簡報：https://www.canva.com/design/DAG1j0HkzAA/UY9A4kiWfqLKrKfMtasdoA/view
 - 技術架構說明影片：https://youtu.be/bYB8wKl11ho
 - 技術架構圖：https://drive.google.com/drive/folders/1q-RtLZNMcHSduox7JiUtUO38Lhjvdmyw?usp=sharing
-- g0v Slack #medicineeasy
+- g0v Slack #medplain
+

@@ -2,6 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [HkAhuc3gfl](../../notes/OBh37o0iTgO-54U8y3OF3A.md) | [彙整蒐集] 藥品仿單白話文運動 專案素材 | 2026-12-04T20:32:06+00:00 | View mode |
 | [rkH7Ndlx7x](../../notes/HCUKHY4UTS2j2aQoPPWcyw.md) | 議題｜水環境｜工作文件 | 2026-12-04T18:58:00+00:00 | View mode |
 | [HJt-ZzgTGl](../../notes/1--0hK3sR56iH5YRxOXvrw.md) | Civic Tech Asia | 2026-12-04T18:37:24+00:00 | Book mode |
 | [BymubzgTzg](../../notes/RkYqGDleQQine_lSVRBreg.md) | Civic Tech Asia | 2026-12-04T18:37:13+00:00 | View mode |
@@ -138,7 +139,6 @@
 | [ByVZMFw1fx](../../notes/OsS4tKgzQAiluTAyG3LJNw.md) | 資料驅動對策手法 | 2026-06-10T13:41:29+00:00 | View mode |
 | [B1sUuR0xMe](../../notes/TcONfMZ6TvqCpF2ZjMbsgA.md) | 如何發起一個公民科技專案？ | 2026-06-10T13:41:17+00:00 | View mode |
 | [rkVsrqYNex](../../notes/RmNchdyyRw2cr09FfaUILg.md) | 專案孵化計畫 Civic Nest 5th | 2026-06-02T20:15:07+00:00 | View mode |
-| [HkAhuc3gfl](../../notes/OBh37o0iTgO-54U8y3OF3A.md) | [彙整蒐集] 藥品仿單白話文運動 專案素材 | 2026-06-02T20:13:58+00:00 | View mode |
 | [rJuLqpuIgl](../../notes/rywMmJtrSNa1w_pmsUJgzw.md) | AI 應用提案模板 | 2026-06-02T17:44:43+00:00 | View mode |
 | [rJWq9z_iJl](../../notes/3Cs0VrraTBOHqTGoDH3EUg.md) | 零世代資金池計畫 Generation Zero Vestment | 2026-05-31T23:41:43+00:00 | View mode |
 | [BJQltfPxMl](../../notes/T8BHGjiUTceSih2sHKUzbg.md) | 央廣法語節目記這者報導 g0v summit 2026 | 2026-05-29T13:48:40+00:00 | View mode |
