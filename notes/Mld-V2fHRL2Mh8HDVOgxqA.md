@@ -4,11 +4,13 @@ tags: tainan,
 
 # 台南
 
-## 社群
+## 社群與宣傳管道
 
 - 好想工作室 https://goodideas-studio.com/
 - 台南新芽 https://www.tnsprout.org/
 - 後壁 長短樹 https://www.facebook.com/share/1FyW9CMafc/
+- 南一中
+- 臺南女中
 
 ## 歷次籌辦活動
 

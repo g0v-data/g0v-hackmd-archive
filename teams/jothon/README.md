@@ -2,6 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [rJ_a81PlMg](../../notes/Mld-V2fHRL2Mh8HDVOgxqA.md) | 台南 | 2026-12-04T11:10:05+00:00 | View mode |
 | [S1GA9zuy7l](../../notes/J8vxR3qQQACUHUacPnfeDw.md) | 新竹 | 2026-12-04T10:53:29+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-04T10:35:30+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-03T22:26:54+00:00 | View mode |
@@ -79,7 +80,6 @@
 | [Bk_SXQmuGg](../../notes/TyQnLyy5R3SRvSFwLUvB7Q.md) | 社群小聚｜部落與聚落 | 2026-08-31T16:02:28+00:00 | View mode |
 | [Bk06N1PGfg](../../notes/Veor3T_3SiGyhlV8MA-crA.md) | 每月一次的週間晚上 AI x Civic Tech 分享 ┃ 籌備共筆 | 2026-08-30T11:54:57+00:00 | View mode |
 | [By7uRdPZlg](../../notes/ZQVAAa9CQv6-oa0BQIGLeQ.md) | 2026／07 至 10 月 第柒拾肆次公民科技跑咖松 | 2026-08-30T10:23:59+00:00 | View mode |
-| [rJ_a81PlMg](../../notes/Mld-V2fHRL2Mh8HDVOgxqA.md) | 台南 | 2026-08-30T09:11:25+00:00 | View mode |
 | [rkAGALAUK](../../notes/LHLAPHxjTt6Spp5LJr_zew.md) | 黑客松場地場勘 | 2026-08-30T08:44:15+00:00 | View mode |
 | [H1SmCW2v1e](../../notes/8B2i_h0iSKOvhBkR1FFHZw.md) | 移動松：巴士 / 火車 / 高鐵 / 船運 | 2026-08-12T11:29:07+00:00 | View mode |
 | [rknaiQh31x](../../notes/fnVPK_1zSDagP7RiacyZ9w.md) | 歷年 COSCUP 開源人年會 _ 擺攤 | 2026-08-07T10:41:03+00:00 | View mode |
