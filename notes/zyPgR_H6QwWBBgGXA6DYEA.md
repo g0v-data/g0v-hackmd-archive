@@ -3,10 +3,8 @@ tags: hackathon, jothon
 ---
 
 # 活動命名 Bookmode
-
-- [歷屆黑客松名稱一覽](https://jothon.g0v.tw/events/)[target=_blank]
-- [2030 年度各場次黑客松](https://g0v.hackmd.io/nj7oz0eBStm2LXH2YGCzZg?view)
-- [2029 年度各場次黑客松](https://g0v.hackmd.io/w-LMu6YbRk6GQx3B8kHp8Q?view)
+- [🔮 2030 年度各場次黑客松](https://g0v.hackmd.io/nj7oz0eBStm2LXH2YGCzZg?view)
+- [🔮 2029 年度各場次黑客松](https://g0v.hackmd.io/w-LMu6YbRk6GQx3B8kHp8Q?view)
 - [🔥🔥 2028 年度各場次黑客松](https://g0v.hackmd.io/jDcns09jQB-FGawwddNLkQ?view)
 - [2027/11 🔥 第捌拾次](https://g0v.hackmd.io/jXRW3NmPQISprRaOA6hphA?view)
 - [2027/07-10 第柒拾玖次公民科技跑咖松 g0v Civic Tech Hopping](https://g0v.hackmd.io/1thatkFaTByXWPkbi8JcZQ?view)
@@ -51,3 +49,4 @@ The Hackathon to the Ultimate Question of Life, The Universe, and Everything.](h
 - [2019/07 最旁邊黑客松](https://g0v.hackmd.io/4AvUhDS9ReqTJ3nnjIstdQ)
 - [2019/03 不顧北京反對黑客松](https://g0v.hackmd.io/SiDd1IzkSYyYsDywsfQJbA)
 - [2018/12 蜂蜜檸檬黑客松 Honey Lemonade Hackathon](https://g0v.hackmd.io/PvVIdzmlQNK0zd79ErlzNA?view)
+- [歷屆黑客松名稱一覽](https://jothon.g0v.tw/events/)[target=_blank]
