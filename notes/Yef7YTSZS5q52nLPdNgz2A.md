@@ -63,6 +63,7 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.] 1222 週二晚上 20:00 Cofacts 社群週會
 - [No.]
 - [No.] 1220 週日下午 Teemo 借用 202 室 & 二樓公用活動場地 (接洽 by chewei, Teemo)
+- [No.] 1219 週六晚上 [g0v 國會松｜台灣真的是亞洲的民主模範生嗎？](http://reurl.cc/rollXN)
 - [No.] [1219 週六下午 Cofacts 小聚](https://g0v.hackmd.io/135LoL1rRq-1m_ePEip6Uw)
 - [No.]
 - [No.] 1217 週四晚上 IVOD 實作工作坊 (接洽 by ronny, 雨婷)

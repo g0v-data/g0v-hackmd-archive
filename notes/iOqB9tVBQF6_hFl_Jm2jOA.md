@@ -12,6 +12,7 @@ tags: jothon,
 
 - [美西灣區小聚 g0v Bay Area](https://s.g0v.tw/bayarea)
 - [基隆](https://g0v.hackmd.io/N406TMGEQYKe9nK8bu26XQ?view)
+- [淡水河口與北海岸](https://g0v.hackmd.io/9JoM0eZqQ0eIa1Bpqd6WuA?view)
 - [馬祖與台北 2026.10](https://g0v.hackmd.io/RX60RSZcRWaxCV2nibuwIg?view)
 - [部落與聚落](https://g0v.hackmd.io/TyQnLyy5R3SRvSFwLUvB7Q?view)
 - [宜蘭 2026.07](https://g0v.hackmd.io/9j3nnWHZRbuXPH4HgscPRg?view)

@@ -15,9 +15,8 @@ g0v 台北社群空間
 
 場地影片：https://photos.app.goo.gl/bWPggzyyLnHLR7kn9
 
-![](https://g0v.hackmd.io/_uploads/SJxk57Ym-xx.jpg)
-![](https://g0v.hackmd.io/_uploads/Syblc7Y7Zge.jpg)
-![](https://g0v.hackmd.io/_uploads/BkxecXK7Zgg.jpg)
+![](https://g0v.hackmd.io/_uploads/rJgEv-8xeQx.jpg)
+![](https://g0v.hackmd.io/_uploads/SyW4PbIexmx.jpg)
 
 
 
