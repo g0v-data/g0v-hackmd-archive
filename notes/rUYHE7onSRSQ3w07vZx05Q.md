@@ -101,6 +101,9 @@ https://ai.ichefpos.com/restaurant-intelligence
 生物多樣性
 https://www.facebook.com/share/1ENM4VeX3U/
 
+板塊教學
+https://www.facebook.com/share/p/1E7VFKccyc/
+
 照片分享，動漫與電影場景取景地點
 https://www.facebook.com/share/1F2MEwDG2K/
 
