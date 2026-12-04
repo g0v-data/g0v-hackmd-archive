@@ -13,7 +13,7 @@ tags: hackathon, jothon
 
 ![](https://g0v.hackmd.io/_uploads/rkktJ7mdzl.png)
 
-初步構想：員林 / 二林 / 斗六 / 北港 / 埔里 / 中興新村 / 苗栗市 / 豐原 / 烏日
+初步構想：員林 / 二林 / 斗六 / 北港 / 埔里 / 中興新村 /  豐原 / 烏日
 
 ### 7/17 週六下午 彰化員林鎮
 
@@ -34,7 +34,9 @@ tags: hackathon, jothon
 
 ### 10/16 週六下午 金門
 
-### 10/17 週日下午 臺中豐原
+
+### 10/19 週二晚上 臺中豐原
+
 
 ### 11/07 週六上下午
 - g0v 第捌拾次黑客松 Hackath80n & Civic Tech Day https://g0v.hackmd.io/@jothon/civictechon
