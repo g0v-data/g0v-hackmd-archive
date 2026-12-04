@@ -28,10 +28,8 @@ https://g0v.hackmd.io/@jothon/intro/
 - [g0v 貢獻者成就系統](https://badge.g0v.tw/)
 
 ### 找專案
+- [civictech.tw<br>臺灣公民科技專案資料庫](https://civictech.tw/)
 - [坑 Keng / 專案 Project 的大小事](https://g0v.hackmd.io/@jothon/keng/)[target=_blank]
-- [900+ 次提案 / 搜尋介面](https://chunyenhuang.github.io/awesome-g0v-projects/#/)
-- [200+ 個專案 / 連結](https://sheet2site.com/api/v3/index.php?key=1Qm1u2kRpqEtWAHyQJWMFf0NKPx0HMOhb8uBDbLfUKoM)[target=_blank]
-- [200+ 個專案<br>20 個影響力類別的分布圓餅圖](https://app.awesome-table.com/-MnVz4_I6B5OzsFZUcaq/view)
 - [200+ 個專案<br>依照憲政五院部會架構](https://g0v.hackmd.io/@jothon/forms-of-government/)[target=_blank]
 - [專案圖鑑 - 用簡報方式製作各個專案的介紹頁面](https://docs.google.com/presentation/d/1S4rWtCGAe99Vy_bLd6CjuHtAdrCYzN1k7TqhIrG-u5g/edit#slide=id.g19bfd91926b_0_3)
 - [數位解方策略及工具推薦 / 揉合公民權的公民科技專案策略](https://docs.google.com/spreadsheets/d/1P1sCLPAQP9hUwMFVGzneg9lAIFLoYe_arsmgdUy23FA/edit)
@@ -75,12 +73,17 @@ https://g0v.hackmd.io/@jothon/intro/
 - [大松與揪松團的收支表](https://jothon.g0v.tw/transaction/)
 - [訂閱揪松團電子報](https://g0vjothon.substack.com/)
 
-## 專案：零時小學校
+### 長期關注議題
+- [預決算資料議題](https://g0v.hackmd.io/@jothon/budget/)
+- [水環境議題](https://g0v.hackmd.io/@jothon/water)
+
+## 工作小組：零時小學校
 
 - [20240828 講座分享簡報](https://docs.google.com/presentation/d/1DK4-Dsnrjy29X1fEogvYaDFXW_uaUODpf-vquzq874c/edit)[target=_blank]
 - [零時小學校網站](https://sch001.g0v.tw/)
 - [零時小學校 LINE 官方帳號](https://lin.ee/mffftkf)
 - [[整合盤點] edu 行動者、團體單位、活動計畫、海外社群、歷年黑客松活動、題目與專案](https://g0v.hackmd.io/gJfzexShS7OHAOBBy5rTJw)
+- [零時小學校專案孵化計畫](https://g0v.hackmd.io/@jothon/nest/)
 
 ## chewei 分享內容
 - [2025 分享簡報](https://docs.google.com/presentation/d/1mANJhj61C0HUD4Q0Fip8sorSi43rBnsnPKGKtSRA3yQ/edit)
