@@ -45,6 +45,28 @@ Qoc liveliness demo
 
 ![](https://g0v.hackmd.io/_uploads/Hyet_Uayl7x.png)
 
+![](https://g0v.hackmd.io/_uploads/SJMcYTkemx.png)
+
+![](https://g0v.hackmd.io/_uploads/Hy2kqp1gQg.png)
+
+# ROS 2 security
+
+SROS包含下面三種 DDS 功能:
+- encryption (加密)
+- authentication (認證)
+- access control (存取控制)
+
+SROS 繼承 DDS Security 三種設定檔案:
+- identity: 認證身份的工具，public/private key
+- permission: 權限設定，可以存取哪些 topic
+- governance： 設定 global 的安全策略，所有 node 都必須要遵守
+
+SROS 有兩個概念來包含這些檔案:
+- keystore: 存放 global 的設定和 CA 的 public & private key
+- enclave: 「安全飛地」的概念，一個 keystore 內可以有多個 enclave，有獨立的 config 和 key，確保不會受到彼此影響
+
+
+
 
 
 
