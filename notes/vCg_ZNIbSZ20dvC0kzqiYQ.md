@@ -155,6 +155,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 後續應可再寄送書籍至書店
     - 20261125 已寄送面紙包與一本沒有人
     - 不太確定是否為內閱型書籍
+    - 20261205 chewei 有遇到書店經營者，有介紹
 - 台南市友愛街好想工作室
     - 有寄放摺頁
     - ![](https://g0v.hackmd.io/_uploads/HJswQPsoZx.jpg)
@@ -217,6 +218,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261125 chewei 寄出面紙包至臺北市西門町飛地書店；11/30 chewei 有實際擺拜訪，店員有分享 2-3 天發完 20 包，之後可評估頻率數量
 - 20261125 chewei 寄出面紙包至嘉義市東區洪雅書房
 - 20261205 Lulu 預計把面紙包放到國立陽明交通大學科技與社會研究所
+- 20261205 chewei 有提供面紙包在 臺北市萬華一碼 IMMA
 
 
 ### 【待詢問】文宣品寄放地點
@@ -228,9 +230,10 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 真的書店，20261205 chewei 有拿面紙包樣品給店家
     - 臺北市條通 濕地一樓的文宣品橋面
     - https://www.instagram.com/reel/DgWoOERSsH_/?lqvp=Zng5MWlsemZ4Z2cw
-    - 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
+    - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
+    - 民樂書坊 https://www.facebook.com/share/1GPVd5Cmyd
     - 公館誠品
-    - 松菸誠品，臨櫃要上班時間 11:00-10:00
+    - 松菸誠品，臨櫃詢問，要上班時間 11:00-10:00
     - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
     - 萬隆 https://www.facebook.com/share/p/1Ew6zU7BWZ/
     - 台北場所清單 https://storemap.puma.taipei/
