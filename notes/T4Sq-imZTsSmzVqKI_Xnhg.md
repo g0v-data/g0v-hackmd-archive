@@ -21,6 +21,7 @@ tags: 詐騙
     - https://news.cts.com.tw/cts/general/202508/202508272507092.html 
     - 高鐵也有公告暫停台灣pay付款了 
         - https://www.thsrc.com.tw/ArticleContent/04030b4c-f45a-47e8-bd62-5c84f4288681
+- 假短劇 App https://www.facebook.com/share/v/1FpwPmMgKs/
 - 蒐集聲音資料 https://www.facebook.com/share/r/j1i8Lv4b52g6eicq/
 - 民生用電詐騙案件例如：欠費未繳或假冒收款帳號
 - 謊稱民眾資料遭冒用，向民眾蒐集個資
