@@ -1,0 +1,2 @@
+32win 001com
+<a href="https://32win-001.com/">32win</a> tin rằng mỗi ngày đều là cơ hội để bạn viết tiếp phiên bản tốt hơn của chính mình. Đừng ngại thử sức, đừng vội bỏ cuộc trước những nhịp chững ban đầu – chỉ cần giữ vững tinh thần chủ động, mọi nỗ lực rồi sẽ tạo nên khác biệt.
