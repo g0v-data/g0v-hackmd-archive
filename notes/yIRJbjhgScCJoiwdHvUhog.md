@@ -88,3 +88,10 @@ https://karamome.com/
 https://thc1006.github.io/sch001-108platform/
 
 ---
+
+## (預計提案) 藥品仿單白話文運動
+
+簡介：解構艱深藥品仿單，幫助患者理解，減少民眾、醫療人員負擔。
+
+https://g0v.hackmd.io/OBh37o0iTgO-54U8y3OF3A?view
+
