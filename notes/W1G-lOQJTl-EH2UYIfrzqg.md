@@ -132,6 +132,7 @@ Tokyo
 - 2府：大阪府、京都府
 - 5縣：兵庫縣、奈良縣、和歌山縣、滋賀縣、三重縣
 - 探討大阪區劃 https://www.facebook.com/share/1MkcRUBowb/
+- https://www.facebook.com/share/1CnsgESRcB/
 - 兵庫縣 https://g0v.hackmd.io/pctpoYVFSSm_o8Kydk4NwQ?view
 
 ### 九州 / 沖繩 / 島嶼
