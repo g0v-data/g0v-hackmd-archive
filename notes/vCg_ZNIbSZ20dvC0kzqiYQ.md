@@ -216,6 +216,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261125 chewei 寄出面紙包至花蓮光復_彼心書店
 - 20261125 chewei 寄出面紙包至臺北市西門町飛地書店；11/30 chewei 有實際擺拜訪，店員有分享 2-3 天發完 20 包，之後可評估頻率數量
 - 20261125 chewei 寄出面紙包至嘉義市東區洪雅書房
+- 20261205 Lulu 預計把面紙包放到國立陽明交通大學科技與社會研究所
 
 
 ### 【待詢問】文宣品寄放地點
@@ -224,6 +225,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
 - 預計詢問 臺北
+    - 真的書店，20261205 chewei 有拿面紙包樣品給店家
     - 臺北市條通 濕地一樓的文宣品橋面
     - https://www.instagram.com/reel/DgWoOERSsH_/?lqvp=Zng5MWlsemZ4Z2cw
     - 民樂書坊https://www.facebook.com/share/1GPVd5Cmyd
