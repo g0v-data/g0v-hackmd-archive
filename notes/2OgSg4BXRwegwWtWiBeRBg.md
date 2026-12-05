@@ -180,6 +180,7 @@ http://cpc.people.com.cn/BIG5/n1/2022/0811/c64387-32499836.html
 ## 中國軍事體系
 
 ### 組織架構與任命
+- 五個戰區 https://youtu.be/f2fZ1yat9E0
 - 中共中央軍委副主席
 - 東部戰區司令員
 
