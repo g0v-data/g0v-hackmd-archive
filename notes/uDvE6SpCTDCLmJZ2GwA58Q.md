@@ -363,6 +363,8 @@ https://www.facebook.com/media/set?set=oa.409037272263694&type=3
 - https://www.facebook.com/share/p/1Gq3FwBevk/?mibextid=wwXIfr
 - 日本東京開蓋構想
     - https://www.facebook.com/share/1PE9MoZVp7/?mibextid=wwXIfr
+    - https://www.facebook.com/profile.php?id=61597094517261&locale=zh_TW
+    - https://www.facebook.com/norihisa.minagawa/posts/pfbid02irK2BJEMFYhUoASQfcd8GoceNG65DGeE9JWhUEQppdYHXVLkNChCTguMGJL9VnE4l?locale=zh_TW
 - 日本 排水上方軌道運輸 chiba https://www.facebook.com/share/r/toAmi3j7E4LSJjw9/
 - Victoria 高架橋加掛自行車道 https://www.facebook.com/share/v/mmx3dpbGH4YF5fRA/ https://www.facebook.com/share/v/33Ja8u164HrnmEro/
 - 曼徹斯特 https://en.wikipedia.org/wiki/Castlefield_Viaduct
