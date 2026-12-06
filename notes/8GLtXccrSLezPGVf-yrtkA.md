@@ -1,0 +1,3 @@
+Kenner Fence Company is the best fencing installation and repair contractor in Kenner, Louisiana, and the surrounding areas. We have earned this coveted status by providing excellent craftsmanship, outstanding customer service, and affordable pricing. Our organization of experienced fencing installation and repair contractors is the most trustworthy in the business and has years of expertise working with the numerous kinds of fencing installation and repair projects in homes and businesses all over the Kenner Area.
+
+https://kennerfencecompany.com/fence-installation-and-repair-kenner/
