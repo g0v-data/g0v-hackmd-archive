@@ -15,11 +15,10 @@
 
 
 
-12/2 Costco逛街 + 雪玲兔烤雞
+## 12/2 Costco逛街 + 雪玲兔烤雞
 
 
-12/8(二) * 品田牧場卡比獸可以訂位，品田9號是公休日選週二 + 逛SOGO三麗鷗造景 +三麗鷗狗狗派對
-狗狗派對只開到12/14
+## 12/8(二) * 品田牧場卡比獸可以訂位，品田9號是公休日選週二 + 逛SOGO三麗鷗造景 +三麗鷗狗狗派對 狗狗派對只開到12/14
 
 ![](https://g0v.hackmd.io/_uploads/B1Cxebyx7e.png)
 
@@ -27,16 +26,14 @@
 ![](https://g0v.hackmd.io/_uploads/BJh-e-ygml.png)
 
 
+12/11(三) 大安森林公園點燈活動+吃飯+ 買眼鏡布
 
 
-12/11(五) 如果這天交屋，感覺可以1800準時在大安站，約新北惡魔城
-吃的話簡單一點 吾時•食 5 10 10 牛肉麵
-
-有牛排麵跟布丁燒 可以訂位19:10
-![](https://g0v.hackmd.io/_uploads/rkxKNgb1eXl.png)
+![](https://g0v.hackmd.io/_uploads/r19RS9GxXg.png)
 
 
-![](https://g0v.hackmd.io/_uploads/HygurgZJlml.png)
+![](https://g0v.hackmd.io/_uploads/BJCqB5fgXl.png)
+
 
 
 12/12(六) 幫筆記迷路小孩演唱會，小姐姐仙女請跟馬小姐尖叫
@@ -53,7 +50,17 @@
 
 12/19(六) 桃園 Xpart + 華固名品城 (如衝突參訪蝗蟲家，可20號)
 
-12/23(三) 大安森林公園點燈活動+吃飯
+
+
+
+12/11(五) 如果這天交屋，感覺可以1800準時在大安站，約新北惡魔城
+吃的話簡單一點 吾時•食 5 10 10 牛肉麵
+
+有牛排麵跟布丁燒 可以訂位19:10
+![](https://g0v.hackmd.io/_uploads/rkxKNgb1eXl.png)
+
+
+![](https://g0v.hackmd.io/_uploads/HygurgZJlml.png)
 
 
 12/25(五) 暫定青花嬌+裕隆城
