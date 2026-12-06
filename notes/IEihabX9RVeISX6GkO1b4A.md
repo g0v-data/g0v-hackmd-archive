@@ -21,6 +21,7 @@ https://www.facebook.com/kbronews04
 
 高雄市
 https://youtube.com/@ebabycatv
+https://www.facebook.com/share/1EGCRCPY3L/
 
 屏東縣_
 https://www.facebook.com/share/v/1C2Mw9EoEG/

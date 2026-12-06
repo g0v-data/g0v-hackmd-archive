@@ -253,6 +253,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 台南
     - 政大書店
     - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
+    - 白河 白丁書店https://www.facebook.com/share/1EsiVcCY7A/
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
 - 獨立書店清單
