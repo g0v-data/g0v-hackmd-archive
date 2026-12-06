@@ -8,12 +8,14 @@ tags: 2026 跨年松,
 本篇筆記屬於 [跨年松 BookMode](/@Percy314159/croissant-bookmode/%2F%40Percy314159%2Fcroissant-introduce) 系列共筆，若想瞭解往年的跨年松，可以點選 [連結](/@Percy314159/croissant-bookmode/%2F%40Percy314159%2Fcroissant-introduce) 前往 BookMode 共筆。
 
 :::info
-跳坑簽到：Percy,Hau 
+跳坑簽到：Percy、Hau、Dong、、
 :::
 
 :::warning
 報名簽到：
 - Percy
+- Dong
+
 :::
 
 ## 緣起
@@ -107,6 +109,7 @@ tags: 2026 跨年松,
 ### 零籌
 - 時間：2026/12/06（日）晚上19:00
 - 位置：線上會議
+- 上線簽到：Dong
 - 討論事項：
     - 蒐集想參加的人對活動有什麼期待
         - 想參加嗎？
