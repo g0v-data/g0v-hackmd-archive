@@ -2,8 +2,9 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-07T22:41:19+00:00 | View mode |
+| [H15AzGuqbl](../../notes/9j3nnWHZRbuXPH4HgscPRg.md) | 社群小聚｜宜蘭 | 2026-12-07T22:18:33+00:00 | View mode |
 | [H1tGn4LBS](../../notes/BNHyH7ESSxSlu12BV2U9TQ.md) | g0v 台北社群空間 _ 場地租借規則<br>g0v 社群小松歡迎借用 | 2026-12-07T21:55:41+00:00 | View mode |
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-07T21:02:38+00:00 | View mode |
 | [SyJi0ww7zg](../../notes/bHWPJT4YQve1VT36x5v4kQ.md) | 澎湖 | 2026-12-07T18:41:34+00:00 | View mode |
 | [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2026-12-07T18:38:24+00:00 | View mode |
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-07T17:32:44+00:00 | View mode |
@@ -103,7 +104,6 @@
 | [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-07-23T08:16:39+00:00 | Book mode |
 | [rkPVhuZq-g](../../notes/g9CD-XBKRnOUXEPlMnJxEQ.md) | 社群申請 2026 g0v Summit 擺攤的共筆 | 2026-07-23T08:16:22+00:00 | View mode |
 | [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-07-22T05:36:07+00:00 | View mode |
-| [H15AzGuqbl](../../notes/9j3nnWHZRbuXPH4HgscPRg.md) | 社群小聚｜宜蘭 | 2026-07-19T14:36:59+00:00 | View mode |
 | [H1bnkat5gx](../../notes/-fZHED2CSp6qcfxfw9lhWQ.md) | 20251207 公民科技社群聚會暨鏈結資料文獻臺灣譯本發表會_活動資訊與共筆 | 2026-07-11T13:56:31+00:00 | View mode |
 | [rkIy4GaGGg](../../notes/TtTBDAu3T124JhL4jPC3Nw.md) | 20260712 SITCON Camp 社群博覽會 _ 擺攤 | 2026-07-08T09:24:40+00:00 | View mode |
 | [rkHhn_dkL](../../notes/bLZZA8HlQcWZyjbgvRS6ig.md) | g0v 坑主小聚 / 坑主大補帖 | 2026-07-05T14:34:13+00:00 | View mode |

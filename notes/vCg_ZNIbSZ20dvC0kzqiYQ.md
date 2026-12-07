@@ -71,7 +71,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 【機構單位_並非常態對外開放】台北市 g0v 台北社群空間、台大城鄉所所圖書室、台大意識報社團、松山高中校刊社團、中山女中校刊社團、師大附中校刊社團、建國中學校刊社團
     - 【機構單位_圖書機構_不一定進得去_屬於自行採購圖書】中研院圖書館、台大圖書館、政大傳圖、陽明交大陽明校區圖書館、陽明交大新竹校區圖書館
 - 感謝寄放社群文宣品：
-    - 台北市 NPOHUB 聚落、台北市西門町飛地書店、台北市左轉有書、台北市屯屯書店、台北市法國信鴿書店、Lightbox 攝影圖書室、台北市唐山書店、台北市文山社區大學
+    - 台北市 NPOHUB 聚落、台北市一碼 IMMA、台北市西門町飛地書店、台北市左轉有書、台北市屯屯書店、台北市法國信鴿書店、Lightbox 攝影圖書室、台北市唐山書店、誠品書店台大店、台北市文山社區大學
     - 新北高工圖書館的零食分享區
     - 馬祖南竿西尾半島物產店、馬祖南竿_交隴半山．離島書店
     - 宜蘭頭城大溪漁港旁海波浪社群空間、宜蘭五結宜蘭青年創生基地、宜蘭市城鄉潮間帶書店
@@ -94,7 +94,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 國立臺灣大學圖書館
     - 有一本館藏，但不可外借
         - https://ntu.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991039387569304786&context=L&vid=886NTU_INST:886NTU_INST&lang=zh-tw&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=LibraryCatalog&query=any,contains,%E6%9D%8E%E6%A2%85%E5%90%9B&offset=0
-    - TODO 評估電話詢問，若再捐贈數本，能否作為開放借閱？
+    - Todo 評估電話詢問，若再捐贈數本，能否作為開放借閱？
 - 政大傳圖/NCCU Mass Communication Lib.
     - 有一本，可外借
         - https://nccu.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991021722740405721&context=L&vid=886NCCU_INST:886NCCU_INST&lang=zh-tw&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,%E6%B2%92%E6%9C%89%E4%BA%BA&offset=0
@@ -106,7 +106,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - https://nycu.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991004264515906772&context=L&vid=886UST_NYCU:886UST_NYCU&lang=zh-tw&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,%E6%9D%8E%E6%A2%85%E5%90%9B&offset=0
 - 2025.12 ky 有捐一本 MG 的書到美國灣區的文教中心圖書館
     - https://www.ocac.gov.tw/OCAC/SubSites/Pages/VDetail.aspx?site=ad4b003b-2a11-4a19-a14e-42f11fecae70&nodeid=972&pid=4710
-    - 注意！美國一般公立圖書館不收捐書他們會賣掉換錢 
+    - 注意！美國一般公立圖書館不收捐書，他們會賣掉換錢 
 - 20251221 chewei 致贈給牯嶺街書香市集攤位_高中社團_松山高中校刊社
 - 20251221 chewei 致贈給牯嶺街書香市集攤位_高中社團_中山女中校刊社
 - 20251221 chewei 致贈給牯嶺街書香市集攤位_高中社團_師大附中校刊社
@@ -221,7 +221,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261205 Lulu 預計把面紙包放到國立陽明交通大學科技與社會研究所
 - 20261205 chewei 有提供面紙包在 臺北市萬華一碼 IMMA
     - Todo 有內閱書籍區，找時間拿去放
-- 20261206 chewei 有洽詢誠品公館店，可寄放面紙包
+- 20261206 chewei 有洽詢誠品台大店，可寄放面紙包
     - 可能每次拿去的時候，至櫃台先跟店員講，由店員放，比較不像是例如唐山書店的話，chewei 是都自己放
 
 
@@ -236,7 +236,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - NPOHUB 附近
         - 真的書店
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
-            - 20261205 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
+            - 20261207 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
     - 中山區伊通街街區，chewei 預計寄信詢問
         - 重本書店 Weight Books
         - here 伊通街
@@ -247,12 +247,15 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 書屋花甲
         - 葉子咖啡
         - here 溫州街
-        - here 
     - 師大
         - here work&coffee 台電大樓店
+        - 小白兔唱片行
+        - 就諦書屋
+            - 也詢問是否能致贈內閱書籍
     - 景美萬隆
-        - https://www.facebook.com/share/p/1Ew6zU7BWZ/
+        - 山中客廳 https://www.facebook.com/share/p/1Ew6zU7BWZ/
     - 木柵政大
+        - 找 https://team-taiwan.app/
     - 西門町
         - 草率書店 Pretty Fly Books 
     - 赤峰街
@@ -265,6 +268,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 松菸誠品，臨櫃詢問，要上班時間 11:00-10:00
         - here 市政府松隆
         - 市民書店
+    - 松山火車站附近，OCF 附近
+        - 找 https://team-taiwan.app/ 
     - 士林
         - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
         - here work&coffee 士林中正店
@@ -273,6 +278,16 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 台北場所清單 https://storemap.puma.taipei/
 - 淡水與北海岸
     - 淡海新市鎮，程氏古厝
+- 宜蘭
+    - 森本屋
+    - 默默書店
+    - 春陽號
+    - 嶼伴書間
+    - 小間書菜
+    - 哲思書棧
+    - 文邑二手書店
+    - 旅人書店
+    - 舊書櫃
 - 花蓮場所
     - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
     - https://www.facebook.com/share/1Lpt4Y8X7e/
