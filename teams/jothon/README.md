@@ -2,7 +2,8 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-07T20:59:12+00:00 | View mode |
+| [H1tGn4LBS](../../notes/BNHyH7ESSxSlu12BV2U9TQ.md) | g0v 台北社群空間 _ 場地租借規則<br>g0v 社群小松歡迎借用 | 2026-12-07T21:55:41+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-07T21:02:38+00:00 | View mode |
 | [SyJi0ww7zg](../../notes/bHWPJT4YQve1VT36x5v4kQ.md) | 澎湖 | 2026-12-07T18:41:34+00:00 | View mode |
 | [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2026-12-07T18:38:24+00:00 | View mode |
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-07T17:32:44+00:00 | View mode |
@@ -223,7 +224,6 @@
 | [Sk9f2CxBn](../../notes/aqy-4gAESNi0uHlVxUHb-w.md) | 1-1 What is g0v? ｜ 公民科技專案與社群手冊｜Civic Tech Project & Community Handbook | 2025-09-14T03:22:38+00:00 | View mode |
 | [H1OdUj7ogx](../../notes/Pi4IQ5h2QIyM4rLE9vUImA.md) | 5-4-2 德國 | 2025-09-14T03:20:13+00:00 | View mode |
 | [HkLpbsQjgl](../../notes/oQOr-CyeSTOmWuRPQGbqkA.md) | 5-2-1 從 g0v 孕育下一代數位公民 | 2025-09-14T02:53:49+00:00 | View mode |
-| [H1tGn4LBS](../../notes/BNHyH7ESSxSlu12BV2U9TQ.md) | g0v 台北社群空間 _ 場地租借規則<br>g0v 社群小松歡迎借用 | 2025-09-11T04:51:08+00:00 | View mode |
 | [B1lXR0BYee](../../notes/wx2UDJnoQWiKfN_twevGOg.md) | g0v Hackath69n<br>台灣零時政府第陸拾玖次<br>防災韌性黑客松<br>暨公民科技青年培力<br>職涯探索工作坊 | 2025-09-09T20:12:58+00:00 | Book mode |
 | [Hkut9Z4wke](../../notes/WFx5TZJxTDqmlTmjMWfaBw.md) | 20250308 SITCON 擺攤 & 申請開放式議程 | 2025-09-09T14:23:08+00:00 | View mode |
 | [BkXpYEnNge](../../notes/-HWKtlHXQnq6B5uaOOcNRQ.md) | [並未參加] 7/12 擺攤籌備 | 2025-09-09T14:23:01+00:00 | View mode |

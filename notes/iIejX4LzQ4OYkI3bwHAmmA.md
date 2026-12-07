@@ -124,6 +124,7 @@ more: https://github.com/g0v/vTaiwan-hono/issues
 ### FAQ優化：
 
 
+(patch 1已收錄)
 #### Q: 什麼是廣聽？它和一般討論有何不同？
 A: 簡單來說：**「廣聽」(Broad Listening)，就是把「廣播」(Broacasting)的方向反過來**——不是讓一個極端觀點的人對一百萬人說話，而是讓一百萬人彼此聽見，像兩三個人對話一樣 [^1][^3]。
 
@@ -152,6 +153,19 @@ A: 有些人可能會覺得，在公共議題論壇上，要發表完整、周�
 
 #### Q: 如果要搭配線上或實體的審議活動，要怎麼做？
 A: Civic Talk的議題簡介支援Markdown格式，你可以放上活動的說明網頁超連結和報名表單的超連結。建立議題時，也可以搭配活動日期，選擇設定討論截止日期。當討論截止後，該議題就不能再變更說明、提出新的公民意見、投票或改投，當意見書和票數達到門檻，平台會建立意見綜整報告，也會完整保留意見、投票的紀錄。
+
+
+(patch 2)
+#### Q: 在Civic Talk平台中，如何操作如「AI幫幫忙」等站外流程？
+A: 要操作「AI幫幫忙」等站外流程，手機或平板上可安裝chatGPT, Claude等App，在App和Civic Talk網頁之間切換。參考以下說明：
+
+- [在 iPhone 上打開的 App 之間切換](https://support.apple.com/zh-tw/guide/iphone/iph1a1f981ad/ios)
+- [尋找、開啟及關閉 Android 裝置上的應用程式](https://support.google.com/android/answer/9079646?hl=zh-Hant)
+
+電腦可使用瀏覽器的「分頁」功能，多開一個分頁，用來和你的慣用AI對話。參考以下說明：
+
+- [Firefox分頁瀏覽](https://support.mozilla.org/zh-TW/kb/Firefox%20%E5%88%86%E9%A0%81%E7%80%8F%E8%A6%BD)
+- [管理Chrome分頁](https://support.google.com/chrome/answer/2391819?hl=zh-Hant&co=GENIE.Platform%3DDesktop#zippy=%2C%E9%96%8B%E5%95%9F%E6%96%B0%E5%88%86%E9%A0%81)
 
 
 ## vTaiwan 審議大會成果報告

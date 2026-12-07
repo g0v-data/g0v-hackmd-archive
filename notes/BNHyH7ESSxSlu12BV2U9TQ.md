@@ -20,10 +20,11 @@ g0v 揪松團於 2019 年 9 月開始，在 [NPO Hub](https://www.npohub.taipei/
 
 場地影片：https://photos.app.goo.gl/bWPggzyyLnHLR7kn9
 
-![](https://g0v.hackmd.io/_uploads/r1x1eYwgbxx.jpg)
+![](https://g0v.hackmd.io/_uploads/Hy6ncjVl7l.png)
+
 
 :::info
-#### A：二樓 202 （桌椅模式可支持 24 位，單純放椅子可舉辦 40 人講座）
+#### A：二樓 202 （桌椅模式可支持 24 位，單純放椅子可舉辦 35 人講座）
 :::
 - [樂捐方案暫定] 
     - 請盡可能樂捐贊助費用，例如借用一次樂捐 180 元以上，優先支付於此空間的 水費、電費、垃圾處理費、網路費
@@ -67,7 +68,7 @@ g0v 揪松團於 2019 年 9 月開始，在 [NPO Hub](https://www.npohub.taipei/
 
 | 空間|照片 |
 | -------- | -------- |
-|2 F 202（20-40 人） | ![](https://g0v.hackmd.io/_uploads/Bki9YHhoyg.jpg) 相簿：https://photos.app.goo.gl/FM1QAXe9q71qXVvh9 |
+|2 F 202（20-30 人） | ![](https://g0v.hackmd.io/_uploads/rynBsiNl7l.png) 相簿：https://photos.app.goo.gl/FM1QAXe9q71qXVvh9 |
 |4 F 廚房（24 人）`image：丹麥學者選觀團`|![](https://g0vhackmd.blob.core.windows.net/g0v-hackmd-images/upload_96b1b942a553251e2270c70d035c00e8)|
 |2 F 影響力工場（40-70 人）| ![](https://s3-ap-northeast-1.amazonaws.com/g0v-hackmd-images/uploads/upload_d39568632ed64b64da08505c5fdd400a.jpg) |
 |2 F 影響力論壇（24-45 人）|![](https://s3-ap-northeast-1.amazonaws.com/g0v-hackmd-images/uploads/upload_eeab5d39e77be2f9627cdce26019556d.jpg)| (1) 投影機、麥克風*2、Apple TV (2)
