@@ -68,15 +68,15 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.] 1220 週日下午 Teemo 借用 202 室 & 二樓公用活動場地 (接洽 by chewei, Teemo)
 - [No.] 1219 週六晚上 [g0v 國會松｜台灣真的是亞洲的民主模範生嗎？](http://reurl.cc/rollXN)
 - [No.] [1219 週六下午 Cofacts 小聚](https://g0v.hackmd.io/135LoL1rRq-1m_ePEip6Uw)
-- [No.]
+- [No.] 
 - [No.] 1217 週四晚上 IVOD 實作工作坊 (接洽 by ronny, 雨婷)
 - [No.]
 - [No.] 1215 週二晚上 20:00 Cofacts 社群週會
 - [No.]
+- [No.] 1211 週五晚上 [AAIF 台灣開源技術社群 - 技術討論小聚](https://luma.com/aaif-taiwan) (接洽 by chewei, macJack)
 - [No.] 1210 週四晚上 F4: functional thursday 社群活動 (接洽 by chewei)
-- [No.] 1209 週三晚上 [AAIF 台灣開源技術社群 - 技術討論小聚](https://luma.com/aaif-taiwan) (接洽 by chewei, macJack)
 - [No.]
-- [No.] 1206 週日下午至晚上 wikidata 社群活動 (接洽 by chewei, allen)
+- [No.156] 1206 週日下午至晚上 wikidata 社群活動 (接洽 by chewei, allen)
 - [No.155] 1205 週六上下午 CRC 數位韌性活動 (接洽 by chewei, crc 團隊)
 - ⚠️ 注意 ! 12/04 週五晚上 18:30 聚落環境消毒
 - [No.154] 1203 週四上午 河溪網交流會議 (接洽 by chewei)
