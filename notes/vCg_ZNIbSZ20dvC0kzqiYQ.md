@@ -220,6 +220,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261125 chewei 寄出面紙包至嘉義市東區洪雅書房
 - 20261205 Lulu 預計把面紙包放到國立陽明交通大學科技與社會研究所
 - 20261205 chewei 有提供面紙包在 臺北市萬華一碼 IMMA
+    - 有內閱書籍區，可以找時間拿去放
 - 20261206 chewei 有洽詢誠品公館店，可寄放面紙包
 
 
@@ -228,18 +229,48 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 ### 【待詢問】文宣品寄放地點
 
 - https://team-taiwan.app/
-- 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
+- 預計詢問 澎湖
+    - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
+    - https://g0v.hackmd.io/@jothon/meetup/https%3A%2F%2Fg0v.hackmd.io%2FdfgqzLtBSraAjWSlpZxJZw%3Fview
 - 預計詢問 臺北
-    - 真的書店，20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
-    - 臺北市條通 濕地一樓的文宣品橋面
-    - https://www.instagram.com/reel/DgWoOERSsH_/?lqvp=Zng5MWlsemZ4Z2cw
-    - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
-    - 民樂書坊 https://www.facebook.com/share/1GPVd5Cmyd
-    - 公館誠品
-    - 松菸誠品，臨櫃詢問，要上班時間 11:00-10:00
-    - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
-    - 萬隆 https://www.facebook.com/share/p/1Ew6zU7BWZ/
+    - NPOHUB 附近
+        - 真的書店
+            - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
+            - 20261205 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
+    - 中山區伊通街街區，chewei 預計寄信詢問
+        - 重本書店 Weight Books
+        - here 伊通街
+    - 臺北市條通，屯屯附近
+        - 濕地，一樓的文宣品橋面
+        - 朋丁 pon ding 臺北市中山區正得里中山北路一段53巷6號
+    - 台大公館
+        - 書屋花甲
+        - 葉子咖啡
+        - here 溫州街
+        - here 
+    - 師大
+        - here work&coffee 台電大樓店
+    - 景美萬隆
+        - https://www.facebook.com/share/p/1Ew6zU7BWZ/
+    - 木柵政大
+    - 西門町
+        - 草率書店 Pretty Fly Books 
+    - 赤峰街
+        - 奎府聚書店 Kimotsi
+        - 春秋書店
+    - 迪化街
+        - 民樂書坊，大同區民樂街153號1樓 https://www.facebook.com/share/1GPVd5Cmyd
+        - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
+    - 東區與信義計畫區
+        - 松菸誠品，臨櫃詢問，要上班時間 11:00-10:00
+        - here 市政府松隆
+        - 市民書店
+    - 士林
+        - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
+        - here work&coffee 士林中正店
+        - 銘傳大學
+    - 北投
     - 台北場所清單 https://storemap.puma.taipei/
 - 淡水與北海岸
     - 淡海新市鎮，程氏古厝
@@ -247,6 +278,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
     - https://www.facebook.com/share/1Lpt4Y8X7e/
 - 中永和
+    - 永和社區大學
     - 待詢問 永和小小書房
     - 待詢問 永和綠書店
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
@@ -476,10 +508,17 @@ The NOBODY Movement: Civic Hackers and Digital Activism in Taiwan
 
 ． ． ． ． ．
 
-若您願意接收贈書，或是支持公民科技文宣品寄放，再請您填寫以下表單，提供給我們收件地址資訊、品項種類，我們會接續寄送物品置給您，感謝🙏
+若您願意接收贈書，或是支持公民科技文宣品寄放，再請您填寫以下表單，提供給我們收件地址資訊、品項種類，我們會接續寄送物品給您，感謝🙏
+
+【表單】公民科技書籍與文宣品寄放場所推薦
+https://forms.gle/bBxBfiiooGsfjTa38
+
+． ． ． ． ．
 
 揪松團的網站
 https://jothon.g0v.tw/about/
+臺灣公民科技資料庫
+https://civictech.tw/
 
 ---
 
