@@ -4,6 +4,7 @@ Vad händer när filmens berättelser, musikens visuella identitet och digital s
 
 Exklusiva och varumärkesbaserade spel representerar en särskild del av den digitala spelindustrin. Deras utveckling kombinerar tekniska innovationer med immateriella rättigheter, grafisk design och berättande. Samtidigt behöver produkternas visuella egenskaper skiljas från deras matematiska konstruktion och ekonomiska risker.
 
+![](https://g0v.hackmd.io/_uploads/H1kAmWEeml.png)
 
 
 ## Vad kännetecknar exklusiva casinospel?

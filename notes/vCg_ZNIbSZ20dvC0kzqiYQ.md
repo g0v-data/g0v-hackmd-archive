@@ -214,11 +214,15 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 202611?? chewei 有路過寄放面紙包在 lightbox 攝影圖書室
     - 有路過可自己補或放信箱
     - 不曉得是否適合放沒有人書籍
+    - 20261206 有把面紙包放在信箱
 - 20261125 chewei 寄出面紙包至花蓮光復_彼心書店
 - 20261125 chewei 寄出面紙包至臺北市西門町飛地書店；11/30 chewei 有實際擺拜訪，店員有分享 2-3 天發完 20 包，之後可評估頻率數量
 - 20261125 chewei 寄出面紙包至嘉義市東區洪雅書房
 - 20261205 Lulu 預計把面紙包放到國立陽明交通大學科技與社會研究所
 - 20261205 chewei 有提供面紙包在 臺北市萬華一碼 IMMA
+- 20261206 chewei 有洽詢誠品公館店，可寄放面紙包
+
+
 
 
 ### 【待詢問】文宣品寄放地點
@@ -227,7 +231,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 預計詢問 澎湖縣馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
 - 預計詢問 臺北
-    - 真的書店，20261205 chewei 有拿面紙包樣品給店家
+    - 真的書店，20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
     - 臺北市條通 濕地一樓的文宣品橋面
     - https://www.instagram.com/reel/DgWoOERSsH_/?lqvp=Zng5MWlsemZ4Z2cw
     - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
@@ -254,6 +258,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 政大書店
     - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
     - 白河 白丁書店https://www.facebook.com/share/1EsiVcCY7A/
+    - 城南https://www.facebook.com/share/1BKtM2tr2M/
+    - 學甲區 田中書店 https://www.facebook.com/share/1FBC7NXMDw/
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
 - 獨立書店清單
@@ -344,7 +350,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 待詢問
     - https://www.iseeyou.org.tw/contact
         - 待詢問
-- 台北市中山區 here
+- 台北市 here
 - 新北市板橋區讀享，有固定閱覽書的樣子 https://www.facebook.com/share/p/1JY7sFEds3/ 
 - [待詢問] 桃園 
     - https://www.facebook.com/share/p/1Cu7cnsHq7/
