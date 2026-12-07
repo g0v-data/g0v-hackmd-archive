@@ -167,6 +167,13 @@ wikidatatw.kktix.cc/events/ami2026
 
 ---
 
+12/12 週六下午 2026 撒奇萊雅語 Wikidata 人工智慧應用辭彙表發表會 Sakizaya's glossary of Artificial Intelligence
+- 時間：2026 年 12 月 12 日下午一點半至五點 (活動兩點正式開始)
+- 地點：017 Cafe' (花蓮縣花蓮市博愛街325號)
+- 報名連結：https://wikidatatw.kktix.cc/events/szy2026
+
+---
+
 12/12 週六下午 14:00-16:00｜熱科技冷復仇：女性主義民防韌性工作坊 
 - 報名連結：https://www.accupass.com/event/2611120327401619674002
 - 時間｜12/12（六）14:00-16:00
