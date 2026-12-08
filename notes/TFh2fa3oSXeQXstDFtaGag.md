@@ -85,9 +85,9 @@ https://trailpaint.org/stories/taiwan-missionaries/
 ⠀
 伊比斯將沿途見聞整理成文，1876年發表〈福爾摩沙之旅〉；隔年，他還未滿25歲便因病去世，此後名字沉寂超過一個世紀。《1875．福爾摩沙之旅》首度由俄文直接中譯，也讓這份十九世紀臺灣少見的田野紀錄，重新回到中文讀者面前。
 ⠀
-馬偕 https://photos.app.goo.gl/af7M1gur7tMVrDdj7
-馬偕博士 George Leslie Mackay
-https://trailpaint.org/stories/taiwan-missionaries/
+馬偕 
+https://g0v.hackmd.io/VE2tHhJCSoG-61QtWzzPFQ?view
+
 張聰明
 https://www.facebook.com/share/p/1BugN7czw3/
 
