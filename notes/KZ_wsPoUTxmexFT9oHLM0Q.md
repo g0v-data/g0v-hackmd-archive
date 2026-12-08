@@ -40,7 +40,7 @@ g0v 零時政府是自台灣發起、多中心化的公民科技社群，關心�
 
 ### 第三步：[g0v Slack](https://join.g0v.tw/)
 * 提供者：g0v 社群
-* 用途：g0v 日常討論的主要地方，每個專案通常都有自己的頻道。加入後可以先到 #hello-world 頻道自我介紹，說說你關心的議題和擅長的事。不想加入也可以先看[公開頻道的封存](https://g0v-slack-archive.g0v.ronny.tw/)。
+* 用途：g0v 日常討論的主要地方，每個專案通常都有自己的頻道。加入後可以先到 #self-intro 頻道自我介紹，說說你關心的議題和擅長的事。不想加入也可以先看[公開頻道的備份](https://g0v-slack-archive.g0v.ronny.tw/)。
 * 加入方式說明：[如何加入 g0v Slack](https://g0v.hackmd.io/@jothon/joing0vslack)
 
 ### 第四步：[g0v 零時政府黑客松](https://jothon.g0v.tw/)
