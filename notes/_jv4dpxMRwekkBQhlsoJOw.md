@@ -14,3 +14,6 @@ https://akan.tw/ivoting.html
 https://github.com/FroggyTaipei/froggy-service
 https://www.facebook.com/share/p/19yHh2F5AZ/
 https://youtu.be/L5KXYopqpv8
+
+商業方案
+https://www.facebook.com/share/p/1JCzuC7sSe/
