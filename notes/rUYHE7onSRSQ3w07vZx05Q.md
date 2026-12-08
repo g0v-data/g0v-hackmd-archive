@@ -131,6 +131,9 @@ https://apps.apple.com/tw/developer/kang-wu/id1261000921
 https://play.google.com/store/apps/developer?id=ABCsense&hl=zh_TW
 https://www.youtube.com/watch?v=1vM9WozwU3c
 
+鹿茸產業推廣
+https://www.facebook.com/share/p/1DinQ2STcG/
+
 
 ### 【有使用開放資料的民間專案，且有提供免費使用方案，且具有一定的公共意義】
 

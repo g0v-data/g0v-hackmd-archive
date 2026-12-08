@@ -45,6 +45,14 @@ https://linktr.ee/g0vjothon
 - https://www.facebook.com/permalink.php?story_fbid=pfbid02anT7tiYqigWmhdoNBVenHpW3kj6imEbPFx5WBwxd1ny1ew2NM9DJisfwQptg7Qxdl&id=61587673071547
 
 ---
+2026-12-12 Omarchy Taipei：DHH 對談與安裝工作坊
+
+- 時間：14:00–17:00
+- 地點：台北市（詳細地址於報名核准後提供）
+- 主辦：Omarchy Taipei
+- 報名：https://luma.com/kffw9oz7
+- 活動介紹：14:00 有 Omarchy 安裝工作坊，想動手試試的朋友可以帶筆電。15:30，Omarchy 的創作者 DHH 會透過即時視訊加入現場對談，接著是社群短講，也歡迎來交流 Linux 桌面設定與使用心得。不需要有 Omarchy 使用經驗。
+- --
 
 12/03 週四晚上 台灣資料科學社群版聚 - 台北場 十二月聚會
 - 活動報名網址：https://www.accupass.com/event/2611030323381134308029
