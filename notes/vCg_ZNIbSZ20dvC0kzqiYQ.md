@@ -272,6 +272,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 市民書店
     - 松山火車站附近，OCF 附近
         - 找 https://team-taiwan.app/ 
+    - 南港
+        - 中信園區 金石堂書店 https://www.facebook.com/share/p/1K8pLkX2H2/
     - 士林
         - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
         - here work&coffee 士林中正店
