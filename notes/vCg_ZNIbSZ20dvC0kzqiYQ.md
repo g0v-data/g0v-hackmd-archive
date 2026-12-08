@@ -232,6 +232,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
     - https://g0v.hackmd.io/@jothon/meetup/https%3A%2F%2Fg0v.hackmd.io%2FdfgqzLtBSraAjWSlpZxJZw%3Fview
+- 基隆
+    - 魚曰 https://www.facebook.com/share/1Jakq2THe5/
 - 預計詢問 臺北
     - NPOHUB 附近
         - 真的書店
