@@ -481,6 +481,8 @@ https://g0v.hackmd.io/@jothon/bookcrossing
 我們定期寄送物資過去
 
 :::danger
+入口頁面
+https://g0v.hackmd.io/@jothon/spot
 推薦表單
 https://forms.gle/bBxBfiiooGsfjTa38
 :::
