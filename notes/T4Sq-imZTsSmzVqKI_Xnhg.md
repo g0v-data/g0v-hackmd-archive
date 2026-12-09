@@ -131,6 +131,12 @@ https://www.facebook.com/share/p/1CXJYRKK5C/
 
 用 AI 來浪費詐騙集團時間
 - https://youtu.be/ZUDBAnOPXU0
+- 澳洲的 AI 反詐騙專案 Apate.ai
+    - 利用生成式 AI 模擬潛在受害者，與詐騙人員進行對話，一方面消耗詐騙者的時間，另一方面蒐集詐騙話術、可疑網址及帳戶等情資。
+    - 專案官網：https://www.apate.ai/
+    - 技術分享：https://www.cloudflare.com/connect/2026/session/disrupting-scam-and-fraud-networks-with-armies-of-ai-agents-on-cloudflare/
+- 相關開源專案（非同一團隊）：https://github.com/mlapis/replytrap
+
 
 摘自貼文：預防老年詐騙，原來可以去在地銀行、地政事務所，幫長輩登記身分證註記管控，若外匯交易會有提醒警示、匯款須通知緊急聯絡人，教人被詐騙時如何應對。
 - 　https://www.facebook.com/BlueWhiteSlippers/posts/pfbid0WTjSq8SkhYzhZA54zy6Nni2zk4oRrWGkkBpcEJo2Zhj6UztksHNA4vS8M1dMp9P5l
