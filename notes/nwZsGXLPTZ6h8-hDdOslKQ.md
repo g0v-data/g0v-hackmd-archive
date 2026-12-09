@@ -2,3 +2,5 @@
 
 **1F08-3 / 8E29-2 (human validation).** Five annotators each labeled 48 units, yielding 240 judgments across 120 units (80 randomly sampled, 40 challenging), with two annotators per unit. The annotators agreed on 107 of 120 units (89.2%). The semantic scorer used in Tables 1–2 matched 98 of these 107 consensus labels (91.6%, Wilson 95% CI [84.8%, 95.5%]).
 
+**1F08-1 / 24B0.（Related work).** Patil et al. test whether edited answers can be recovered through image and question rephrasing. AUVIC evaluates selective identity forgetting and retention, particularly in group photos. ULBench probes the same visual concept through short-answer naming, multiple-choice recognition, and indirect questions. After MMUnlearner, the model misidentifies Kate Winslet in a free-form answer but still selects her in multiple choice. This recognition advantage disappears when the image is removed. Our central finding is that residual access after unlearning can be detected simply by changing the format of a standard, non-adversarial question about the same real image.
+

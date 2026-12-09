@@ -36,7 +36,8 @@ https://www.vtaiwan.tw/jitsi
     - 目前已經設計完成！
     - 已發佈到新的網站，會在社群媒體上完成更新！
 6. [Civic Talk 測試](/AOQfOmJmS-mcgr2LR4dLQA) 
-    - 目前正在測試一個新的線上公共議題審議平台 
+    - 目前正在研發一個新的線上公共議題審議平台 
+    - [FAQ](https://civic.vtaiwan.tw/faq)共筆協作中
 7. [Frankly 測試](/HVEdPVQqQHqVwvFECg7sRg)
     - 目前正在測試一個新的線上審議分組視訊會議平台
 8. [vTawian Github Project專案儀表板](https://github.com/orgs/g0v/projects/2)
