@@ -223,6 +223,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - Todo 有內閱書籍區，找時間拿去放
 - 20261206 chewei 有洽詢誠品台大店，可寄放面紙包
     - 可能每次拿去的時候，至櫃台先跟店員講，由店員放，比較不像是例如唐山書店的話，chewei 是都自己放
+- 20261209 chewei 有致贈一本沒有人給 臺北市立永春高中圖書館
+- 20261209 chewei 有請兩位熟悉信義南港的朋友，詢問寄放店家與場所
+    - 等待回報場所名稱
 
 
 ### 【待詢問】文宣品寄放地點
@@ -301,6 +304,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 待詢問 永和小小書房
     - 待詢問 永和綠書店
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
+- 新竹
+    - Codpy 北部分部，新竹市東區寶山路150巷3-2號 https://www.facebook.com/profile.php?id=61573927680100
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
     - 太麻里 https://www.facebook.com/share/1N6TEB94qy/
