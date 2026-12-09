@@ -5,13 +5,18 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: 
+參與者 Participants: Peter, Bestian, Tim, Soth
+![](https://g0v.hackmd.io/_uploads/Hynxa2LeQe.png)
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
 
 自我介紹：
 
+- Peter: 實習律師, 要去東京參加研討會, 很高 興在機場也能參加
+- Bestian: vTaiwan工程開發, 休息, 自學家長
+- Tim: 我是 TFC 擔任 IT 工程師，對 網站開發、區塊鏈 感興趣
+- Soth說: 在藥商擔任行政業務, 在車上
 
 
 ::: success
@@ -68,6 +73,8 @@ https://www.vtaiwan.tw/jitsi
 - 成功拿到 TWNIC 200,000 元新台幣的補助
 - 預算缺口會與諾曼自由基金會爭取
 - 接下來可以來討論相關的工作事項。
+
+[TAIDE 審議工作者使用AI最佳實踐手冊，共筆協作中！](https://g0v.hackmd.io/Kdc3j28WQJenKxwARu5e6A)
 
 
 ## 工程確認
@@ -146,3 +153,6 @@ A: 要操作「AI幫幫忙」等站外流程，手機或平板上可安裝chatGP
 
 - [Firefox分頁瀏覽](https://support.mozilla.org/zh-TW/kb/Firefox%20%E5%88%86%E9%A0%81%E7%80%8F%E8%A6%BD)
 - [管理Chrome分頁](https://support.google.com/chrome/answer/2391819?hl=zh-Hant&co=GENIE.Platform%3DDesktop#zippy=%2C%E9%96%8B%E5%95%9F%E6%96%B0%E5%88%86%E9%A0%81)
+
+
+#### Q: 

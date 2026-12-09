@@ -193,6 +193,11 @@ https://youtube.com/shorts/VXAttXZ8H0A
 
 ### 【開源開放類，登載沒啥問題】登載後即刪除
 
+千人現場即時互動系統 (live-stage-interact)
+https://www.facebook.com/share/r/1KNwqkDoHr/
+
+校園快速表單與報名收據系統
+https://www.facebook.com/share/p/1Jme13cs6f/
 
 校內平板管理
 https://www.facebook.com/share/1EVq2CSjrP/
