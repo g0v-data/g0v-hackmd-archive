@@ -2,32 +2,32 @@
 
 | 序號 | 標題 | 編輯時間 | 建立時間 |
 | ---- | --- | ------ | ------------
-| 1 | [Interview w/ Dignity in Difference](../notes/RTDQajuxSpS_f3VQYNfFmQ.md) | 2026-12-08T07:35:37+00:00 | 2026-12-08T06:48:19+00:00 |
-| 2 | [TAIDE 審議工作者使用AI最佳實踐手冊](../notes/Kdc3j28WQJenKxwARu5e6A.md) | 2026-12-04T20:58:10+00:00 | 2026-12-02T11:40:51+00:00 |
-| 3 | [0924 立法院座談會發言稿共筆](../notes/6GPyGN8VTOuGmFE5cdue2A.md) | 2026-09-23T11:54:42+00:00 | 2026-09-18T07:18:51+00:00 |
-| 4 | [2026 vTaiwan 到花蓮玩](../notes/Eg5K7JxkStGETO3jNbDYWw.md) | 2026-08-22T06:39:43+00:00 | 2026-07-25T05:11:16+00:00 |
-| 5 | [Untitled](../notes/j7SqJT2QQK2ZtVDd4wNGQw.md) | 2026-07-25T05:31:41+00:00 | 2026-07-25T05:31:00+00:00 |
-| 6 | [20260702 vTaiwan Sharing w/ Nigeria](../notes/ax7BvY-1S-SCF78JlpBamQ.md) | 2026-06-25T13:58:36+00:00 | 2026-06-25T13:10:04+00:00 |
-| 7 | [vtaiwan 2026 新專案 civic talk](../notes/u6Z7tvLKTzWYSH49YTCw1A.md) | 2026-06-24T10:42:25+00:00 | 2026-05-30T13:50:27+00:00 |
-| 8 | [AI、社群媒體與言論審查：vTaiwan x TFGA 線上討論與意見徵集 線上即時紀錄](../notes/6zKUbFPmQA-FPPYy-6tY9Q.md) | 2026-05-10T03:41:55+00:00 | 2025-08-11T10:29:12+00:00 |
-| 9 | [vtaiwan 電子報大共筆](../notes/GnT4_W9_Slm5v1i9oiyP2g.md) | 2026-05-06T11:21:45+00:00 | 2026-05-06T08:54:57+00:00 |
-| 10 | [「Sensemaker意見綜整器」使用說明(V3)](../notes/AzK-iLF2RA-hJpo6LkAirA.md) | 2026-05-06T07:01:38+00:00 | 2026-04-20T22:40:45+00:00 |
-| 11 | [「Sensemaker意見綜整器」使用說明(V1)](../notes/6mzxQkY3Sr6ILYSfSMsqVg.md) | 2026-04-20T22:41:20+00:00 | 2025-07-07T01:59:56+00:00 |
-| 12 | [Interview with Bella Wexler](../notes/UUpZPGrhQW25hfL5w97EmQ.md) | 2026-04-01T02:05:37+00:00 | 2026-04-01T02:01:27+00:00 |
-| 13 | [Cloudflare 兩頭接：LINE Bot × OpenClaw 專案工程實作方案](../notes/OVEmESCwSjWl3LwGnYE3Gw.md) | 2026-03-29T08:41:46+00:00 | 2026-03-27T05:15:05+00:00 |
-| 14 | [vTaiwan的 LINE bot: NewsAgora](../notes/tj4Q3X8iTe2HOAeARcHoCw.md) | 2026-03-29T08:36:46+00:00 | 2026-03-26T11:33:26+00:00 |
-| 15 | [Meeting Mel Stein from  Wir sind der Osten 紀錄](../notes/meAYLgqDRu6juXtU9K1-mg.md) | 2026-03-26T12:08:59+00:00 | 2026-03-23T09:00:02+00:00 |
-| 16 | [「SenseMaker意見綜整器」使用說明(V2)](../notes/vjYMEjYqRmGfYc0hScQkWg.md) | 2025-11-12T11:00:32+00:00 | 2025-09-02T22:30:28+00:00 |
-| 17 | [vTaiwan in Facing the Ocean 2025](../notes/QQeA5m3ATrK-Luqm3GdlKQ.md) | 2025-09-13T21:58:05+00:00 | 2025-09-10T11:06:26+00:00 |
-| 18 | [「Agora Citizen公民審議平台」使用說明(V1)](../notes/JNyULIFAQK6XgQADc2G7JQ.md) | 2025-09-04T06:51:53+00:00 | 2025-09-03T05:19:34+00:00 |
-| 19 | [AI 用於數位公民參與經驗共筆](../notes/nJUYukWFSWuEsG-XQalHcA.md) | 2025-07-11T15:43:15+00:00 | 2025-06-03T17:12:28+00:00 |
-| 20 | [vtaiwan x Tech for Good Asia 合作](../notes/PdvNjkLlSd-WytXN_otWbQ.md) | 2025-06-25T12:03:38+00:00 | 2025-04-16T11:27:45+00:00 |
-| 21 | [vTaiwan 網站更新後的治理機制](../notes/HxWF11d4Tz-AfHb3yjwQKg.md) | 2025-06-16T09:15:52+00:00 | 2025-06-16T06:18:25+00:00 |
-| 22 | [vTaiwan 的 Ghost 要怎麼管理](../notes/FEbWXWWVTgOrSqG0n4wDeg.md) | 2025-05-18T03:32:53+00:00 | 2025-04-30T11:55:44+00:00 |
-| 23 | [vTaiwan x Prof.Francios Taddei](../notes/gcFMYistRviGGoERCctU-Q.md) | 2025-05-07T03:29:50+00:00 | 2025-05-07T03:28:21+00:00 |
-| 24 | [vTaiwan標準化流程](../notes/1mTkWp_MS0KBXkmCNYKjxA.md) | 2025-04-30T12:21:28+00:00 | 2025-04-30T12:18:26+00:00 |
-| 25 | [vTaiwan Luma 活動頁設定教學](../notes/JLFmtnhoRDaPg-VV0ilbxQ.md) | 2025-04-23T15:02:53+00:00 | 2025-04-23T14:28:25+00:00 |
-| 26 | [vTaiwan 網站改版，啟動！](../notes/Q3_hgovyRHusEq8-3nomPQ.md) | 2025-04-23T11:25:57+00:00 | 2025-03-15T07:22:19+00:00 |
+| 1 | [vTaiwan 網站改版，啟動！](../notes/Q3_hgovyRHusEq8-3nomPQ.md) | 2026-12-09T02:59:36+00:00 | 2025-03-15T07:22:19+00:00 |
+| 2 | [Interview w/ Dignity in Difference](../notes/RTDQajuxSpS_f3VQYNfFmQ.md) | 2026-12-08T07:35:37+00:00 | 2026-12-08T06:48:19+00:00 |
+| 3 | [TAIDE 審議工作者使用AI最佳實踐手冊](../notes/Kdc3j28WQJenKxwARu5e6A.md) | 2026-12-04T20:58:10+00:00 | 2026-12-02T11:40:51+00:00 |
+| 4 | [0924 立法院座談會發言稿共筆](../notes/6GPyGN8VTOuGmFE5cdue2A.md) | 2026-09-23T11:54:42+00:00 | 2026-09-18T07:18:51+00:00 |
+| 5 | [2026 vTaiwan 到花蓮玩](../notes/Eg5K7JxkStGETO3jNbDYWw.md) | 2026-08-22T06:39:43+00:00 | 2026-07-25T05:11:16+00:00 |
+| 6 | [Untitled](../notes/j7SqJT2QQK2ZtVDd4wNGQw.md) | 2026-07-25T05:31:41+00:00 | 2026-07-25T05:31:00+00:00 |
+| 7 | [20260702 vTaiwan Sharing w/ Nigeria](../notes/ax7BvY-1S-SCF78JlpBamQ.md) | 2026-06-25T13:58:36+00:00 | 2026-06-25T13:10:04+00:00 |
+| 8 | [vtaiwan 2026 新專案 civic talk](../notes/u6Z7tvLKTzWYSH49YTCw1A.md) | 2026-06-24T10:42:25+00:00 | 2026-05-30T13:50:27+00:00 |
+| 9 | [AI、社群媒體與言論審查：vTaiwan x TFGA 線上討論與意見徵集 線上即時紀錄](../notes/6zKUbFPmQA-FPPYy-6tY9Q.md) | 2026-05-10T03:41:55+00:00 | 2025-08-11T10:29:12+00:00 |
+| 10 | [vtaiwan 電子報大共筆](../notes/GnT4_W9_Slm5v1i9oiyP2g.md) | 2026-05-06T11:21:45+00:00 | 2026-05-06T08:54:57+00:00 |
+| 11 | [「Sensemaker意見綜整器」使用說明(V3)](../notes/AzK-iLF2RA-hJpo6LkAirA.md) | 2026-05-06T07:01:38+00:00 | 2026-04-20T22:40:45+00:00 |
+| 12 | [「Sensemaker意見綜整器」使用說明(V1)](../notes/6mzxQkY3Sr6ILYSfSMsqVg.md) | 2026-04-20T22:41:20+00:00 | 2025-07-07T01:59:56+00:00 |
+| 13 | [Interview with Bella Wexler](../notes/UUpZPGrhQW25hfL5w97EmQ.md) | 2026-04-01T02:05:37+00:00 | 2026-04-01T02:01:27+00:00 |
+| 14 | [Cloudflare 兩頭接：LINE Bot × OpenClaw 專案工程實作方案](../notes/OVEmESCwSjWl3LwGnYE3Gw.md) | 2026-03-29T08:41:46+00:00 | 2026-03-27T05:15:05+00:00 |
+| 15 | [vTaiwan的 LINE bot: NewsAgora](../notes/tj4Q3X8iTe2HOAeARcHoCw.md) | 2026-03-29T08:36:46+00:00 | 2026-03-26T11:33:26+00:00 |
+| 16 | [Meeting Mel Stein from  Wir sind der Osten 紀錄](../notes/meAYLgqDRu6juXtU9K1-mg.md) | 2026-03-26T12:08:59+00:00 | 2026-03-23T09:00:02+00:00 |
+| 17 | [「SenseMaker意見綜整器」使用說明(V2)](../notes/vjYMEjYqRmGfYc0hScQkWg.md) | 2025-11-12T11:00:32+00:00 | 2025-09-02T22:30:28+00:00 |
+| 18 | [vTaiwan in Facing the Ocean 2025](../notes/QQeA5m3ATrK-Luqm3GdlKQ.md) | 2025-09-13T21:58:05+00:00 | 2025-09-10T11:06:26+00:00 |
+| 19 | [「Agora Citizen公民審議平台」使用說明(V1)](../notes/JNyULIFAQK6XgQADc2G7JQ.md) | 2025-09-04T06:51:53+00:00 | 2025-09-03T05:19:34+00:00 |
+| 20 | [AI 用於數位公民參與經驗共筆](../notes/nJUYukWFSWuEsG-XQalHcA.md) | 2025-07-11T15:43:15+00:00 | 2025-06-03T17:12:28+00:00 |
+| 21 | [vtaiwan x Tech for Good Asia 合作](../notes/PdvNjkLlSd-WytXN_otWbQ.md) | 2025-06-25T12:03:38+00:00 | 2025-04-16T11:27:45+00:00 |
+| 22 | [vTaiwan 網站更新後的治理機制](../notes/HxWF11d4Tz-AfHb3yjwQKg.md) | 2025-06-16T09:15:52+00:00 | 2025-06-16T06:18:25+00:00 |
+| 23 | [vTaiwan 的 Ghost 要怎麼管理](../notes/FEbWXWWVTgOrSqG0n4wDeg.md) | 2025-05-18T03:32:53+00:00 | 2025-04-30T11:55:44+00:00 |
+| 24 | [vTaiwan x Prof.Francios Taddei](../notes/gcFMYistRviGGoERCctU-Q.md) | 2025-05-07T03:29:50+00:00 | 2025-05-07T03:28:21+00:00 |
+| 25 | [vTaiwan標準化流程](../notes/1mTkWp_MS0KBXkmCNYKjxA.md) | 2025-04-30T12:21:28+00:00 | 2025-04-30T12:18:26+00:00 |
+| 26 | [vTaiwan Luma 活動頁設定教學](../notes/JLFmtnhoRDaPg-VV0ilbxQ.md) | 2025-04-23T15:02:53+00:00 | 2025-04-23T14:28:25+00:00 |
 | 27 | [豆腐小魚 0325 會議](../notes/xVZQaHAkQQGPqBJUEC6rLA.md) | 2025-04-19T15:48:40+00:00 | 2025-03-25T14:05:39+00:00 |
 | 28 | [3/31 監察院國家人權委員會分眾座談](../notes/sfNZiShNRZCXURBF3ueVUg.md) | 2025-04-19T09:53:22+00:00 | 2025-03-24T11:41:05+00:00 |
 | 29 | [vTaiwan 5/23 議題小聚](../notes/1ZFSjEsIT3mOCgbFk2fo5w.md) | 2025-04-04T04:28:38+00:00 | 2025-04-01T09:35:57+00:00 |

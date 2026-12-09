@@ -22,18 +22,23 @@ https://www.vtaiwan.tw/jitsi
     - 活動咖的最愛
     - 如果有公民團體與組織想要合作也可以看過來！
     - 目前也在進行 [AI 用於數位公民參與經驗](/nJUYukWFSWuEsG-XQalHcA) 的收集！
-3. [vTaiwan 網站改版，啟動！](/Q3_hgovyRHusEq8-3nomPQ)
+
+2. [TAIDE 審議工作者使用AI最佳實踐手冊，共筆協作中！](https://g0v.hackmd.io/Kdc3j28WQJenKxwARu5e6A)
+    - 訪問審議對話引導師和公民科技開發者
+    - 舉辦座談會
+    - 製作手冊
+4. [vTaiwan 網站改版，完工！](/Q3_hgovyRHusEq8-3nomPQ)
     - 目標是打造新的 vTaiwan 網站
-    - 結合 blog、媒體資源、活動發佈、建立線上活動與討論等功能
+    - 結合 blog、媒體資源、活動發佈、視訊轉錄與記錄等功能
     - [vTaiwan 網站更新後的治理機制](/HxWF11d4Tz-AfHb3yjwQKg)也在建立中
     - 讓不會寫程式的人也可以加入貢獻者！
-4. [vTaiwan 主視覺更新](/UqGh6pAUTwuNFr1RE21Rtw)
+5. [vTaiwan 主視覺更新](/UqGh6pAUTwuNFr1RE21Rtw)
     - 目前已經設計完成！
-    - 會發佈到新的網站，並在社群媒體上完成更新！
-5. [Frankly 測試](/HVEdPVQqQHqVwvFECg7sRg)
-    - 目前正在測試一個新的線上會議
+    - 已發佈到新的網站，會在社群媒體上完成更新！
 6. [Civic Talk 測試](/AOQfOmJmS-mcgr2LR4dLQA) 
-    - 目前正在測試一個新的線上公共議題討論平台 
+    - 目前正在測試一個新的線上公共議題審議平台 
+7. [Frankly 測試](/HVEdPVQqQHqVwvFECg7sRg)
+    - 目前正在測試一個新的線上審議分組視訊會議平台
 8. [vTawian Github Project專案儀表板](https://github.com/orgs/g0v/projects/2)
 9. 如果想要提案怎麼辦？
     - 目前的 vTaiwan 很歡迎與數位工具相關的公共討論！

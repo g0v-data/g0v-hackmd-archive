@@ -7,7 +7,11 @@ tags: vtaiwan
 - 目前的 vtaiwan 網站在功能上其實已經不符合目前社群的發展方向，與 [name=tofus] 討論後，希望重新建立新的網站。[name=peter]
 - 目前預計從網站的願景與相關的功能開始思考，逐步形成新的網站架構與功能。[name=peter]
 ## 網站現狀
-- 目前網站是用 vue 寫的，是由 au 跟其他夥伴寫的。
+- 2025前的網站是用 vue 寫的，是由 au 跟其他夥伴寫的。
+- 2025由 tofus, joey 和 bestian 更新過一個版本。
+- 2026由 betian, terry 重構，並實 作 tofus 的主視覺更新, 即是目前線上的穩定版本。
+
+https://www.vtaiwan.tw
 
 
 ## 目前成果
@@ -117,3 +121,12 @@ tags: vtaiwan
 
 ### Action-list
 - 訂閱更新
+
+
+## 2026最新進展
+
+- 前後端已完全整合，並解決2025版本的資安漏洞。
+- 新網站案已部署上線
+
+專案網址: https://github.com/g0v/vTaiwan-hono
+網站: https://www.vtaiwan.tw

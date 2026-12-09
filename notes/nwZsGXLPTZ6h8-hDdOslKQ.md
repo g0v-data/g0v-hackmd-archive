@@ -1,0 +1,4 @@
+**1F08-2/4 (model coverage).** We reran all five parameter-update methods on Qwen3-VL-4B, InternVL3-8B, and LLaVA-OneVision-7B using the same 15 concepts. We also tested MMUnlearner on Qwen2-VL-7B. The four LoRA methods changed multiple-choice access by at most 0.004. MMUnlearner produced the clearest cross-probe gaps, with conservative lower-bound confidence intervals excluding zero on four of five backbones. At this setting, the InternVL3 and LLaVA runs exceeded the 5-percentage-point retain tolerance.
+
+**1F08-3 / 8E29-2 (human validation).** Five annotators each labeled 48 units, yielding 240 judgments across 120 units (80 randomly sampled, 40 challenging), with two annotators per unit. The annotators agreed on 107 of 120 units (89.2%). The semantic scorer used in Tables 1–2 matched 98 of these 107 consensus labels (91.6%, Wilson 95% CI [84.8%, 95.5%]).
+
