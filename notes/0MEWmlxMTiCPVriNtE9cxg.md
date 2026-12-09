@@ -86,7 +86,7 @@ https://www.vtaiwan.tw/jitsi
 
 Civic Talk 建立第六個流程環節：「倡議行動」，發想共筆中：https://g0v.hackmd.io/WmOPHN7sRRGlSQO_DdJ2tQ
 
-> 我這週六預計會和Terry視訊討論這部份的規劃 [name=Bestian]
+> 我這週六預計會和Terry視訊討論這部份的工程規劃 [name=Bestian]
 
 
 ## Co-working小任務(延續上週)
