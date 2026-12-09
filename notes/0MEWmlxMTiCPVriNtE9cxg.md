@@ -62,7 +62,12 @@ https://www.vtaiwan.tw/jitsi
 
 ### 與 Dignity in Difference 交流
 - [Interview w/ Dignity in Difference](/RTDQajuxSpS_f3VQYNfFmQ)
+- 今天他們可能會上線來討論
 
+### TWNIC 社群計畫
+- 成功拿到 TWNIC 200,000 元新台幣的補助
+- 預算缺口會與諾曼自由基金會爭取
+- 接下來可以來討論相關的工作事項。
 
 
 ## 工程確認
