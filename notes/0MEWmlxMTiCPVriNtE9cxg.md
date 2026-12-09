@@ -67,7 +67,6 @@ https://www.vtaiwan.tw/jitsi
 
 ## 工程確認
 
-
 ### 確認Civic Talk原始站，能夠順利重導向到新站
 
 相關PR: https://github.com/v-taiwan/civic-talk/pull/11
@@ -81,6 +80,13 @@ https://www.vtaiwan.tw/jitsi
 
 原始站: https://civic-talk.pages.dev/
 新站: https://civic.vtaiwan.tw
+
+
+### Civic Talk的下一步
+
+Civic Talk 建立第六個流程環節：「倡議行動」，發想共筆中：https://g0v.hackmd.io/WmOPHN7sRRGlSQO_DdJ2tQ
+
+> 我這週六預計會和Terry視訊討論這部份的規劃 [name=Bestian]
 
 
 ## Co-working小任務(延續上週)
