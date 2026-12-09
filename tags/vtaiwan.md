@@ -2,9 +2,9 @@
 
 | 序號 | 標題 | 編輯時間 | 建立時間 |
 | ---- | --- | ------ | ------------
-| 1 | [vTaiwan 網站改版，啟動！](../notes/Q3_hgovyRHusEq8-3nomPQ.md) | 2026-12-09T02:59:36+00:00 | 2025-03-15T07:22:19+00:00 |
-| 2 | [Interview w/ Dignity in Difference](../notes/RTDQajuxSpS_f3VQYNfFmQ.md) | 2026-12-08T07:35:37+00:00 | 2026-12-08T06:48:19+00:00 |
-| 3 | [TAIDE 審議工作者使用AI最佳實踐手冊](../notes/Kdc3j28WQJenKxwARu5e6A.md) | 2026-12-04T20:58:10+00:00 | 2026-12-02T11:40:51+00:00 |
+| 1 | [TAIDE 審議工作者使用AI最佳實踐手冊](../notes/Kdc3j28WQJenKxwARu5e6A.md) | 2026-12-09T07:29:09+00:00 | 2026-12-02T11:40:51+00:00 |
+| 2 | [vTaiwan 網站改版，啟動！](../notes/Q3_hgovyRHusEq8-3nomPQ.md) | 2026-12-09T02:59:36+00:00 | 2025-03-15T07:22:19+00:00 |
+| 3 | [Interview w/ Dignity in Difference](../notes/RTDQajuxSpS_f3VQYNfFmQ.md) | 2026-12-08T07:35:37+00:00 | 2026-12-08T06:48:19+00:00 |
 | 4 | [0924 立法院座談會發言稿共筆](../notes/6GPyGN8VTOuGmFE5cdue2A.md) | 2026-09-23T11:54:42+00:00 | 2026-09-18T07:18:51+00:00 |
 | 5 | [2026 vTaiwan 到花蓮玩](../notes/Eg5K7JxkStGETO3jNbDYWw.md) | 2026-08-22T06:39:43+00:00 | 2026-07-25T05:11:16+00:00 |
 | 6 | [Untitled](../notes/j7SqJT2QQK2ZtVDd4wNGQw.md) | 2026-07-25T05:31:41+00:00 | 2026-07-25T05:31:00+00:00 |
