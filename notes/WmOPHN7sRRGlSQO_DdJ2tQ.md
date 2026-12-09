@@ -44,4 +44,5 @@ GitHub開票指南，可參考：
 - [https\://github.com/g0v/vTaiwan-hono](https://github.com/g0v/vTaiwan-hono)  
 - [https\://github.com/cloudflare/meet](https://github.com/cloudflare/meet)
 
-關於cloudflare meet的研究，可參考此對話： [https\://chatgpt.com/share/6b15c1f3-f1e4-83ec-a3e5-5fd9c4fbd053](https://chatgpt.com/share/6b15c1f3-f1e4-83ec-a3e5-5fd9c4fbd053)
+關於模版專案的研究，可參考此對話： 
+https://chatgpt.com/share/6b1913a2-191c-83ee-ac04-a511f3769191
