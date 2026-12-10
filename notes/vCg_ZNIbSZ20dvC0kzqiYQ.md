@@ -324,8 +324,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 台南
     - 政大書店
     - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
-    - 白河 白丁書店https://www.facebook.com/share/1EsiVcCY7A/
-    - 城南https://www.facebook.com/share/1BKtM2tr2M/
+    - 白河 白丁書店 https://www.facebook.com/share/1EsiVcCY7A/
+    - 城南 https://www.facebook.com/share/1BKtM2tr2M/
     - 學甲區 田中書店 https://www.facebook.com/share/1FBC7NXMDw/
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
