@@ -602,6 +602,10 @@ APP
 
 ## Evacuation Drill / Record
 
+### 202509 馬太鞍溢流事件，避難場所實際開設狀況回顧
+
+https://www.facebook.com/share/1D9FJAUyPZ/
+
 ### 20231230 中正紀念堂捷運站 至 NPOHub 沿途防空避難所外觀拍照
 
 拍照：https://photos.app.goo.gl/BYcLneADj73YArEv7
