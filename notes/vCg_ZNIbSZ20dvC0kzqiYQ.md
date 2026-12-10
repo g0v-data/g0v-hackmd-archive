@@ -289,6 +289,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 台北場所清單 https://storemap.puma.taipei/
 - 淡水與北海岸
     - 淡海新市鎮，程氏古厝
+    - 三芝 野渡書屋 https://www.facebook.com/share/1CBSUkENDM/
 - 宜蘭
     - 森本屋
     - 默默書店
@@ -310,6 +311,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
 - 新竹
     - Codpy 北部分部，新竹市東區寶山路150巷3-2號 https://www.facebook.com/profile.php?id=61573927680100
+- 苗栗
+    - 苗栗市 https://www.facebook.com/share/14x3qrtUjgX/
+    - 掀海風
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
     - 太麻里 https://www.facebook.com/share/1N6TEB94qy/
