@@ -104,15 +104,8 @@ https://www.facebook.com/share/p/1A9XnNUNXs/
 生物多樣性
 https://www.facebook.com/share/1ENM4VeX3U/
 
-板塊教學
-https://www.facebook.com/share/p/1E7VFKccyc/
-
 照片分享，動漫與電影場景取景地點
 https://www.facebook.com/share/1F2MEwDG2K/
-
-歷史教材
-https://isleoftime.com/tw
-https://www.threads.com/share/BBkfeVTvr-
 
 
 球賽的大會輔助工具
@@ -137,6 +130,23 @@ https://www.youtube.com/watch?v=1vM9WozwU3c
 鹿茸產業推廣
 https://www.facebook.com/share/p/1DinQ2STcG/
 
+### 免費_教材
+
+板塊教學
+https://www.facebook.com/share/p/1E7VFKccyc/
+
+歷史教材
+https://isleoftime.com/tw
+https://www.threads.com/share/BBkfeVTvr-
+
+美術史
+https://www.facebook.com/share/p/1AjUwtF34k/
+
+公民教學類 教材
+https://gongmingding.com/about-us/
+
+物理互動
+https://www.facebook.com/share/v/1Fcxjt9TCF
 
 ### 【有使用開放資料的民間專案，且有提供免費使用方案，且具有一定的公共意義】
 
