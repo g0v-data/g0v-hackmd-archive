@@ -191,6 +191,13 @@ https://www.digitalhumanitarian.org/%E6%95%B8%E4%BD%8D%E5%9F%B9%E5%8A%9B-2026
 桌遊
 https://youtube.com/shorts/VXAttXZ8H0A
 
+
+### 群眾外包型專案
+
+魚類調查
+https://www.facebook.com/share/19wAkSTkMC/
+
+
 ### 【開源開放類，登載沒啥問題】登載後即刪除
 
 千人現場即時互動系統 (live-stage-interact)
