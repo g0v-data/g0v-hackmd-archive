@@ -6,6 +6,8 @@ tags: edu
 
 CNC
 https://www.facebook.com/share/p/1DosdUoz5D/
+車床
+https://www.facebook.com/share/p/19Y3cS82Bu/
 
 Screeps 專為程序員設計 經營模擬遊戲 https://hackmd.io/7DEw22dXS9WgVVhckdHlKA
 
