@@ -98,6 +98,9 @@ https://ai.ichefpos.com/restaurant-intelligence
 
 ### 【免費版】
 
+大地工程
+https://www.facebook.com/share/p/1VpkvKpy6F/
+
 工地工務
 https://www.facebook.com/share/p/1A9XnNUNXs/
 
@@ -130,7 +133,21 @@ https://www.youtube.com/watch?v=1vM9WozwU3c
 鹿茸產業推廣
 https://www.facebook.com/share/p/1DinQ2STcG/
 
-### 免費_教材
+### 免費_教材類
+
+兒童故事
+https://www.facebook.com/share/p/1ENhMFxEpu/
+
+生活科技
+國中：
+https://youtube.com/playlist?list=PLUzNRlMQ9KK8&si=CVP1nnzZ5TtXj2Kx
+高中：
+https://youtube.com/playlist?list=PLDvMK7yIPsg0&si=iR_KZNZkROOG9pUj
+直播：
+https://www.facebook.com/share/p/1EAdZia8Qt/
+
+資訊科技
+https://www.facebook.com/share/p/1AK4UPF3N1/
 
 板塊教學
 https://www.facebook.com/share/p/1E7VFKccyc/
