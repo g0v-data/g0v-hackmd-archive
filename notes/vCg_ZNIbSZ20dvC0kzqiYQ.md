@@ -325,6 +325,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
     - Second Space https://www.secondspace.dev/zh/
+- 屏東
+    - 職人町
+    - 屏東青年旅創基地
 - 獨立書店清單
     - https://twcp.moc.gov.tw/prec-u/project/rows/%E7%8D%A8%E7%AB%8B%E6%9B%B8%E5%BA%97%E9%BB%9E%E6%95%B8%E6%94%BE%E5%A4%A7%E5%B0%88%E6%A1%88%E5%B0%88%E5%8D%80
     - https://fribooker.wordpress.com/bookstore/
