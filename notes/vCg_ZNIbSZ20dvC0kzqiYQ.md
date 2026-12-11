@@ -308,6 +308,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
     - https://www.facebook.com/share/1Lpt4Y8X7e/
     - 鳳林 https://www.facebook.com/share/1YujZZgcBa/
+    - 豐盛書店 https://www.facebook.com/share/1EXsDmChfi/
 - 中永和
     - 永和社區大學
     - 待詢問 永和小小書房
