@@ -292,7 +292,16 @@ https://forms.gle/ZLiAFoirzq8PEqB6A
 
 ### 2027.01
 
-1/6 週三 公民科技體驗營_新竹場
+---
+
+1/4 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai/
+
+
+---
+
+1/6 週三下午 公民科技體驗營_新竹場_從日常表單到資料庫 X AI
+- 報名網址：https://docs.google.com/forms/d/e/1FAIpQLSfhp1mIVBrWDIQnbZjgQGLIbLeE-GPi15skZU0ItMPbi0j3Gw/viewform
 
 ---
 
