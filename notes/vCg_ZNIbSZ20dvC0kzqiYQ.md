@@ -232,7 +232,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 ### 【待詢問】文宣品寄放地點
 
-- https://team-taiwan.app/
+- 全台，待拆分指認
+    - https://team-taiwan.app/
 - 預計詢問 澎湖
     - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 預計詢問 金門
@@ -286,7 +287,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - here work&coffee 士林中正店
         - 銘傳大學
     - 北投
-    - 台北場所清單 https://storemap.puma.taipei/
+    - 台北場所清單，待拆分指認 
+        - https://storemap.puma.taipei/
+        - https://www.threads.com/share/_qiEqUqTS
 - 淡水與北海岸
     - 淡海新市鎮，程氏古厝
     - 三芝 野渡書屋 https://www.facebook.com/share/1CBSUkENDM/
