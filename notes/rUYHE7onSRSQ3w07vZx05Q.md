@@ -138,6 +138,9 @@ https://www.facebook.com/share/p/1DinQ2STcG/
 兒童故事
 https://www.facebook.com/share/p/1ENhMFxEpu/
 
+國中知行星系：https://jh-islands.web.app
+國小啟蒙星系：https://es-planets.web.app
+
 生活科技
 國中：
 https://youtube.com/playlist?list=PLUzNRlMQ9KK8&si=CVP1nnzZ5TtXj2Kx
