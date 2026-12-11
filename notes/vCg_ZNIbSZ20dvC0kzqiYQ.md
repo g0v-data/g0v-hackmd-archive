@@ -300,6 +300,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 文邑二手書店
     - 旅人書店
     - 舊書櫃
+    - 冬瓜山塾 https://www.facebook.com/share/185VC647Vc/
 - 花蓮場所
     - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
     - https://www.facebook.com/share/1Lpt4Y8X7e/
@@ -330,6 +331,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
     - Second Space https://www.secondspace.dev/zh/
+    - 臺自所https://www.facebook.com/share/1EKZgLDuZw/
 - 屏東
     - 職人町
     - 屏東青年旅創基地
