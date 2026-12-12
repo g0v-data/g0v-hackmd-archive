@@ -26,3 +26,5 @@ https://akan.tw/ivoting.html
 https://www.facebook.com/share/1dKUib9DKi/
 
 https://www.facebook.com/share/p/1JCzuC7sSe/
+
+https://www.facebook.com/share/r/1ABaf2ia9x/
