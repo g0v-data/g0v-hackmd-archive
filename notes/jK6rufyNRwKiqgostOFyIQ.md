@@ -78,3 +78,6 @@ https://www.facebook.com/story.php?story_fbid=pfbid02BP4JfHTVfH8m6obzTJBqkoexFdJ
 
 氣候變遷在中國：威權環境主義、國族認同與大外宣
 https://www.facebook.com/NYCUSTS/posts/pfbid0NdHVAmpGVYEWmdBe7S2xXUirrDX8dDnFkKUa8ShRP8qtJwnseUzZWhtzn4xjrpNzl
+
+黃河流域
+https://www.facebook.com/share/p/198XXABUZg/

@@ -50,3 +50,5 @@ tags: GIS　
 - 東吳大學吸菸區選址研究 https://hackmd.io/@bruhthisisbad/BJCQo3Elq
 - 自製警語 
     - https://www.facebook.com/share/p/3cmMTucqJ57GzybB/
+- 煙蒂回收製成磚頭
+    - https://www.facebook.com/share/1e89NWNW6o/

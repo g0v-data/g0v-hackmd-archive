@@ -300,6 +300,14 @@ https://forms.gle/ZLiAFoirzq8PEqB6A
 
 ---
 
+1/5 週二下午【GIScience專題演講】數據賦能·地方創生: 看台日韓如何以資料驅動地方創生，講者 謝子涵 理事（台灣數位外交協會）
+- 時間：2027年1月5日(二) 14:00-16:00
+- 地點：中研院人社中心第二會議室 及 Webex 線上直播
+- https://www.facebook.com/share/p/1FmaEpJW6J/
+- https://gis-334809.my.webex.com/gis-334809.my-tc/j.php?MTID=mdafc1f88a452189ae0981804b3452933
+
+---
+
 1/6 週三下午 公民科技體驗營_新竹場_從日常表單到資料庫 X AI
 - 報名網址：https://docs.google.com/forms/d/e/1FAIpQLSfhp1mIVBrWDIQnbZjgQGLIbLeE-GPi15skZU0ItMPbi0j3Gw/viewform
 
