@@ -105,3 +105,11 @@ https://linktr.ee/g0vjothon
 回報者：chewei
 照片：
 ![](https://g0v.hackmd.io/_uploads/rJpLKq8kQl.jpg)
+
+書籍編號：這本忘記進行編號 ..
+時間：20261213
+地點：牯嶺街創意市集_免費商店
+回報者：chewei
+照片：
+![](https://g0v.hackmd.io/_uploads/rkgN1_0cgQg.jpg)
+
