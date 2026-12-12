@@ -2,10 +2,13 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [S1GA9zuy7l](../../notes/J8vxR3qQQACUHUacPnfeDw.md) | 新竹 | 2026-12-12T18:47:57+00:00 | View mode |
+| [B1uSoFL3el](../../notes/j9v2XzXYRbmEWszwTDzh_A.md) | 牯嶺街創意市集 | 2026-12-12T18:36:31+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-12T18:23:43+00:00 | View mode |
+| [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2026-12-12T18:12:12+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2026-12-12T17:50:45+00:00 | View mode |
 | [Byl8kKBkme](../../notes/AdfWG9kgSSKe3xe3L4jy1Q.md) | 漂書地點回饋 Bookcrossing | 2026-12-12T14:19:09+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-12T11:01:52+00:00 | View mode |
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-11T20:48:18+00:00 | View mode |
 | [SJK5A68lQx](../../notes/gwQvZrEDTryCnZaO_Vf7jA.md) | [歡迎推薦場所] 適合寄放「公民科技社群文宣品」<br>以及「內閱型書籍」供公眾瀏覽的場所空間 | 2026-12-11T16:11:47+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-11T12:45:16+00:00 | View mode |
 | [SyN63Zkq-x](../../notes/FfdQPrIvTHyYuH8XMzygCg.md) | 模擬遊戲 | 2026-12-10T21:07:36+00:00 | View mode |
@@ -21,7 +24,6 @@
 | [S10SNQMj1x](../../notes/gj-iH-szRWypWKwt1glm_Q.md) | 地區社群支持方案 | 2026-12-05T16:46:37+00:00 | View mode |
 | [ByWsVqbgXe](../../notes/zLjglX48RXOcZmEV_4BEsg.md) | 窗戶版位與方案評估 | 2026-12-05T14:14:51+00:00 | View mode |
 | [HkW4UYjcJx](../../notes/jjVPR63iRQWCe12jvaPKhg.md) | g0v Taipei Community Hub / g0v 台北社群空間 | 2026-12-05T13:47:13+00:00 | View mode |
-| [S1GA9zuy7l](../../notes/J8vxR3qQQACUHUacPnfeDw.md) | 新竹 | 2026-12-05T11:40:57+00:00 | View mode |
 | [HkAhuc3gfl](../../notes/OBh37o0iTgO-54U8y3OF3A.md) | [彙整蒐集] 藥品仿單白話文運動 專案素材 | 2026-12-05T01:15:35+00:00 | View mode |
 | [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-05T01:10:04+00:00 | View mode |
 | [HyNCdGuGfe](../../notes/A014I2MSQXS4aQB1NU_KuQ.md) | 屏東 | 2026-12-05T00:44:13+00:00 | View mode |
@@ -44,7 +46,6 @@
 | [SJsDmxPfGe](../../notes/1thatkFaTByXWPkbi8JcZQ.md) | 2027／07 至 10 月 第柒拾玖次公民科技跑咖松 | 2026-12-04T13:14:09+00:00 | View mode |
 | [rJ_a81PlMg](../../notes/Mld-V2fHRL2Mh8HDVOgxqA.md) | 台南 | 2026-12-04T11:10:05+00:00 | View mode |
 | [ry9tadGjkl](../../notes/vywr30o0Ssqpn3orwM4ePQ.md) | 健康的 g0ver / 健康風險意識 內容蒐集 | 2026-12-02T09:16:17+00:00 | View mode |
-| [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2026-12-02T00:44:24+00:00 | View mode |
 | [rkWbVhDyfg](../../notes/OVCKhe3eTrOYYioJUuOvCA.md) | 社群小聚｜雲林 | 2026-11-30T20:19:03+00:00 | View mode |
 | [ByV45GdcZe](../../notes/LvivQwz1TT20JqfRA-U0sQ.md) | 社群小聚｜台東 | 2026-11-30T11:19:49+00:00 | View mode |
 | [Sy2szIbymx](../../notes/Wl0-JKpJQySe4IH2F8xRrg.md) | civictech.tw 介紹影片_歡迎回饋意見 | 2026-11-28T12:47:11+00:00 | View mode |
@@ -201,7 +202,6 @@
 | [SJT93L-Xbe](../../notes/Zu1KsqoqQ4CxXjQnExZmTw.md) | 沒有人有好運氣 Nobody has good luck.<br>捐款抽獎推廣方案 | 2025-12-19T09:01:44+00:00 | View mode |
 | [Bk6JAOPZxg](../../notes/JyLN0WsCTzWnefeJMLNsdw.md) | 2026／01 g0v 大松命名 | 2025-12-18T12:16:21+00:00 | View mode |
 | [SyjfZFpfWg](../../notes/-KnSgjf4QSmc1pecqmU2xw.md) | g0v KHH<br>Kaohsiung Hackath71n<br>台灣零時政府第柒拾壹次<br>高雄黑客松 | 2025-12-15T12:51:18+00:00 | Book mode |
-| [B1uSoFL3el](../../notes/j9v2XzXYRbmEWszwTDzh_A.md) | 牯嶺街創意市集 2025.12/20-12/21 擺攤籌畫 | 2025-12-15T10:45:03+00:00 | View mode |
 | [H1EYKzdQex](../../notes/OmR6DE1RS82WiU38hK75pQ.md) | 零時小學校 _ 數位源力增能季<br>66 堂免費開放式課程<br>涵蓋 AI．公民科技．專案實作 | 2025-12-10T13:50:02+00:00 | View mode |
 | [Syx5K8hhxg](../../notes/eYEjYknxT7KgWee_dgTnjg.md) | SDGs 檢視架構 | 2025-12-10T12:52:38+00:00 | View mode |
 | [BkF4gvVjxx](../../notes/zdukdu_URcWM4NWHuvIzZQ.md) | 廣告宣傳管道 | 2025-12-10T12:52:31+00:00 | View mode |

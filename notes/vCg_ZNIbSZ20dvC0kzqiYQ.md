@@ -286,6 +286,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
         - here work&coffee 士林中正店
         - 銘傳大學
+    - 天母
+        - 金鳳 https://www.facebook.com/share/19zRXdaBQG/
     - 北投
     - 台北場所清單，待拆分指認 
         - https://storemap.puma.taipei/
@@ -311,6 +313,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 豐盛書店 https://www.facebook.com/share/1EXsDmChfi/
 - 中永和
     - 永和社區大學
+    - 楫文社https://www.facebook.com/share/1ZkEAFifKz/
     - 待詢問 永和小小書房
     - 待詢問 永和綠書店
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店

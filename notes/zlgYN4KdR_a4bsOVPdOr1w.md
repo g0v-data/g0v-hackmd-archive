@@ -23,6 +23,7 @@ tags: jothon,
     - https://www.facebook.com/share/1Ftggsyzvv/
 - 蒸氣試驗所 https://www.facebook.com/share/1DGaPrwvx9/
 - 西苑高中，逢甲附近的高中
+- 東勢區大茅埔 https://www.facebook.com/share/p/1JSvuXHpoR/
 
 ### 活動場地蒐集筆記
 
