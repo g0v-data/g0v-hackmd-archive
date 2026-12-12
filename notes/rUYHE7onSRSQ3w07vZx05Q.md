@@ -98,8 +98,8 @@ https://ai.ichefpos.com/restaurant-intelligence
 
 ### 【免費版】
 
-奉茶 app
-
+漫畫頁面翻譯工具
+https://www.facebook.com/share/1NFnuqCWNr/
 
 大地工程
 https://www.facebook.com/share/p/1VpkvKpy6F/
