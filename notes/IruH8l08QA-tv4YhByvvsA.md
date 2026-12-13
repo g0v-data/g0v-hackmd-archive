@@ -22,7 +22,7 @@ tags: booth, infras, jothon
 - [2026/05/23-24<br>g0v Summit 2026](https://g0v.hackmd.io/g9CD-XBKRnOUXEPlMnJxEQ?view)
 - [2026/03/28<br>SITCON 擺攤](/KZVvYOn3TIyMInZI0jrwbg?view)
 - [2026/02/03<br>KIST 教育主題擺攤](https://g0v.hackmd.io/y7MLGL_jTYOfxzVRTFsBcQ?view)
-- [2025/12/20-21<br>牯嶺街創意市集擺攤](https://g0v.hackmd.io/j9v2XzXYRbmEWszwTDzh_A?view)
+- [2025,2026<br>牯嶺街創意市集擺攤](https://g0v.hackmd.io/j9v2XzXYRbmEWszwTDzh_A?view)
 - [2025/10/25-26<br>g0v 零時政府十三週年賀歲攤。台創季_松菸倉庫](https://g0v.hackmd.io/choH7SeMRRWVyxTDRkb21w?view)
 - [2025/08/9-10<br>COSCUP 擺攤](https://g0v.hackmd.io/fnVPK_1zSDagP7RiacyZ9w?view)
 

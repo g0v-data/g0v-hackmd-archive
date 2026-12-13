@@ -2,6 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-12-13T05:11:14+00:00 | Book mode |
 | [S1GA9zuy7l](../../notes/J8vxR3qQQACUHUacPnfeDw.md) | 新竹 | 2026-12-12T18:47:57+00:00 | View mode |
 | [B1uSoFL3el](../../notes/j9v2XzXYRbmEWszwTDzh_A.md) | 牯嶺街創意市集 | 2026-12-12T18:36:31+00:00 | View mode |
 | [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-12T18:23:43+00:00 | View mode |
@@ -103,7 +104,6 @@
 | [rJ-Clzpz-l](../../notes/dCYy0CL2Q_-HXLRjxFpBsA.md) | 災害應變_民間平台案例蒐集 | 2026-07-28T20:35:48+00:00 | View mode |
 | [rkrQjN5lMx](../../notes/x23E-IbgRbq5Ss2TxB7j9g.md) | AI Agent 數位公民沙盒計畫 | 2026-07-25T19:09:26+00:00 | View mode |
 | [HyoxrdDyGx](../../notes/KRwY-A-UThaXxuXBFkJE3g.md) | 交通與移動 / 事故與道路改造 | 2026-07-24T21:31:58+00:00 | View mode |
-| [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-07-23T08:16:39+00:00 | Book mode |
 | [rkPVhuZq-g](../../notes/g9CD-XBKRnOUXEPlMnJxEQ.md) | 社群申請 2026 g0v Summit 擺攤的共筆 | 2026-07-23T08:16:22+00:00 | View mode |
 | [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-07-22T05:36:07+00:00 | View mode |
 | [H1bnkat5gx](../../notes/-fZHED2CSp6qcfxfw9lhWQ.md) | 20251207 公民科技社群聚會暨鏈結資料文獻臺灣譯本發表會_活動資訊與共筆 | 2026-07-11T13:56:31+00:00 | View mode |
