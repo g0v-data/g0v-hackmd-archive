@@ -96,6 +96,11 @@ https://ai.ichefpos.com/restaurant-intelligence
 
 ## 可以登載
 
+### 群眾外包型專案
+
+待登載素材，已筆記在社團中，待處理
+https://www.facebook.com/share/g/1FVV1urKkd/
+
 ### 【免費版】
 
 漫畫頁面翻譯工具
