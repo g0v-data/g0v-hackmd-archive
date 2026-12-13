@@ -14,6 +14,7 @@ tags:
 ## 技術方案說明 
 
 https://www.nturns.org/
+https://www.facebook.com/share/1WniugGWBH/
 
 ![](https://g0v.hackmd.io/_uploads/B1Wy2uxlXx.png)
 
