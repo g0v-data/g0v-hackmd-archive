@@ -135,6 +135,10 @@ https://g0v.hackmd.io/@chewei/Japan/
 
 https://data.seoul.go.kr/SeoulRtd/
 
+KLID韓國地域資訊開發院
+https://www.klid.or.kr/eng/engOpen.do
+https://www.facebook.com/share/1NPMgZ97cZ/
+
 長距離單車
 https://www.facebook.com/share/p/1JcEW3uZgz/
 

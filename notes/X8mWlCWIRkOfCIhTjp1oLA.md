@@ -184,6 +184,9 @@ https://www.instagram.com/reel/DVfse-cAYmO/?igsh=MTBmbWFwaWszMXFzeA==
 臺中
 https://www.threads.com/@chill_yi.io/post/DS6uPa4CQK5?xmt=AQF08podHYiYi18WCSeQe6GrdGcogcEcKsifTN297pwX1J_AxDmK_oAijbrI8CIJM9o79dyS&slof=1
 
+臺中
+https://www.instagram.com/reel/DdLfTVPBdJN/?avpt=N3AyMWIxdWtoNGts
+
 112年臺中市騎樓整平專案工程委託設計監造技術服務案
 (一)優先施作路段(路段長約 13,600 公尺)
 1、北區:雙十路一段(精武路至錦南街),兩側總長約 1,760 公尺。
