@@ -12,9 +12,11 @@ tags: jothon,
 - 竹南+頭份
 - 苗栗高鐵站+苗栗市+聯合大學
     - https://www.facebook.com/share/p/1CWgbcrrnb/
+    - chewei> 可聯繫詢問 L
 - 苑裡+大甲
 - 后里+豐原
 - 臺中逢甲大學
+    - chewei>可聯繫詢問 Tracey 
 - 臺中高鐵站
 
 ### 蒐集活動宣傳管道
