@@ -13,6 +13,8 @@ tags:
 
 不可變換內容
 - LED軟霓虹招牌 https://www.hw-ads.com.tw/products/b1-led
+- https://www.hw-ads.com.tw/products/n57
+- https://www.hw-ads.com.tw/products/n54-20240425022402
 
 可變換內容，但需要再製作
 - 燈箱與燈片，燈片抽換
@@ -21,5 +23,3 @@ tags:
 可變換內容，可直接變更內容
 - LED 
     - https://www.hw-ads.com.tw/products/led-64x36
-    - https://www.hw-ads.com.tw/products/n57
-    - https://www.hw-ads.com.tw/products/n54-20240425022402

@@ -13,6 +13,7 @@ tags: AI,
 
 - [課程取用資源問卷](https://forms.gle/aS8wSuh1sDquMcY1A)
 - [從零開始的 AI 素養培力<br>與 AI 應用提案演練課](https://g0v.hackmd.io/u_WlftE-TreiWR59Jyr07w?view)
+- [Agent 入門教學 by peggy](https://peggylo.org/cdc)
 - [AI 應用提案模板](https://g0v.hackmd.io/rywMmJtrSNa1w_pmsUJgzw?view)
 - [參考：AI 應用案例<br>與各領域指引](https://g0v.hackmd.io/@chewei/project_case)
 - [探討：AI 與公民科技<br>應用近況與展望](https://g0v.hackmd.io/aGlkvdrrRCemsKBE0pkXlg?view)
