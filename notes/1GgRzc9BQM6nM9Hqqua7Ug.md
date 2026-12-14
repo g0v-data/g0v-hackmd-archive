@@ -1,0 +1,4 @@
+
+1. Analyse statiqueGhidra (avec un JDK installé)IDA Free (optionnel)Detect It Easy (DIE)PE-bear / PEviewStrings (Sysinternals)Éditeur hexadécimal (HxD)Resource HackerUPX (ligne de commande, utilisé au TP4)2. Analyse dynamiquex64dbgProcess Monitor (Procmon)Process Explorer (Sysinternals)Process Hacker / System InformerAutorunsRegshotWireshark (avec le pilote de capture Npcap)FakeNet-NG ou INetSim (simulation de services réseau)Plugins x64dbg : ScyllaHide (Scylla est fourni avec x64dbg, utilisés au TP4)3. EnvironnementPython 3Pip (installé avec Python 3) et le module pefile (pour scripter le triage)
+
+mkdir C:\Tools\die C:\Tools\pe-bear C:\Tools\peview C:\Tools\sysinternals C:\Tools\hxd C:\Tools\resource_hacker C:\Tools\upx C:\Tools\ghidra C:\Tools\ida_free C:\Tools\x64dbg C:\Tools\system_informer C:\Tools\regshot C:\Tools\fakenet

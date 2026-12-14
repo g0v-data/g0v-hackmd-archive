@@ -2,16 +2,18 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [SJHCpLY9Wl](../../notes/zF4VeQSvQ-24zJVfVsR9fA.md) | 11月青年公益計畫發表活動_擺攤 | 2026-12-14T15:57:36+00:00 | View mode |
+| [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-12-14T15:56:53+00:00 | Book mode |
+| [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-14T15:53:59+00:00 | View mode |
+| [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-14T15:29:13+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-14T09:47:53+00:00 | View mode |
 | [ByWsVqbgXe](../../notes/zLjglX48RXOcZmEV_4BEsg.md) | 窗戶版位與方案評估 | 2026-12-13T23:46:56+00:00 | View mode |
 | [SkL1dHSCyl](../../notes/Ovl0MYOsQCKECQ9Ig4HOVA.md) | AI 麻瓜共學團 | 2026-12-13T23:43:55+00:00 | Book mode |
-| [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-13T20:38:24+00:00 | View mode |
 | [SJsDmxPfGe](../../notes/1thatkFaTByXWPkbi8JcZQ.md) | 2027／07 至 10 月 第柒拾玖次公民科技跑咖松 | 2026-12-13T19:44:41+00:00 | View mode |
 | [H1IgVnPkGg](../../notes/G2NrbqCXR2u7VQnl5SG9UQ.md) | 社群小聚｜彰化 | 2026-12-13T19:09:06+00:00 | View mode |
 | [rkWbVhDyfg](../../notes/OVCKhe3eTrOYYioJUuOvCA.md) | 社群小聚｜雲林 | 2026-12-13T19:07:37+00:00 | View mode |
 | [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2026-12-13T19:04:40+00:00 | View mode |
 | [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-13T18:50:28+00:00 | View mode |
-| [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-12-13T05:11:14+00:00 | Book mode |
 | [S1GA9zuy7l](../../notes/J8vxR3qQQACUHUacPnfeDw.md) | 新竹 | 2026-12-12T18:47:57+00:00 | View mode |
 | [B1uSoFL3el](../../notes/j9v2XzXYRbmEWszwTDzh_A.md) | 牯嶺街創意市集 | 2026-12-12T18:36:31+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2026-12-12T17:50:45+00:00 | View mode |
@@ -24,7 +26,6 @@
 | [H1tGn4LBS](../../notes/BNHyH7ESSxSlu12BV2U9TQ.md) | g0v 台北社群空間 _ 場地租借規則<br>g0v 社群小松歡迎借用 | 2026-12-07T21:55:41+00:00 | View mode |
 | [SyJi0ww7zg](../../notes/bHWPJT4YQve1VT36x5v4kQ.md) | 澎湖 | 2026-12-07T18:41:34+00:00 | View mode |
 | [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2026-12-07T18:38:24+00:00 | View mode |
-| [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-07T17:32:44+00:00 | View mode |
 | [rkVx1GUCWe](../../notes/rO5b1GLFQY-njG5vOqx1bw.md) | 公民科技行動指引 Guide | 2026-12-06T12:11:58+00:00 | Book mode |
 | [S10SNQMj1x](../../notes/gj-iH-szRWypWKwt1glm_Q.md) | 地區社群支持方案 | 2026-12-05T16:46:37+00:00 | View mode |
 | [HkW4UYjcJx](../../notes/jjVPR63iRQWCe12jvaPKhg.md) | g0v Taipei Community Hub / g0v 台北社群空間 | 2026-12-05T13:47:13+00:00 | View mode |
@@ -180,7 +181,6 @@
 | [SyStqt-qWg](../../notes/aGlkvdrrRCemsKBE0pkXlg.md) | [已通過 COSCUP 社群議程] AI 與公民科技 | 2026-03-27T14:49:48+00:00 | View mode |
 | [S1s6OshpB](../../notes/X5AoH0PXQUWwnGU3-wCEmw.md) | 台南社群活動餐飲菜單 | 2026-03-26T05:16:35+00:00 | View mode |
 | [SyVSAhLX-l](../../notes/y7MLGL_jTYOfxzVRTFsBcQ.md) | 20260203 KIST 擺攤 | 2026-03-25T13:47:05+00:00 | View mode |
-| [SJHCpLY9Wl](../../notes/zF4VeQSvQ-24zJVfVsR9fA.md) | 11月青年公益計畫發表活動_擺攤 | 2026-03-19T11:30:58+00:00 | View mode |
 | [BJQFpyWr2](../../notes/RDqfChU1TayMGMF8RY3kiQ.md) | Civic Tech Project & Community Handbook | 2026-03-18T05:37:52+00:00 | Book mode |
 | [H1lwpYg88](../../notes/S7EmxFJ6ROCubISQB5vA8g.md) | g0v 採訪共筆參考 | 2026-03-15T09:24:07+00:00 | Book mode |
 | [BkM0z5lTyg](../../notes/4Qv2c7FaS5ie19W5CnjpEw.md) | 全球時區交會黑客松 g0v Global Zero Hackathon | 2026-03-10T12:42:35+00:00 | View mode |
