@@ -165,14 +165,5 @@ robocopy "\\192.168.2.165\d$" "C:" /E /xd backup "D:\fpg\ERPDBT" /NS /NC /NFL /N
 
 圖像生成    https://www.goenhance.ai/zhHant/tools/recraft-v3-image-generator
 
+```
 
-@Echo 新增規則1：只允許特定IP偵測本機
-@netsh advfirewall firewall add rule name="11AllICMPV4In" protocol=icmpv4:any,any dir=in action=allow remoteip=192.168.2.41-192.168.2.60,192.168.5.41-192.168.5.60,192.168.9.41-192.168.9.60,192.168.7.41-192.168.7.50
-@Echo 新增規則2：只允許特定IP連入本機
-@netsh advfirewall firewall add rule name="12RemoteAccessIn" protocol=tcp dir=in localport=135,139,445,3389,4899-4900,5985 action=allow remoteip=192.168.2.41-192.168.2.60,192.168.5.41-192.168.5.60,192.168.9.41-192.168.9.60,192.168.7.41-192.168.7.50,192.168.5.152,192.168.9.152
-@Echo 新增規則3：只允許特定IP連入本機RPC
-@netsh advfirewall firewall add rule name="13-svchost" dir=in action=allow program="C:\Windows\system32\svchost.exe" remoteip=192.168.2.41-192.168.2.60,192.168.5.41-192.168.5.60,192.168.9.41-192.168.9.60,192.168.7.41-192.168.7.50,192.168.5.152,192.168.9.152 enable=yes
-@Echo 新增規則4：DC TCP
-netsh advfirewall firewall add rule name="14DC" protocol=tcp dir=in localport=any action=allow remoteip=192.168.5.155-192.168.5.157,192.168.9.155-192.168.9.157,192.168.2.155-192.168.2.157,192.168.3.155-192.168.3.157
-@Echo 新增規則5：DC
-netsh advfirewall firewall add rule name="15DC" protocol=udp dir=in localport=any action=allow remoteip=192.168.5.155-192.168.5.157,192.168.9.155-192.168.9.157,192.168.2.155-192.168.2.157,192.168.3.155-192.168.3.157
