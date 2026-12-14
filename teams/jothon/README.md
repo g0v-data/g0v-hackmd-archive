@@ -2,7 +2,8 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [SJHCpLY9Wl](../../notes/zF4VeQSvQ-24zJVfVsR9fA.md) | 11月青年公益計畫發表活動_擺攤 | 2026-12-14T15:57:36+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-14T16:20:08+00:00 | View mode |
+| [SJHCpLY9Wl](../../notes/zF4VeQSvQ-24zJVfVsR9fA.md) | 2026/12/12-13 青年公益計畫發表活動_擺攤 | 2026-12-14T16:16:52+00:00 | View mode |
 | [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-12-14T15:56:53+00:00 | Book mode |
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-14T15:53:59+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-14T15:29:13+00:00 | View mode |
@@ -13,7 +14,6 @@
 | [H1IgVnPkGg](../../notes/G2NrbqCXR2u7VQnl5SG9UQ.md) | 社群小聚｜彰化 | 2026-12-13T19:09:06+00:00 | View mode |
 | [rkWbVhDyfg](../../notes/OVCKhe3eTrOYYioJUuOvCA.md) | 社群小聚｜雲林 | 2026-12-13T19:07:37+00:00 | View mode |
 | [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2026-12-13T19:04:40+00:00 | View mode |
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-13T18:50:28+00:00 | View mode |
 | [S1GA9zuy7l](../../notes/J8vxR3qQQACUHUacPnfeDw.md) | 新竹 | 2026-12-12T18:47:57+00:00 | View mode |
 | [B1uSoFL3el](../../notes/j9v2XzXYRbmEWszwTDzh_A.md) | 牯嶺街創意市集 | 2026-12-12T18:36:31+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2026-12-12T17:50:45+00:00 | View mode |
