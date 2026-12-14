@@ -167,3 +167,9 @@ robocopy "\\192.168.2.165\d$" "C:" /E /xd backup "D:\fpg\ERPDBT" /NS /NC /NFL /N
 
 ```
 
+wmic /namespace:\\root\cimv2\TerminalServices PATH Win32_TSGeneralSetting SET SSLCertificateSHA1Hash=""
+reg delete "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v SSLCertificateSHA1Hash /f
+reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v SecurityLayer /t REG_DWORD /d 0 /f
+reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v UserAuthentication /t REG_DWORD /d 0 /f
+net stop termservice /y
+net start termservice
