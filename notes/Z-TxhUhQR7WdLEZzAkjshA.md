@@ -29,7 +29,7 @@
 
 ---
 
-### 🟪 二、Microsoft Teams (免費版)
+### 🟪 二、Microsoft Teams (付費訂閱版)
 > 💡 **使用提示：** 桌機可用瀏覽器，免安裝、免帳號；手機需安裝 App 或登入微軟帳號。
 
 * **管理員帳號：** meeting@chainlon.net (密碼另洽)
