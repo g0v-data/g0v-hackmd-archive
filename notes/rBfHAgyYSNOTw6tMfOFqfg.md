@@ -235,6 +235,9 @@ https://www.facebook.com/share/p/15CRFJaVeP/
 製作給嬰兒聆聽的歌曲
 https://www.facebook.com/share/v/19tpCh2Jki/
 
+長片製作
+https://www.facebook.com/share/p/1KeR3zvop4/
+
 ## 製作網頁
 
 用 AI 製作2026 動物行為暨生態研討會手機網頁版呈現，使用基本的指令 https://moogoo78.github.io/mg-docs/blog/CABE-2026-mobile-AI/
