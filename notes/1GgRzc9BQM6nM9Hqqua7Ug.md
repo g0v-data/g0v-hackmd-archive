@@ -1,22 +1,28 @@
-MalwareBazaar est particulièrement adapté à une sélection pédagogique de samples.
-Bonnes pratiques de manipulation
-Avant toute analyse :
-• Renommer le fichier avec une extension neutre (ex : .bin)
-• Stocker le sample dans C:\Samples
-• Noter immédiatement :
-‣ hash SHA256
-‣ source
-‣ date de récupération
-Étape 2 — Identification du fichier
-Pour chaque échantillon :
-• Relevez :
-‣ Nom du fichier
-‣ Taille
-• Vérifiez le type réel du fichier (PE, .NET, etc.)
-Outils recommandés :
-• file
-• Detect It Easy (DIE)
-• PE-bear
+C:\Users\MBE\Downloads\19b2a7efbdd71b4c79d15d2b32fd9330e3ae7336f72d4c3fe4b612f86030663b.zip
+
+
+1. Analyse statique
+•	Ghidra (avec un JDK installé)
+•	IDA Free (optionnel)
+•	Detect It Easy (DIE)
+•	PE-bear / PEview
+•	Strings (Sysinternals)
+•	Éditeur hexadécimal (HxD)
+•	Resource Hacker
+•	UPX (ligne de commande, utilisé au TP4)
+2. Analyse dynamique
+•	x64dbg
+•	Process Monitor (Procmon)
+•	Process Explorer (Sysinternals)
+•	Process Hacker / System Informer
+•	Autoruns
+•	Regshot
+•	Wireshark (avec le pilote de capture Npcap)
+•	FakeNet-NG ou INetSim (simulation de services réseau)
+•	Plugins x64dbg : ScyllaHide (Scylla est fourni avec x64dbg, utilisés au TP4)
+3. Environnement
+•	Python 3
+•	Pip (installé avec Python 3) et le module pefile (pour scripter le triage)
 
 
 
