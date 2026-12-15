@@ -1,0 +1,1 @@
+<a href="https://hay88.wales/" target="_blank" rel="noopener noreferrer">hay88</a> không ngừng phát triển với định hướng giải trí chuyên nghiệp lấy trải nghiệm người dùng làm trọng tâm, chú trọng cải tiến nền tảng, tối ưu giao diện và xây dựng dịch vụ hỗ trợ chuyên nghiệp, thân thiện.
