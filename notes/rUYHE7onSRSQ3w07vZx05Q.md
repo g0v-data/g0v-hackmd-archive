@@ -103,6 +103,9 @@ https://www.facebook.com/share/g/1FVV1urKkd/
 
 ### 【免費版】
 
+把新聞稿內容製作互動式新聞地圖網頁
+https://www.facebook.com/share/19ooX42hsg/
+
 土地申告書時空檢索系統
 https://www.facebook.com/share/19t2FHNuEa/
 
