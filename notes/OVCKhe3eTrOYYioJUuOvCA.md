@@ -23,6 +23,7 @@ tags: jothon,
 - 縣府計劃處
 - 豐漁水產 https://www.facebook.com/AzureAlliance/posts/pfbid0y2Tu6zRUM6xcXKkYx6345b5iHPUaSs6xJhsei5W4XsfHJ2kvcd8RgM9A75edrHYml?locale=zh_TW
 - 微醺農場 https://www.facebook.com/share/1Cnof1PMsg/
+- 三小市集 https://www.facebook.com/share/1CYeW1H3B3/
 
 ### 活動場地蒐集筆記
 * 飛雀餐桌行動 https://maps.app.goo.gl/hGAyN7GqHKxYDuuF8 
