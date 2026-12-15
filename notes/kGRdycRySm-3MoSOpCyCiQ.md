@@ -141,13 +141,17 @@ https://studio.loomic.io/zh-Hant
 - LOLCOLORS, Curated color palette inspiration. [https://www.webdesignrankings.com/resources/lolcolors/](https://www.webdesignrankings.com/resources/lolcolors/)
 - 配色案例 [https://www.facebook.com/media/set/?set=a.869836763159572.1073741850.270450253098229&type=3](https://www.facebook.com/media/set/?set=a.869836763159572.1073741850.270450253098229&type=3)
 - Awwwards 收集網頁設計案例，可觀察其配色 [https://www.awwwards.com/websites/nominees/](https://www.awwwards.com/websites/nominees/)
+- 
 漸層
 - 漸層 [https://webgradients.com/](https://webgradients.com/)
 - 漸層 [https://uigradients.com/](https://uigradients.com/#Instagram)[#](https://g0v.hackpad.tw/ep/search/?q=%23Instagram&via=PeIJH77AjNt)[Instagram](https://g0v.hackpad.tw/ep/search/?q=%23Instagram&via=PeIJH77AjNt)
 - 漸層 [https://lstore.graphics/meshgradients/](https://lstore.graphics/meshgradients/)
+- 
 傳統色
+- https://makecolor.cc/zh-tw/zhcolor/
 - 日本傳統色 [http://nipponcolors.com/](http://nipponcolors.com/#tonoko)[#tonoko](https://g0v.hackpad.tw/ep/search/?q=%23tonoko&via=PeIJH77AjNt)
 - 中國傳統色 [http://zhongguose.com/](http://zhongguose.com/)
+
 色覺模擬
 - xScope 模擬色盲者的世界 [http://goo.gl/MHTikR](http://goo.gl/MHTikR)
 - Color Oracle 透過色盲人士的眼睛，檢查自己製作的圖表 [http://colororacle.org/](http://colororacle.org/)

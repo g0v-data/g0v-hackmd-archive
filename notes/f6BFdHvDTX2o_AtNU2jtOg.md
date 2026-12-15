@@ -148,6 +148,9 @@ Tokyo
 NHKスペシャル｜カラーでよみがえる東京～不死鳥都市の100年～ 
 http://www.nhk.or.jp/special/phoenix/
 
+首爾 Seoul
+https://www.instagram.com/reel/Dg8h6d8hl7W/?avpt=bWo1emx3bDNlN2Fu
+
 HongKong
 香港房屋年齡地圖 http://initiumlab.com/blog/20160725-hk-house-age/
 說明文字轉貼：香港的新房子和老房子都分布在哪裏？不同區域的地產開發順序孰先孰後？我們找到民政事務總署公佈的超過3萬條私有大廈紀錄，製作出互動地圖，快來一探究竟吧。（文字來源：Initium Lab）
