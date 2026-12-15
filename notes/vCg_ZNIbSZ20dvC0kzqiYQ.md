@@ -244,6 +244,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 基隆
     - 魚曰 https://www.facebook.com/share/1Jakq2THe5/
 - 預計詢問 臺北
+    - 代拆分https://www.facebook.com/share/p/19zfHBhbwE/
     - NPOHUB 附近
         - 真的書店
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
@@ -252,7 +253,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 重本書店 Weight Books
         - here 伊通街
     - 臺北市條通，屯屯附近
-        - 濕地，一樓的文宣品橋面
+        - 濕地，一樓的文宣品牆面
         - 朋丁 pon ding 臺北市中山區正得里中山北路一段53巷6號
     - 大安站
         - 看守所 https://www.facebook.com/share/18q2efsggd/
@@ -279,6 +280,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 迪化街
         - 民樂書坊，大同區民樂街153號1樓 https://www.facebook.com/share/1GPVd5Cmyd
         - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
+        - https://www.facebook.com/share/1KpQn4H1Da/
     - 東區與信義計畫區
         - 松菸誠品，臨櫃詢問，要上班時間 11:00-10:00
         - here 市政府松隆
@@ -327,6 +329,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 苗栗
     - 苗栗市 https://www.facebook.com/share/14x3qrtUjgX/
     - 掀海風
+- 台中
+    - https://www.facebook.com/share/1DJ4qUG7Ak/
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
     - 太麻里 https://www.facebook.com/share/1N6TEB94qy/

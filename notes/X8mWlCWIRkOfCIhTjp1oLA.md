@@ -216,6 +216,9 @@ https://www.facebook.com/share/p/1cYAVzQFLH/
 彰師大附近 進德路標線改造工作坊（有鎖內容看不到）
 https://www.facebook.com/share/p/NXPAL2zBooXD7C6R/
 
+斗六
+https://www.facebook.com/share/1AJPk2QWSH/
+
 臺南(貼文圖為日本街景)
 https://www.facebook.com/ReTWRoad/posts/pfbid0UJT52uYQMNFTuyRCKiB7i2mXiqFakPbqrh2ZFgnrUbdKibSFX7HJztTJe73EW3oNl?locale=zh_TW
 
