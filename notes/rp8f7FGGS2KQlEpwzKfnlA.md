@@ -1,0 +1,133 @@
+![](https://g0v.hackmd.io/_uploads/H1xH_Rgg-mx.jpg)
+
+
+<a href="https://kqbd.net.vc/">KQBD</a> là website cập nhật kết quả bóng đá và kèo bóng đá Top #1 Việt Nam, mang đến thông tin nhanh chóng, chính xác và dễ theo dõi. Người hâm mộ có thể tra cứu tỷ số trực tiếp, lịch thi đấu, bảng xếp hạng cùng nhận định trước trận. Với giao diện thân thiện và dữ liệu cập nhật đều đặn, KQBD giúp bạn nắm bắt diễn biến các giải đấu trong và ngoài nước.
+
+Thông tin liên hệ:
+-------------------------
+Doanh nghiệp: KQBD hoặc Kết quả bóng đá
+Website: <a href="https://kqbd.net.vc/">https://kqbd.net.vc/</a>
+Địa chỉ: 230 Đ. Hợp Đức, Đức Hậu, Nam Đồ Sơn, Hải Phòng, Việt Nam
+Số điện thoại: 0909 237 723
+Email: support@kqbd.net.vc
+Hashtags: #kqbd, #kqbd_net_vc, #ket_qua_bong_da,#trang_chu_kqbd, #nha_cai_kqbd, #link_vao_kqbd, #truc_tiep_bong_da, #ca_do_bong_da
+<a href="https://www.pinterest.com/kqbdnetvc/">https://www.pinterest.com/kqbdnetvc/</a>
+<a href="https://500px.com/p/kqbdnetvc">https://500px.com/p/kqbdnetvc</a>
+<a href="https://issuu.com/kqbdnetvc">https://issuu.com/kqbdnetvc</a>
+<a href="https://vimeo.com/kqbdnetvc">https://vimeo.com/kqbdnetvc</a>
+<a href="https://gravatar.com/kqbdnetvc">https://gravatar.com/kqbdnetvc</a>
+<a href="https://www.tumblr.com/kqbdnetvc/836153621824634880/kqbd?source=share">https://www.tumblr.com/kqbdnetvc/836153621824634880/kqbd?source=share</a>
+<a href="https://www.reddit.com/user/kqbdnetvc/">https://www.reddit.com/user/kqbdnetvc/</a>
+<a href="https://www.mellow-fan.com/user/o696achwf1lzy3m0yeod">https://www.mellow-fan.com/user/o696achwf1lzy3m0yeod</a>
+<a href="https://www.walkscore.com/people/186645046283/walk-score-user">https://www.walkscore.com/people/186645046283/walk-score-user</a>
+<a href="https://graphcommons.com/graphs/3ed274d8-2d98-461e-a2f5-fd956b962237?mode=select&open=edit&show=ai-chat">https://graphcommons.com/graphs/3ed274d8-2d98-461e-a2f5-fd956b962237?mode=select&open=edit&show=ai-chat</a>
+<a href="https://topsitenet.com/profile/kqbdnetvc/3066539/">https://topsitenet.com/profile/kqbdnetvc/3066539/</a>
+<a href="https://affariat.com/user/profile/209749">https://affariat.com/user/profile/209749</a>
+<a href="http://delphi.larsbo.org/user/kqbdnetvc">http://delphi.larsbo.org/user/kqbdnetvc</a>
+<a href="https://doselect.com/@fd3bec99a1bc21071ef431354">https://doselect.com/@fd3bec99a1bc21071ef431354</a>
+<a href="https://feyenoord.supporters.nl/profiel/205975/kqbdnetvc">https://feyenoord.supporters.nl/profiel/205975/kqbdnetvc</a>
+<a href="https://phijkchu.com/a/kqbdnetvc/video-channels">https://phijkchu.com/a/kqbdnetvc/video-channels</a>
+<a href="https://hackaday.io/kqbdnetvc">https://hackaday.io/kqbdnetvc</a>
+<a href="https://unityroom.com/users/sjk81r9fmwyqo4v5l0ia">https://unityroom.com/users/sjk81r9fmwyqo4v5l0ia</a>
+<a href="https://www.myminifactory.com/users/kqbdnetvc">https://www.myminifactory.com/users/kqbdnetvc</a>
+<a href="https://www.transfur.com/Users/kqbdnetvc">https://www.transfur.com/Users/kqbdnetvc</a>
+<a href="https://businesslistingplus.com/profile/kqbdnetvc/">https://businesslistingplus.com/profile/kqbdnetvc/</a>
+<a href="https://producerbox.com/users/kqbdnetvc">https://producerbox.com/users/kqbdnetvc</a>
+<a href="https://pixbender.com/kqbdnetvc">https://pixbender.com/kqbdnetvc</a>
+<a href="https://roadshub.org/profile/kqbdnetvc/">https://roadshub.org/profile/kqbdnetvc/</a>
+<a href="https://www.easycounter.com/search.php?domain=kqbd.net.vc">https://www.easycounter.com/search.php?domain=kqbd.net.vc</a>
+<a href="https://www.smartsmiledentalplace.com/forum/topic/72320/kqbd">https://www.smartsmiledentalplace.com/forum/topic/72320/kqbd</a>
+<a href="https://onescreener.com/kqbdnetvc">https://onescreener.com/kqbdnetvc</a>
+<a href="https://members.tamalacademy.com/profile/kqbdnetvc/">https://members.tamalacademy.com/profile/kqbdnetvc/</a>
+<a href="https://maxlearningcenter.com/profile/kqbdnetvc/">https://maxlearningcenter.com/profile/kqbdnetvc/</a>
+<a href="https://construbim.net/profile/kqbdnetvc/">https://construbim.net/profile/kqbdnetvc/</a>
+<a href="https://jobskilly.com/profile/kqbdnetvc/">https://jobskilly.com/profile/kqbdnetvc/</a>
+<a href="https://skillshikhi.com/profile/kqbdnetvc/">https://skillshikhi.com/profile/kqbdnetvc/</a>
+<a href="https://editecingenieros.com/profile/kqbdnetvc/">https://editecingenieros.com/profile/kqbdnetvc/</a>
+<a href="https://therxpro.ca/profile/kqbdnetvc/">https://therxpro.ca/profile/kqbdnetvc/</a>
+<a href="https://gulfskillpro.com/profile/kqbdnetvc/">https://gulfskillpro.com/profile/kqbdnetvc/</a>
+<a href="https://ontei.ca/profile/kqbdnetvc/">https://ontei.ca/profile/kqbdnetvc/</a>
+<a href="https://bloggingbeast.net/profile/kqbdnetvc/">https://bloggingbeast.net/profile/kqbdnetvc/</a>
+<a href="https://drmsobhy.net/profile/kqbdnetvc/">https://drmsobhy.net/profile/kqbdnetvc/</a>
+<a href="https://dhronacharyaacademy.com/profile/kqbdnetvc/">https://dhronacharyaacademy.com/profile/kqbdnetvc/</a>
+<a href="https://playground.edusoft.co.in/profile/kqbdnetvc/">https://playground.edusoft.co.in/profile/kqbdnetvc/</a>
+<a href="https://bioenergi.id/profile/kqbdnetvc/">https://bioenergi.id/profile/kqbdnetvc/</a>
+<a href="https://digitaldo.in/profile/kqbdnetvc/">https://digitaldo.in/profile/kqbdnetvc/</a>
+<a href="https://squadgrowth.com/profile/kqbdnetvc/">https://squadgrowth.com/profile/kqbdnetvc/</a>
+<a href="https://skillboost.ca/profile/kqbdnetvc/">https://skillboost.ca/profile/kqbdnetvc/</a>
+<a href="https://talimwp.codebasket.net/profile/kqbdnetvc/">https://talimwp.codebasket.net/profile/kqbdnetvc/</a>
+<a href="https://ncon.edu.sa/profile/kqbdnetvc/">https://ncon.edu.sa/profile/kqbdnetvc/</a>
+<a href="https://gdtutor.com/profile/kqbdnetvc/">https://gdtutor.com/profile/kqbdnetvc/</a>
+<a href="https://www.forpromedformazione.it/profile/kqbdnetvc/">https://www.forpromedformazione.it/profile/kqbdnetvc/</a>
+<a href="https://intranet.estvgti-becora.edu.tl/profile/kqbdnetvc/">https://intranet.estvgti-becora.edu.tl/profile/kqbdnetvc/</a>
+<a href="https://smartmathsacademy.com/profile/kqbdnetvc/">https://smartmathsacademy.com/profile/kqbdnetvc/</a>
+<a href="https://news.prativad.com/profile/kqbdnetvc1">https://news.prativad.com/profile/kqbdnetvc1</a>
+<a href="https://blog.ulipindia.com/profile/kqbdnetvc/">https://blog.ulipindia.com/profile/kqbdnetvc/</a>
+<a href="https://blogs.bangboxonline.com/profile/kqbdnetvc">https://blogs.bangboxonline.com/profile/kqbdnetvc</a>
+<a href="https://www.zorghost.com/kqbd.net.vc">https://www.zorghost.com/kqbd.net.vc</a>
+<a href="https://meetinchat.com/profile/1f074c6b-611e-49dd-bcf1-04cbe7c9b572">https://meetinchat.com/profile/1f074c6b-611e-49dd-bcf1-04cbe7c9b572</a>
+<a href="https://www.ekademia.com/@kqbdnetvc">https://www.ekademia.com/@kqbdnetvc</a>
+<a href="https://the7thcontinent.seriouspoulp.com/en/user/32747/kqbdnetvc">https://the7thcontinent.seriouspoulp.com/en/user/32747/kqbdnetvc</a>
+<a href="https://virtuoart.com/kqbdnetvc">https://virtuoart.com/kqbdnetvc</a>
+<a href="https://boss.why3s.cc/boss/home.php?mod=space&uid=322974">https://boss.why3s.cc/boss/home.php?mod=space&uid=322974</a>
+<a href="https://mforum2.cari.com.my/home.php?mod=space&uid=3446775&do=profile">https://mforum2.cari.com.my/home.php?mod=space&uid=3446775&do=profile</a>
+<a href="https://mforum3.cari.com.my/home.php?mod=space&uid=3446775&do=profile">https://mforum3.cari.com.my/home.php?mod=space&uid=3446775&do=profile</a>
+<a href="https://hilfe.orrs.de/user/Dania%20Portillo">https://hilfe.orrs.de/user/Dania%20Portillo</a>
+<a href="https://ok.ru/profile/910779602435/pphotos/971206941955">https://ok.ru/profile/910779602435/pphotos/971206941955</a>
+<a href="http://www.jbt4.com/home.php?mod=space&uid=8694178">http://www.jbt4.com/home.php?mod=space&uid=8694178</a>
+<a href="https://volleypedia.org/index.php?qa=user&qa_1=kqbdnetvc">https://volleypedia.org/index.php?qa=user&qa_1=kqbdnetvc</a>
+<a href="https://postr.yruz.one/kqbd-6737">https://postr.yruz.one/kqbd-6737</a>
+<a href="https://b.cari.com.my/home.php?mod=space&uid=3446775&do=profile">https://b.cari.com.my/home.php?mod=space&uid=3446775&do=profile</a>
+<a href="https://www.checkli.com/s/c2a37b5f-33ce-4a29-83d3-11522922d28b">https://www.checkli.com/s/c2a37b5f-33ce-4a29-83d3-11522922d28b</a>
+<a href="https://mforum.cari.com.my/home.php?mod=space&uid=3446775&do=profile">https://mforum.cari.com.my/home.php?mod=space&uid=3446775&do=profile</a>
+<a href="https://www.iniuria.us/forum/member.php?749420-kqbdnetvc">https://www.iniuria.us/forum/member.php?749420-kqbdnetvc</a>
+<a href="http://forum.vodobox.com/profile.php?section=personal&id=106108">http://forum.vodobox.com/profile.php?section=personal&id=106108</a>
+<a href="https://reactos.org/forum/memberlist.php?mode=viewprofile&u=228679">https://reactos.org/forum/memberlist.php?mode=viewprofile&u=228679</a>
+<a href="https://kqbd84.pixieset.com/">https://kqbd84.pixieset.com/</a>
+<a href="https://www.mapleprimes.com/users/kqbdnetvc">https://www.mapleprimes.com/users/kqbdnetvc</a>
+<a href="https://www.rspsensei.com/profile/kqbdnetvc/">https://www.rspsensei.com/profile/kqbdnetvc/</a>
+<a href="https://www.deviantart.com/kqbdnetvc">https://www.deviantart.com/kqbdnetvc</a>
+<a href="https://www.reverbnation.com/kqbdnetvc">https://www.reverbnation.com/kqbdnetvc</a>
+<a href="https://monkeytype.com/profile/kqbdnetvc">https://monkeytype.com/profile/kqbdnetvc</a>
+<a href="https://www.birdier.com/user/kqbd-vc">https://www.birdier.com/user/kqbd-vc</a>
+<a href="https://www.blackhatprotools.info/member.php?334051-kqbdnetvc">https://www.blackhatprotools.info/member.php?334051-kqbdnetvc</a>
+<a href="https://forums.riversidefriends.org/member.php?action=profile&uid=40452">https://forums.riversidefriends.org/member.php?action=profile&uid=40452</a>
+<a href="https://sincityhiphopawards.com/members/kqbdnetvc/">https://sincityhiphopawards.com/members/kqbdnetvc/</a>
+<a href="https://raovat.nhadat.vn/members/kqbdnetvc-371878.html#vmessage5167">https://raovat.nhadat.vn/members/kqbdnetvc-371878.html#vmessage5167</a>
+<a href="https://sitereport.netcraft.com/?url=https://kqbd.net.vc">https://sitereport.netcraft.com/?url=https://kqbd.net.vc</a>
+<a href="https://megalodon.jp/?url=https://kqbd.net.vc/">https://megalodon.jp/?url=https://kqbd.net.vc/</a>
+<a href="https://www.slideserve.com/kqbd16">https://www.slideserve.com/kqbd16</a>
+<a href="https://suamusica.com.br/kqbdU">https://suamusica.com.br/kqbdU</a>
+<a href="http://qa.doujiju.com/index.php?qa=user&qa_1=kqbdnetvc">http://qa.doujiju.com/index.php?qa=user&qa_1=kqbdnetvc</a>
+<a href="http://school2-aksay.org.ru/forum/member.php?action=profile&uid=423663">http://school2-aksay.org.ru/forum/member.php?action=profile&uid=423663</a>
+<a href="https://render.ru/ru/artist/307816/about">https://render.ru/ru/artist/307816/about</a>
+<a href="https://www.thingiverse.com/daniaportillo32p94/designs">https://www.thingiverse.com/daniaportillo32p94/designs</a>
+<a href="https://beteiligung.harburg.de/profile/kqbdnetvc/">https://beteiligung.harburg.de/profile/kqbdnetvc/</a>
+<a href="http://app.gxbs.net/home.php?mod=space&uid=2558510">http://app.gxbs.net/home.php?mod=space&uid=2558510</a>
+<a href="http://www.iawbs.com/home.php?mod=space&uid=1006524">http://www.iawbs.com/home.php?mod=space&uid=1006524</a>
+<a href="https://www.easyhits4u.com/profile.cgi?login=kqbdnetvc&view_as=1">https://www.easyhits4u.com/profile.cgi?login=kqbdnetvc&view_as=1</a>
+<a href="https://ptvs.ac.th/profile/kqbdnetvc/">https://ptvs.ac.th/profile/kqbdnetvc/</a>
+<a href="https://supergame.one/home.php?mod=space&uid=2941544">https://supergame.one/home.php?mod=space&uid=2941544</a>
+<a href="https://www.printwhatyoulike.com/get_page?topic=59750.100&url=https://kqbd.net.vc/">https://www.printwhatyoulike.com/get_page?topic=59750.100&url=https://kqbd.net.vc/</a>
+<a href="https://streamlabs.com/content-hub/search?query=https://kqbd.net.vc">https://streamlabs.com/content-hub/search?query=https://kqbd.net.vc</a>
+<a href="https://jump.5ch.io/?https://kqbd.net.vc/">https://jump.5ch.io/?https://kqbd.net.vc/</a>
+<a href="https://www.submitle.com/?q=https://kqbd.net.vc/">https://www.submitle.com/?q=https://kqbd.net.vc/</a>
+<a href="https://securityheaders.com/?q=https://kqbd.net.vc/">https://securityheaders.com/?q=https://kqbd.net.vc/</a>
+<a href="https://lms.wormwoodpictures.com/profile/kqbdnetvc/">https://lms.wormwoodpictures.com/profile/kqbdnetvc/</a>
+<a href="https://premium.nativeva.com/profile/kqbdnetvc/">https://premium.nativeva.com/profile/kqbdnetvc/</a>
+<a href="https://hashnode.com/@kqbdnetvc">https://hashnode.com/@kqbdnetvc</a>
+<a href="https://onrtip.gov.jm/profile/kqbdnetvc/">https://onrtip.gov.jm/profile/kqbdnetvc/</a>
+<a href="https://www.noff.gg/user/shieldingavocado251668">https://www.noff.gg/user/shieldingavocado251668</a>
+<a href="https://cfvonlinelearning.com/profile/kqbdnetvc/">https://cfvonlinelearning.com/profile/kqbdnetvc/</a>
+<a href="https://biomolecula.ru/authors/215115">https://biomolecula.ru/authors/215115</a>
+<a href="https://wpdemothemes.com/edplus/profile/kqbdnetvc/">https://wpdemothemes.com/edplus/profile/kqbdnetvc/</a>
+<a href="https://course.researchhelpbd.com/profile/kqbdnetvc/">https://course.researchhelpbd.com/profile/kqbdnetvc/</a>
+<a href="https://saungacademy.id/profile/kqbdnetvc/">https://saungacademy.id/profile/kqbdnetvc/</a>
+<a href="https://forum.thirdeyegen.com/user/kqbdnetvc">https://forum.thirdeyegen.com/user/kqbdnetvc</a>
+<a href="https://education-hub.kmop.org/profile/kqbdnetvc/">https://education-hub.kmop.org/profile/kqbdnetvc/</a>
+<a href="https://lms.colegiocampestretilintilan.edu.co/profile/kqbdnetvc/">https://lms.colegiocampestretilintilan.edu.co/profile/kqbdnetvc/</a>
+<a href="https://www.inc91.com/profile/kqbdnetvc">https://www.inc91.com/profile/kqbdnetvc</a>
+<a href="https://askplaybook.com/kqbdnetvc">https://askplaybook.com/kqbdnetvc</a>
+<a href="https://davisvanguard.org/profile/kqbdnetvc">https://davisvanguard.org/profile/kqbdnetvc</a>
+<a href="https://noti.st/kqbdnetvc">https://noti.st/kqbdnetvc</a>
+<a href="https://app.multiversalis.fun/en/universe/4311">https://app.multiversalis.fun/en/universe/4311</a>

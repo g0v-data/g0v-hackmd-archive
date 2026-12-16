@@ -2,6 +2,31 @@
 tags: vTaiwan
 ---
 
+## Civic Talk UI/UX設計師招募需求
+
+### Civic Talk｜招募 UI/UX 設計師志工
+
+Civic Talk 是 vTaiwan 開發中的公共議題討論平台，希望透過更友善的介面設計，降低公民參與公共討論的門檻。
+
+誠摯邀請對公民科技有興趣的 UI/UX 設計師加入，一起改善平台的使用者體驗。
+
+**協作需求**
+
+- 能繪製 Wireframe（線框稿），提出介面與操作流程的改善建議。
+- 能透過 GitHub Issues 與開發者溝通、討論設計方案。
+- 不一定需要具備前端開發或 CSS 撰寫能力。
+
+**協作方式**
+
+- 無給職，以開源社群志工方式參與。
+- 我們會在 vTaiwan 官網列名並註記您的專案貢獻。
+
+歡迎有興趣的夥伴與我們聯繫！
+
+🔗 [Civic Talk 平台](https://civic.vtaiwan.tw/)  
+🔗 [GitHub 開源專案](https://github.com/g0v/civic-talk-hono)
+
+
 # Civic Talk 測試邀請：一起試用公共議題討論的新工具
 
 :::info 
