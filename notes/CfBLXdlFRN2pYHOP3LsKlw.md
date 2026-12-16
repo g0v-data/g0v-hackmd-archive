@@ -5,7 +5,7 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter, Bestian
+參與者 Participants: Peter, Bestian, Kevin 
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
@@ -67,13 +67,29 @@ https://www.vtaiwan.tw/jitsi
 
 ### 前往熱吵審議民主聯繫會議的交流分享
 ![](https://g0v.hackmd.io/_uploads/S1l_40JgZQl.jpg)
-
 - 遇到一個滿有趣的專案：撒種來聊
+    - 臺灣社會科學實踐種子協會
     - https://www.instagram.com/social_science_seed_/ 
-    - 利用非數位工具的手段，讓不同的政治立場的人可以聚在一起
+    - 利用非數位工具的手段，讓不同的政治立場的人可以聚在一起討論
+    - 先做甜點再來聊政治
+    - 民主卡牌遊戲
+    - 利用行動中和與連結兩極化的情感。
+- 分享審議工作者使用AI最佳實踐手冊
+- 回應：
+    - 有人回饋：使用了科技工具是否會影響到審議討論本身的內涵？
+        - 審議除了政策與議題的討論外，還有大家一起摸索與共學的過程
+        - 導入數位工具之後，是不是在規模放大與加速流程進行的過程中，影響了共學的流程
+    - 回應：不一定要拘泥「審議」這兩個字，或許跳脫傳統審議的概念來應用新的工具。
+        - 李翰林：環境影響評估與環境議題
+    - 李翰林博士覺得 civic talk 可以讓審議工作者可以很好準備議題手冊。
+    - 利用 AI 是否會讓數位落差以及接觸到的利害關係人受到影響？
+        - 審議大會的經驗：透過演算法接觸到許多參與者，也有接觸到不同年齡的人。使用數位工具帶來的機會讓大家可以將時間留給接觸到更多元的利害關係人。
 
 ### 台灣的人工智慧最佳實踐手冊
 - 目前專案差不多可以開工了！
+- 目前的專案狀態：
+    - 從 TWNIC 爭取 20 萬的經費
+    - 剩下的經費缺口，預計向諾曼自由基金會爭取
 - 可以從訪談、焦點座談與文獻研究的討論切入
 - [TAIDE 審議工作者使用AI最佳實踐手冊，共筆協作中！](https://g0v.hackmd.io/Kdc3j28WQJenKxwARu5e6A)
 
@@ -86,6 +102,8 @@ https://civic.vtaiwan.tw/issues/13?tab=actions&step=booklet
 https://civic.vtaiwan.tw/issues/13?tab=actions
 
 > 選志願者角色，就可以在「行動」分頁中，點選印製議題手冊，手冊會有QR-code可以掃描連回網站[name=Bestian]
+> 如果要加入比較客製化的美編與設計時，可以如何進行？[name=Peter]
+    > 客製化的美編可以用另外的頁面加上去。例如用AI製圖，印出來之後訂在手冊的前面。[name=Bestian]
 
 
 ### Civic Talk 導覽和FAQ優化中
@@ -98,3 +116,6 @@ https://civic.vtaiwan.tw/tutorials/Civic_Talk_Tutorial_zh_TW#cover
 
 * Civic Talk 常見問答 - 動態圖解
 https://civic.vtaiwan.tw/faq-illustrated
+
+
+## OCF 承接的數位人權專案

@@ -2,13 +2,14 @@
 tags: vtaiwan 
 ---
 # TAIDE 審議工作者使用AI最佳實踐手冊
-
+- 目前狀況
 
 合作單位：
 - [熱吵民主協會](https://infotroad.wixsite.com/troad)
 
 ## 文獻回顧
 - [AI 審議工具指南文獻清單(2026.8 整理)](https://docs.google.com/document/d/1AkFa1ZwZzg8wOczag5V_FS3Jem13SsARINBjePDiScA/edit?tab=t.0) 
+- 文獻回顧的內容已經很完整
 
 ## 訪綱
 - 訪問：
