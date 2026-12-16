@@ -62,7 +62,7 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.] 1231 週四晚上 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
 - [No.]
 - [No.] 1229 週二晚上 20:00 Cofacts 社群週會
-- [No.] 1223 AAIF Taiwan 技術社群 AGNTCon+MCPCon 上海 2026 活動分享
+- [No.] 1223 AAIF Taiwan 技術社群 "The AAIF Community Presents: AAIF 一週年・台北社群之夜｜Agentic AI 開源專案交流" https://luma.com/6csmchxl
 - [No.] 1222 週二晚上 20:00 Cofacts 社群週會
 - [No.] 
 - [No.] 1220 週日下午 Teemo 借用 202 室 & 二樓公用活動場地 (接洽 by chewei, Teemo)
