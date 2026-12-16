@@ -61,4 +61,27 @@ https://www.vtaiwan.tw/jitsi
 ## 自我介紹
 
 
+
+
 ## 小小的分享
+
+
+
+
+
+### Civic Talk 虛實整合 - 印製議題手冊功能
+
+* Civic Talk 虛實整合 - 印製議題手冊功能
+https://civic.vtaiwan.tw/issues/13?tab=actions&step=booklet
+https://civic.vtaiwan.tw/issues/13?tab=actions
+
+> 選志願者角色，就可以在「行動」分頁中，點選印製議題手冊，手冊會有QR-code可以掃描連回網站[name=Bestian]
+
+
+### Civic Talk 導覽和FAQ優化中
+
+* Civic Talk 全站新手導覽 | 自動播放簡報：
+https://civic.vtaiwan.tw/tutorials/Civic_Talk_Tutorial_zh_TW#cover
+
+* Civic Talk 常見問答 - 動態圖解
+https://civic.vtaiwan.tw/faq-illustrated
