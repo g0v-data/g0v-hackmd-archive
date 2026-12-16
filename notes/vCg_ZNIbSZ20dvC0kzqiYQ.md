@@ -316,6 +316,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 花蓮場所
     - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
     - https://www.facebook.com/share/1Lpt4Y8X7e/
+    - 花蓮市 017 cafe https://maps.app.goo.gl/8adnRrTrcBFpyX1J9
     - 鳳林 https://www.facebook.com/share/1YujZZgcBa/
     - 豐盛書店 https://www.facebook.com/share/1EXsDmChfi/
 - 中永和
