@@ -5,7 +5,7 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter
+參與者 Participants: Peter, Bestian
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
@@ -65,11 +65,21 @@ https://www.vtaiwan.tw/jitsi
 
 ## 小小的分享
 
+### 前往熱吵審議民主聯繫會議的交流分享
+![](https://g0v.hackmd.io/_uploads/S1l_40JgZQl.jpg)
 
+- 遇到一個滿有趣的專案：撒種來聊
+    - https://www.instagram.com/social_science_seed_/ 
+    - 利用非數位工具的手段，讓不同的政治立場的人可以聚在一起
 
-
+### 台灣的人工智慧最佳實踐手冊
+- 目前專案差不多可以開工了！
+- 可以從訪談、焦點座談與文獻研究的討論切入
+- [TAIDE 審議工作者使用AI最佳實踐手冊，共筆協作中！](https://g0v.hackmd.io/Kdc3j28WQJenKxwARu5e6A)
 
 ### Civic Talk 虛實整合 - 印製議題手冊功能
+
+> 今天不方便開麥，就附上網址，看有沒有人有興趣幫忙報告？[name=Bestian]
 
 * Civic Talk 虛實整合 - 印製議題手冊功能
 https://civic.vtaiwan.tw/issues/13?tab=actions&step=booklet
@@ -79,6 +89,9 @@ https://civic.vtaiwan.tw/issues/13?tab=actions
 
 
 ### Civic Talk 導覽和FAQ優化中
+
+> 今天不方便開麥，就附上網址，看有沒有人有興趣幫忙報告？[name=Bestian]
+
 
 * Civic Talk 全站新手導覽 | 自動播放簡報：
 https://civic.vtaiwan.tw/tutorials/Civic_Talk_Tutorial_zh_TW#cover
