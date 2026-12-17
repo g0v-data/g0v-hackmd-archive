@@ -28,7 +28,9 @@ tags: GIS
     - https://www.facebook.com/share/p/ABmnxTGaX55yaawT/
 - 202302 臺東縣建農掩埋場火災 https://www.facebook.com/story.php?story_fbid=pfbid0Arw4zreAN1yPDwG83UJrJg3x8VzaDuW7PHa5nvidqcUSpHGywCnL6fKdP6pWGXzNl&id=100000161416462&mibextid=tejx2t
 - 20240707 苗栗縣西山垃圾掩埋場火災 https://www.facebook.com/share/p/zwTsp1aY9xCya6x9/
-- 臺中大里掩埋場 https://www.facebook.com/share/p/1J97MJvjxw/
+- 臺中大里掩埋場
+    - https://www.facebook.com/share/p/1J97MJvjxw/
+    - https://www.facebook.com/sow.org.tw/posts/pfbid02mypqMtqPdezZCzfjudqWQrtnfBciy2h1tbM747kF4KadKXo9hm3xGzkSFUv2vAgWl
 - 大漢溪，右岸十．六公里處土城河岸 https://news.ltn.com.tw/news/local/paper/963556
 - 全興海堤 https://www.facebook.com/share/p/jsbkZfUUPwcfP3Pf/
 - 花蓮縣光復鄉，2025 年馬太鞍溪堰塞湖溢流後，大量泥水將溪畔垃圾掩埋場的垃圾沖出 
