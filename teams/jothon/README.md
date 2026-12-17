@@ -2,8 +2,9 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-17T12:34:11+00:00 | View mode |
+| [BymubzgTzg](../../notes/RkYqGDleQQine_lSVRBreg.md) | Civic Tech Asia | 2026-12-17T12:08:12+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-17T11:28:51+00:00 | View mode |
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 | 2026-12-16T16:36:40+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-16T13:24:38+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2026-12-16T00:49:05+00:00 | View mode |
 | [BJHF00i_Gg](../../notes/0k2xQac4Ru6zWpQX_naeDg.md) | 桃園 | 2026-12-15T20:51:27+00:00 | View mode |
@@ -35,7 +36,6 @@
 | [HyNCdGuGfe](../../notes/A014I2MSQXS4aQB1NU_KuQ.md) | 屏東 | 2026-12-05T00:44:13+00:00 | View mode |
 | [rkH7Ndlx7x](../../notes/HCUKHY4UTS2j2aQoPPWcyw.md) | 議題｜水環境｜工作文件 | 2026-12-04T18:58:00+00:00 | View mode |
 | [HJt-ZzgTGl](../../notes/1--0hK3sR56iH5YRxOXvrw.md) | Civic Tech Asia | 2026-12-04T18:37:24+00:00 | Book mode |
-| [BymubzgTzg](../../notes/RkYqGDleQQine_lSVRBreg.md) | Civic Tech Asia | 2026-12-04T18:37:13+00:00 | View mode |
 | [HymEPDZHJg](../../notes/KvzHayP4SPqXRhtrn2QH0w.md) | Now Coming 2027 g0v 黑客松｜1月 ~ 5月 | 2026-12-04T18:08:41+00:00 | View mode |
 | [B1RUK6tb-e](../../notes/zkWf3uJDQA6mp7FfqzfIsQ.md) | <center>公民科技及數位工具應用指南與支持網絡</center> | 2026-12-04T18:08:08+00:00 | View mode |
 | [HygrolpOK](../../notes/nisX9Um-ROSJxgiqWghp3A.md) | g0v 社群介紹-共筆 | 2026-12-04T17:20:45+00:00 | Book mode |
