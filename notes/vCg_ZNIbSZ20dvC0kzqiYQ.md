@@ -347,6 +347,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 台中
     - https://www.facebook.com/share/1DJ4qUG7Ak/
     - https://www.facebook.com/share/p/1JRiALsf9E/
+- 彰化
+    - 二林 https://www.facebook.com/share/18jSSwFqwu/
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
     - 太麻里 https://www.facebook.com/share/1N6TEB94qy/

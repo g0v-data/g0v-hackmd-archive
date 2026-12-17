@@ -12,6 +12,13 @@ tags:
 
 ### 自然材質的文宣品
 
+松果
+- 撿實際松果，加工成文宣品
+- 課題
+    - 寄放單位的空間不一定放得下
+    - 松果無法出入境攜帶或跨國寄送
+- https://youtube.com/shorts/0chuwRADdSQ
+
 草編織
 - https://www.sicyuan.com/categories/sicyuan-daily
 
