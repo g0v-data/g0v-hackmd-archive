@@ -2,7 +2,7 @@
 tags: jothon, book
 ---
 
-# 社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄
+# 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽
 
 :::success
 工作頻道：g0v Slack #寄送文宣品摺頁手冊書籍
@@ -48,10 +48,11 @@ tags: jothon, book
         - 國際的場所
             - 各國的台灣僑校？
 
-文宣品
-- 面紙包 https://g0v.hackmd.io/@jothon/rkRYZt-9Ze
+## 文宣品
+- 文宣品種類發想與工作文件 https://g0v.hackmd.io/qt0hydnkTxGuJgKMQYA6ew?view
+- 已實作面紙包 https://g0v.hackmd.io/@jothon/rkRYZt-9Ze
 
-
+---
 
 ## 已知館藏位置 / 寄放與致贈紀錄
 
