@@ -103,6 +103,9 @@ https://www.facebook.com/share/g/1FVV1urKkd/
 
 ### 【免費版】
 
+Easy GeoCompass
+野外地質羅盤 · Field geology compass
+https://www.facebook.com/share/1EYKaXgSwJ/
 
 高雄地圖圖資圖台改版
 https://www.facebook.com/share/1JW2Dgbh5Y/
