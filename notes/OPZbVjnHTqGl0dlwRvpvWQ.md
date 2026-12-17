@@ -113,14 +113,14 @@ tags: vTaiwan
 ## 給有興趣參與的朋友
 
 - **先期使用者**　到 [Civic Talk](https://civic.vtaiwan.tw/) 選一題，用手機讀背景、投票或發表意見。也歡迎先看[平台介紹](https://civic.vtaiwan.tw/about)。
-- **UI/UX 設計師**　歡迎參與[一對一測試](https://github.com/g0v/civic-talk-hono/issues/216)，或畫一張新手導覽的線框圖（Wireframe），用 GitHub Issue 討論就可以，不必會寫 CSS。
+- **UI/UX 設計師**　歡迎參與[一對一測試](https://github.com/g0v/civic-talk-hono/issues/216)，或畫一張新手導覽的線框圖（Wireframe），用 [GitHub Issue](https://github.com/g0v/civic-talk-hono/issues/) 討論就可以，不必會寫 CSS。
 - **前端工程師**　歡迎協助[新手導覽](https://github.com/g0v/civic-talk-hono/issues/264)與[議題說明排版](https://github.com/g0v/civic-talk-hono/issues/221)。[Civic Talk](https://github.com/g0v/civic-talk-hono/pull/276) 和[主站](https://github.com/g0v/vTaiwan-hono/pull/169)近期都按頁面整理了元件。動手前可以先在工作卡留言，和夥伴確認分工。
 
 歡迎加入 g0v Slack 的 `#vtaiwan` 頻道，或私訊 `bestian`。錯誤回報與功能建議也可以直接到 [Civic Talk Issues](https://github.com/g0v/civic-talk-hono/issues) 提出。
 
 ## 致謝
 
-謝謝 [Shuyang Lin](https://github.com/shuyanglin) 設計手機介面與逐則投票流程、[Thompson Lin](https://github.com/ThompsonLin) 規劃使用者測試、[Tim](https://github.com/techgeek12124) 提出新手導覽的構想。也謝謝 [Tofus Wang](https://github.com/Tofuswang) 提供主站的[視覺設計](https://github.com/Tofuswang/vtaiwan-design-system)，以及 [Peter Cui](https://github.com/Jia-wei-cui) 的 [Civic Talk 雛型](https://github.com/v-taiwan/civic-talk)。
+謝謝 [Shuyang Lin](https://github.com/shuyanglin) 設計手機介面與逐則投票流程、[Thompson Lin](https://github.com/ThompsonLin) 規劃使用者測試、[Tim](https://github.com/techgeek12124) 提出新手導覽的構想。也謝謝 [Tofus Wang](https://github.com/Tofuswang) 提供 vTaiwan 主站的[視覺設計](https://github.com/Tofuswang/vtaiwan-design-system)，以及 [Peter Cui](https://github.com/Jia-wei-cui) 的 [Civic Talk 雛型](https://github.com/v-taiwan/civic-talk)。
 
 謝謝 [Bestian](https://github.com/bestian) 和 [Terry Lin](https://github.com/Link1515) 接力開發與維護，謝謝[江左津](https://github.com/jiangzuojin226-sys)協作多人轉錄、[動態圖解](https://github.com/g0v/civic-talk-hono/pull/267)與新手簡報，[Sunny](https://github.com/AdaaWu) 改善說明卡的[文字選取](https://github.com/g0v/civic-talk-hono/pull/192)與[複製](https://github.com/g0v/civic-talk-hono/pull/193)，[Lynn](https://github.com/clhuang224) 修正[手機回報視窗](https://github.com/g0v/civic-talk-hono/pull/157)，以及 [@hyinorbit-code](https://github.com/hyinorbit-code) 補上查核結果的判讀說明與 [x402 串接範例](https://github.com/g0v/fact-check-api/pull/48)。
 

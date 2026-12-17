@@ -17,11 +17,16 @@ https://www.google.com/maps/d/edit?mid=1aFMHm0EAtRgxFf7Wgg3dhSQkgMkfgT4&usp=shar
 圖片素材蒐集相簿
 https://photos.app.goo.gl/yAvFyHfF4hNMnY6r6
 
+
 ## 參考
 
 日本『完全踏査  古代の道』（武部健一著/吉川弘文館）用 QGIS 套疊
 https://www.facebook.com/groups/chizutochimei/posts/3154692704683841/
 https://www.facebook.com/groups/chizutochimei/posts/3156766061143172/
+
+AI 輔助
+https://youtube.com/shorts/9T0Ap5H57MY
+
 
 ## 待登載區
 
