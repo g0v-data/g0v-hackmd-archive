@@ -63,6 +63,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 【較容易造訪】
         - 美國灣區的文教中心圖書館
         - 馬祖南竿連江縣文化處馬祖圖書館、馬祖南竿西尾半島物產店
+        - 臺北市街階書店
         - 臺北市信義區加爾第咖啡店莊敬店
         - 宜蘭頭城大溪漁港旁海波浪社群空間、宜蘭礁溪駅本屋書店、宜蘭五結宜蘭青年創生基地、宜蘭市城鄉潮間帶
         - 花蓮壽豐鄉豐田社區伴多咖啡廳、花蓮市同齊咖啡、花蓮市黑鯨咖啡、花蓮市Kshow餐廳、花蓮光復勝利不廢餐廳
@@ -73,7 +74,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 【機構單位_並非常態對外開放】台北市 g0v 台北社群空間、台大城鄉所所圖書室、台大意識報社團、松山高中校刊社團、中山女中校刊社團、師大附中校刊社團、建國中學校刊社團、臺北市永春高中圖書館
     - 【機構單位_圖書機構_不一定進得去_屬於自行採購圖書】中研院圖書館、台大圖書館、政大傳圖、陽明交大陽明校區圖書館、陽明交大新竹校區圖書館
 - 感謝寄放社群文宣品：
-    - 台北市 NPOHUB 聚落、台北市一碼 IMMA、台北市西門町飛地書店、台北市左轉有書、台北市屯屯書店、台北市法國信鴿書店、Lightbox 攝影圖書室、台北市唐山書店、誠品書店台大店、台北市文山社區大學
+    - 台北市 NPOHUB 聚落、台北市一碼 IMMA、台北市西門町飛地書店、台北市左轉有書、台北市屯屯書店、台北市法國信鴿書店、Lightbox 攝影圖書室、台北市唐山書店、誠品書店台大店、街階書店、台北市文山社區大學
     - 新北高工圖書館的零食分享區
     - 馬祖南竿西尾半島物產店、馬祖南竿_交隴半山．離島書店
     - 宜蘭頭城大溪漁港旁海波浪社群空間、宜蘭五結宜蘭青年創生基地、宜蘭市城鄉潮間帶書店
@@ -230,12 +231,17 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261209 chewei 有請兩位熟悉信義南港的朋友，詢問寄放店家與場所
     - 等待回報場所名稱
     - 感謝 yf 協助，已致贈一本沒有人給 加爾第咖啡店_莊敬店
-- 20261215 表單收到推薦場所 街階書店
-    - Todo 寄送沒有人一書 & 面紙包
+- 20261215 表單收到推薦場所 臺北市街階書店
+    - 感謝書店經營者填單分享場所
+    - 12/16 chewei 已寄送沒有人一書 & 面紙包
+- 20261216 表單收到推薦場所 高雄市一盞咖啡
+    - 感謝 yen-chen 協助接洽與推薦
+    - 12/17 chewei 已寄送沒有人一書 -面紙包
 
 
 ### 【待詢問】文宣品寄放地點
 
+- 企業 esg 名單 https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
 - 全台，待拆分指認
     - https://team-taiwan.app/
 - 預計詢問 澎湖
@@ -334,6 +340,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 掀海風
 - 台中
     - https://www.facebook.com/share/1DJ4qUG7Ak/
+    - https://www.facebook.com/share/p/1JRiALsf9E/
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
     - 太麻里 https://www.facebook.com/share/1N6TEB94qy/
@@ -346,7 +353,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
     - 白河 白丁書店 https://www.facebook.com/share/1EsiVcCY7A/
     - 城南 https://www.facebook.com/share/1BKtM2tr2M/
-    - 學甲區 田中書店 https://www.facebook.com/share/1FBC7NXMDw/
+    - 學甲區 田中書店 
+        - https://www.facebook.com/share/1FBC7NXMDw/
+        - https://youtu.be/Uu18Ck71bOY
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
     - Second Space https://www.secondspace.dev/zh/
