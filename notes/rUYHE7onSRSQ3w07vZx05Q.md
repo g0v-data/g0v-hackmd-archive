@@ -126,6 +126,9 @@ https://www.facebook.com/share/v/1KUtLF8sru/
 漫畫頁面翻譯工具
 https://www.facebook.com/share/1NFnuqCWNr/
 
+地理資訊下載器
+https://www.facebook.com/share/v/1EEKTbWRGH/
+
 點雲，呈現為網頁
 https://www.facebook.com/share/v/1KdzL69Fij/
 
