@@ -17,6 +17,7 @@ tags:
 
 木片+燒痕
 - 燒痕方式提供文字圖像內容
+- https://mupiwood.com/%e6%b4%bb%e5%8b%95%e7%b4%80%e5%bf%b5%e5%93%81/
 - https://photos.app.goo.gl/m2Wh1WhWTCna3pSR9
 
 種籽筆
