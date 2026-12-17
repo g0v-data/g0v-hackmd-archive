@@ -2,9 +2,10 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 | 2026-12-17T18:44:32+00:00 | View mode |
+| [rkG-ktZbQe](../../notes/qt0hydnkTxGuJgKMQYA6ew.md) | 文宣品 | 2026-12-17T19:59:05+00:00 | View mode |
+| [Hk-gPS11h](../../notes/2RWVgOYrRUOsTwvajuR1aQ.md) | 數位防禦 / 資訊安全 / 斷網因應 | 2026-12-17T19:21:20+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 | 2026-12-17T19:13:52+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-17T17:27:30+00:00 | View mode |
-| [rkG-ktZbQe](../../notes/qt0hydnkTxGuJgKMQYA6ew.md) | 文宣品 | 2026-12-17T15:39:56+00:00 | View mode |
 | [BymubzgTzg](../../notes/RkYqGDleQQine_lSVRBreg.md) | Civic Tech Asia | 2026-12-17T12:08:12+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-16T13:24:38+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2026-12-16T00:49:05+00:00 | View mode |
@@ -167,7 +168,6 @@
 | [S1KAa6dCWg](../../notes/o32_QSNdSTiqeDdcsn0wTg.md) | 公民科技行動指引網站推廣 | 2026-05-06T14:19:58+00:00 | View mode |
 | [B13ysEzAZx](../../notes/GERNBgYGS9SC2gcFO1TYXA.md) | g0v 第柒拾參次<br>動手自造黑客松<br>Braiding our Future<br>Hackath73n | 2026-05-06T11:19:15+00:00 | Book mode |
 | [S1O3IN5QC](../../notes/OXnIawrLS-uCQFwygecIOQ.md) | g0v 憲法相關專案 | 2026-05-03T03:26:30+00:00 | View mode |
-| [Hk-gPS11h](../../notes/2RWVgOYrRUOsTwvajuR1aQ.md) | 數位防禦與資訊安全 | 2026-05-02T19:40:19+00:00 | View mode |
 | [r1t-ypS8yl](../../notes/pToRD_pmTXumGhPC_lDeQA.md) | 捐書送書、摺頁流通 | 2026-05-02T19:38:56+00:00 | View mode |
 | [rJebm39kt](../../notes/NGoyR10vSm6FuF37-K2znQ.md) | 財務 | 2026-05-02T19:37:50+00:00 | View mode |
 | [SJiv9bChJe](../../notes/LgErVLnzQzOEjA4wS5ihbg.md) | 社群續航：推展定期定額捐款 | 2026-04-15T16:14:24+00:00 | View mode |

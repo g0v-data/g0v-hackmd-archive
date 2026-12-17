@@ -17,6 +17,7 @@ tags:
 
 木片+燒痕
 - 燒痕方式提供文字圖像內容
+- https://photos.app.goo.gl/m2Wh1WhWTCna3pSR9
 
 種籽筆
 - https://www.coromat.com/life-pen/

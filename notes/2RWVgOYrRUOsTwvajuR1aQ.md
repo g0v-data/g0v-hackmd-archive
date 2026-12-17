@@ -5,7 +5,7 @@ tags: ngo
 [文件首頁](https://g0v.hackmd.io/@jothon/ngo/)
 :::
 
-# 數位防禦與資訊安全
+# 數位防禦 / 資訊安全 / 斷網因應
 
 公民團體資安暨隱私交流計劃 https://ocf.tw/p/cscs/
 
@@ -26,3 +26,6 @@ https://ocftw.kktix.cc/events/southworkshop
 
 陳抗籌備
 https://g0v.hackmd.io/mD5--jfmSH2pGg9dbJA0PA?view
+
+《給公民社會的數位防災包》是 CRC 賽伯格韌性實驗室寫給公民團體與各種組織的通訊韌性手冊。用 Email 聯絡同事、Google Meet 開線上會議、LINE Pay 結帳付款，網路讓工作更便利，也帶來依賴。萬一哪天網路斷線，我們的工作會不會被迫停擺？手冊帶團隊一步步盤點任務、優先順位與聯絡步驟，挑出自己能掌握的離線通訊方式，依 PACE 原則（主要、替代、應變、緊急）排好通訊備案並實際測試，最後備妥資料與電力，讓備案在斷網時真的用得上。附錄附有可以直接填寫的盤點表格。
+https://crcolab.art/pub/cso-gobag/
