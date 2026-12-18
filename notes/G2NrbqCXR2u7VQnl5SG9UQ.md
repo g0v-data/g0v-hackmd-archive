@@ -26,6 +26,8 @@ tags: jothon,
 
 - 彰師大地理系 https://www.facebook.com/share/1CWdbufiKz/
 - 奇步應用 https://www.facebook.com/share/1UrRa7HeVL/
+- 和美
+    - https://youtube.com/shorts/bjnEkJAeV-g
 - 彰化縣福興鄉上市櫃公司
     - https://www.setn.com/m/news.aspx?newsid=1835490
     - https://www.cubelec.com.tw/prd-aegis.php
