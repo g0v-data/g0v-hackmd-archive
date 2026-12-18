@@ -146,6 +146,10 @@ https://g0v.hackmd.io/mZ-LeFr1QJ6CuO6R3eeHnw
 [g0v slack 治理機制討論](/rHe3Lfh_S3yhtRawnliSIg?both)
 slack channel: #g0v-slack
 
+## g0v Telegram
+
+https://g0v.hackmd.io/F-meczx3QF-g-3UPh-3fkQ?view
+
 ## g0v IRC
 
 請見 [g0v IRC 現況](/@YMAapC0RTZaurbgCZtn72w/SJn3lVIFd)
