@@ -13,6 +13,7 @@ tags: jothon,
 - 苗栗高鐵站+苗栗市+聯合大學
     - https://www.facebook.com/share/p/1CWgbcrrnb/
     - chewei> 可聯繫詢問 L
+    - 建臺高中 https://news.ltn.com.tw/news/life/breakingnews/5676758
 - 苑裡+大甲
 - 后里+豐原
 - 臺中逢甲大學
