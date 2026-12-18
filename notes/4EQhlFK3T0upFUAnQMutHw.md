@@ -1,0 +1,2 @@
+v79 news
+<a href="https://v79.news/">V79</a> giúp tối ưu hóa mọi thao tác của bạn nhờ hệ thống vận hành mượt mà và tốc độ phản hồi tức thì. Dù truy cập trên bất kỳ thiết bị nào, bạn vẫn luôn nhận được trải nghiệm ổn định, giao diện trực quan cùng sự hỗ trợ tận tâm 24/7. Đăng ký và trải nghiệm sự khác biệt ngay hôm nay!
