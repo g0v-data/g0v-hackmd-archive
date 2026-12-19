@@ -21,6 +21,9 @@ tags: jothon,
 ### 蒐集活動宣傳管道
 
 - 縣府計劃處
+- 斗南
+    - 雲林斗南石龜國小｜防災校園與韌性聚落
+https://www.accupass.com/event/2612030438521192372251 
 - 豐漁水產 https://www.facebook.com/AzureAlliance/posts/pfbid0y2Tu6zRUM6xcXKkYx6345b5iHPUaSs6xJhsei5W4XsfHJ2kvcd8RgM9A75edrHYml?locale=zh_TW
 - 微醺農場 https://www.facebook.com/share/1Cnof1PMsg/
 - 三小市集 https://www.facebook.com/share/1CYeW1H3B3/
