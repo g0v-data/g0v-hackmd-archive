@@ -11,6 +11,7 @@ tags: jothon,
 
 「環形城市」生活圈
 - 斗六生活圈：斗六、斗南、林內、古坑、莿桐
+    - 雲林科技工業區 https://youtube.com/shorts/2pEsaWGXtw4
 - 虎尾生活圈：虎尾、西螺、二崙、土庫、大埤
     - chewei> 可以聯繫詢問 飛雀餐桌 
 
