@@ -1,0 +1,1 @@
+https://thoitiethomnay.org/an-giang/ là địa chỉ tra cứu dự báo thời tiết An Giang hôm nay, ngày mai và những ngày tiếp theo. Website cung cấp thông tin chi tiết về nhiệt độ, độ ẩm, lượng mưa, hướng gió và khả năng xuất hiện mưa giông. Qua đó, người dân và du khách có thể chủ động lên kế hoạch đi lại, làm việc và khám phá vùng đất An Giang.
