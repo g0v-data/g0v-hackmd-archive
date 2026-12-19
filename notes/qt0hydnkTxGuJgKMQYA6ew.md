@@ -22,10 +22,12 @@ tags:
 草編織
 - https://www.sicyuan.com/categories/sicyuan-daily
 
-木片+燒痕
-- 燒痕方式提供文字圖像內容
-- https://mupiwood.com/%e6%b4%bb%e5%8b%95%e7%b4%80%e5%bf%b5%e5%93%81/
-- https://photos.app.goo.gl/m2Wh1WhWTCna3pSR9
+自然材質+雷射雕刻
+- 雷射雕刻 https://www.facebook.com/share/v/1FLhvjg1aq/
+- 樹葉葉雕 https://www.apt54131280.com/news/details.php?id=24022
+- 木片
+    - https://mupiwood.com/%e6%b4%bb%e5%8b%95%e7%b4%80%e5%bf%b5%e5%93%81/
+    - https://photos.app.goo.gl/m2Wh1WhWTCna3pSR9
 
 種籽筆
 - https://www.coromat.com/life-pen/
