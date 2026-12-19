@@ -14,7 +14,9 @@ tags: booth,
 寄放盒，案例蒐集
 https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
 
-摺紙方式成型的收納盒
+摺紙方式成型的收納盒，陳列架
+- https://www.paper-love.com.tw/product_d.php?lang=tw&tb=1&id=242
+- https://www.grassstudio.com.tw/sogood/category/12.aspx
 - https://www.instagram.com/reel/DRNEXZyk6Sk/
 - https://www.instagram.com/reel/DRH7rG-E18B/
 - 松果 https://youtu.be/jR9NJQzyfjA
