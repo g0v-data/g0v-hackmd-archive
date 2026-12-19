@@ -1,10 +1,10 @@
 # 88vbet – Đỉnh Cao Giải Trí Trực Tuyến | Nạp Rút Siêu Tốc
 
-<a href="https://88vbet.us/">88VBET</a>  mở ra sảnh cược hấp dẫn, đa chiều. Trải nghiệm cá cược thế hệ mới cùng 88vbet. Kho game bản quyền sắc nét, hỗ trợ khách hàng 24/7 tận tâm. Đăng ký tài khoản ngay hôm nay để nhận quà khởi nghiệp!
+<a href="https://88vbet.page/">88VBET</a>  mở ra sảnh cược hấp dẫn, đa chiều. Trải nghiệm cá cược thế hệ mới cùng 88vbet. Kho game bản quyền sắc nét, hỗ trợ khách hàng 24/7 tận tâm. Đăng ký tài khoản ngay hôm nay để nhận quà khởi nghiệp!
 
 Thông Tin Liên Hệ
 Thương hiệu: 88VBET
-Website: <a href="https://88vbet.us/">https://88vbet.us/</a>
+Website: <a href="https://88vbet.page/">https://88vbet.page/</a>
 Email: support@88vbet.page
 Hotline: 0938 602 471
 Địa chỉ: 25 Nguyễn Thiện Thuật, Bình Thạnh, Hồ Chí Minh, Việt Namiệt Nam
