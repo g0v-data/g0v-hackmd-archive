@@ -12,6 +12,7 @@ image: https://raw.githubusercontent.com/g0v/style-guide/gh-pages/logo/png/g0v-l
 
 
 ## 歷次活動
+- [20261219 第貳拾捌次國會松](https://g0v.hackmd.io/v28YZvm9QTi05L31or1sIQ)
 - [20261112 第貳拾柒次國會松](/bnXcSDIXT5-vtRmjYOhJrg)
 - [20261014 第貳拾陸次國會松](/vi9MZ1-XQj6bgcNA2DAA7g)
 - [20260919 第貳拾伍次國會松](/K4lyceS6TIa5GQbysdM99g)
