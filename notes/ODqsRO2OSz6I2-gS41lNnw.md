@@ -4,6 +4,10 @@ tags: jothon
 
 # 近期 g0v 黑客松活動
 
+Registration 報名網址
+https://g0v.hackmd.io/@jothon/g0v-hackathon/
+
+:::spoiler 已結束活動
 
 ## 👉 g0v 第柒拾肆次公民科技跑咖松 Civic Tech Hopping Hackath74n，公民科技行動指引網站．推廣系列活動，歡迎相聚於海波浪 / 蘭陽 / 豐田 / 馬太鞍 / 玉里 / 寶桑 / 馬祖 / 臺北 / 高雄
 
@@ -63,3 +67,5 @@ https://g0v.hackmd.io/@jothon/g0v-hackath74n/
 10/24 週六 2026 維基數據跨領域論壇
 10/24 週六 臺灣公民科技主題日 @高雄左營
 11/08 週日 g0v 黑客松 hackath75n @g0v 台北社群空間
+
+:::

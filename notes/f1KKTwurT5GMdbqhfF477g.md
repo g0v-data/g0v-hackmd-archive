@@ -23,3 +23,5 @@ idea
 - 服務設計
     - https://www.facebook.com/share/p/19iNcaxGmD/
     - https://www.facebook.com/share/p/1Aw6YekfQZ/
+- 闔家黑客松
+    - https://g0v.hackmd.io/wVcucO_RSSqVF8ALyBbJhA

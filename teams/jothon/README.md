@@ -2,6 +2,9 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-12-20T16:57:09+00:00 | View mode |
+| [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2026-12-20T16:46:25+00:00 | View mode |
+| [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-20T16:40:39+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-20T14:51:51+00:00 | View mode |
 | [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-20T14:44:19+00:00 | View mode |
 | [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-20T14:12:28+00:00 | View mode |
@@ -22,7 +25,6 @@
 | [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2026-12-15T03:30:57+00:00 | View mode |
 | [SJHCpLY9Wl](../../notes/zF4VeQSvQ-24zJVfVsR9fA.md) | 2026/12/12-13 青年公益計畫發表活動_擺攤 | 2026-12-14T16:16:52+00:00 | View mode |
 | [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-12-14T15:56:53+00:00 | Book mode |
-| [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-14T15:53:59+00:00 | View mode |
 | [ByWsVqbgXe](../../notes/zLjglX48RXOcZmEV_4BEsg.md) | 窗戶版位與方案評估 | 2026-12-13T23:46:56+00:00 | View mode |
 | [SkL1dHSCyl](../../notes/Ovl0MYOsQCKECQ9Ig4HOVA.md) | AI 麻瓜共學團 | 2026-12-13T23:43:55+00:00 | Book mode |
 | [SJsDmxPfGe](../../notes/1thatkFaTByXWPkbi8JcZQ.md) | 2027／07 至 10 月 第柒拾玖次公民科技跑咖松 | 2026-12-13T19:44:41+00:00 | View mode |
@@ -109,7 +111,6 @@
 | [rkrQjN5lMx](../../notes/x23E-IbgRbq5Ss2TxB7j9g.md) | AI Agent 數位公民沙盒計畫 | 2026-07-25T19:09:26+00:00 | View mode |
 | [HyoxrdDyGx](../../notes/KRwY-A-UThaXxuXBFkJE3g.md) | 交通與移動 / 事故與道路改造 | 2026-07-24T21:31:58+00:00 | View mode |
 | [rkPVhuZq-g](../../notes/g9CD-XBKRnOUXEPlMnJxEQ.md) | 社群申請 2026 g0v Summit 擺攤的共筆 | 2026-07-23T08:16:22+00:00 | View mode |
-| [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-07-22T05:36:07+00:00 | View mode |
 | [H1bnkat5gx](../../notes/-fZHED2CSp6qcfxfw9lhWQ.md) | 20251207 公民科技社群聚會暨鏈結資料文獻臺灣譯本發表會_活動資訊與共筆 | 2026-07-11T13:56:31+00:00 | View mode |
 | [rkIy4GaGGg](../../notes/TtTBDAu3T124JhL4jPC3Nw.md) | 20260712 SITCON Camp 社群博覽會 _ 擺攤 | 2026-07-08T09:24:40+00:00 | View mode |
 | [rkHhn_dkL](../../notes/bLZZA8HlQcWZyjbgvRS6ig.md) | g0v 坑主小聚 / 坑主大補帖 | 2026-07-05T14:34:13+00:00 | View mode |
@@ -295,7 +296,6 @@
 | [BkbEoue9kl](../../notes/BM82v6raT6O1Wm5gu4TEqg.md) | 20250315 Sat. 基地基礎松 | 2025-03-23T22:02:17+00:00 | View mode |
 | [SyZaUnJ_Je](../../notes/nLLvyYRxQYKd5JlH223u6A.md) | g0v hackath66n \| <br>台灣零時政府第陸拾陸次<br>友愛青年黑客松 | 2025-03-20T16:22:07+00:00 | Book mode |
 | [S1Gcrm1Jn](../../notes/sUBBg6rQStu4GqnxJqrhiQ.md) | 公民科技專案與 108 課綱對照表 | 2025-03-12T18:02:43+00:00 | View mode |
-| [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2025-03-04T15:53:03+00:00 | View mode |
 | [ByCSYzfjJe](../../notes/WSoF2t4iSAOOq6bmZveN-Q.md) | 餐車注意事項 | 2025-03-02T17:54:36+00:00 | View mode |
 | [SJ_jwS8Bp](../../notes/0wmsmNcZQwmo-ZiOtL0v1Q.md) | 議題團體如何參與<br>g0v 黑客松及社群 | 2025-03-02T00:52:47+00:00 | View mode |
 | [H1OPoXGFkx](../../notes/rfguxy5_TnePO5rGkHg5UQ.md) | 20250525 g0v hackath67n<br>Hackathon Sponsorship & Collaboration Document 黑客松贊助合作文件 | 2025-03-01T16:27:41+00:00 | View mode |
