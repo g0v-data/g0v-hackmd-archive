@@ -257,8 +257,14 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 已提供給面紙包樣品給多個店家評估，待各店家評估回覆表單
     - 感謝 汀洲路二段 Rotten Blues Records 爛調唱片行 同意寄放面紙包
     - 感謝 金門街 UNI Cafe 同意寄放面紙包
-    - 感謝 金門街 小地方seams 同意寄放面紙包 
-    - 感謝 師大白鹿洞 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出
+    - 感謝 金門街 小地方seams 同意寄放面紙包；12/21 chewei 有放置面紙包於路側壁櫥中，相簿內有照片
+        - 面紙包的頻率與數量：
+            - 滿版最大數量：20-30 個
+            - 頻率：1-2 週可補充一次
+    - 感謝 師大白鹿洞 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出；放置位置主要在結帳櫃台台面上少量，以及櫃檯旁傳單架上
+        - 面紙包的頻率與數量：
+            - 滿版最大數量：10-15 個
+            - 頻率：1-2 週可補充一次
     - 感謝 溫州街 欒樹下書店 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出
     - 感謝 溫州街 羊跳蚤 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出
 - 20261220 chewei 有臨櫃詢問 誠品松菸店，店員表示松菸誠品的文宣品比較偏向藝文活動文宣，本次有同意寄放 10 個面紙包，之後也都是要再臨櫃詢問
@@ -442,14 +448,18 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - [僅供內閱] 高中圖書館
     - 中山女中圖書館
         - 有 email https://www.csghs.tp.edu.tw/category/contact/
+        - 12/21 chewei 已寄信
     - 台中一中圖書館
         - 有 email https://tcfsh.tc.edu.tw/p/404-1076-473278.php
+        - 12/21 chewei 已寄信
     - 國立臺南女子高級中學圖書館
         - 有 email https://www.tngs.tn.edu.tw/feedback/
         - https://www.tngs.tn.edu.tw/department/lib/
+        - 12/21 chewei 已寄信
     - 建中圖書館
         - https://www.ck.tp.edu.tw/nss/p/123
         - Todo 電話詢問 能否接受贈書
+    - 臺北市大同高中
     - 雄中圖書館
         - https://www.kshs.kh.edu.tw/Sub/content/index?Parser=1,26,71
     - 台中女中圖書館
@@ -570,10 +580,9 @@ https://forms.gle/bBxBfiiooGsfjTa38
 [贈書詢問] 致贈公民科技社群的相關書籍《「沒有人」的運動：黑客、鄉民、與g0v零時政府的數位行動主義》
 
 您好，我是 g0v 揪松團的____
-揪松團是籌辦公民科技黑客松活動的工作小組
-我們的網站：https://jothon.g0v.tw/about/
+揪松團是籌辦公民科技黑客松活動的工作小組，我們的網站：https://jothon.g0v.tw/about/
 
-想詢問貴單位是否願意接收贈書，並作為您的場所內閱書籍，以下是書籍介紹：
+想詢問貴單位是否願意接收贈書，並作為您的場所內閱書籍，以下是可致贈書籍介紹：
 
 ![](https://g0v.hackmd.io/_uploads/S1aWXuExXg.png)
 
@@ -596,7 +605,7 @@ The NOBODY Movement: Civic Hackers and Digital Activism in Taiwan
 
 ． ． ． ． ．
 
-另外也想詢問貴單位場所，是否願意讓我們寄放公民科技社群文宣品，如照片中的面紙包
+另外也想詢問貴單位場所，是否願意讓我們寄放公民科技社群文宣品，如照片中的面紙包，宣傳內容為提供臺灣公民科技專案資料庫介紹及網址、公民科技活動資訊網址
 
 已同意文宣品寄放之單位：
 ．學校型圖書館：新北高工圖書館
