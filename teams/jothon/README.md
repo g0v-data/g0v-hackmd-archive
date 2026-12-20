@@ -2,6 +2,8 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 | 2026-12-20T18:35:32+00:00 | View mode |
+| [HymEPDZHJg](../../notes/KvzHayP4SPqXRhtrn2QH0w.md) | Now Coming 2027 g0v 黑客松｜1月 ~ 5月 | 2026-12-20T18:10:44+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-20T17:32:02+00:00 | View mode |
 | [H1y64TNxGe](../../notes/NBSIMct2RzmH2KZEAWj-LQ.md) | 報名系統評估 | 2026-12-20T17:16:37+00:00 | View mode |
 | [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-12-20T16:57:09+00:00 | View mode |
@@ -11,7 +13,6 @@
 | [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-20T14:12:28+00:00 | View mode |
 | [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-12-20T14:08:37+00:00 | View mode |
 | [rkG-ktZbQe](../../notes/qt0hydnkTxGuJgKMQYA6ew.md) | 文宣品 | 2026-12-20T10:02:32+00:00 | View mode |
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 | 2026-12-20T09:48:46+00:00 | View mode |
 | [rkRYZt-9Ze](../../notes/ru-7S6xsQL-1pXmTRXPAmg.md) | 製作「面紙包」用於發送 | 2026-12-19T17:24:11+00:00 | View mode |
 | [rkWbVhDyfg](../../notes/OVCKhe3eTrOYYioJUuOvCA.md) | 社群小聚｜雲林 | 2026-12-19T16:29:48+00:00 | View mode |
 | [BJHF00i_Gg](../../notes/0k2xQac4Ru6zWpQX_naeDg.md) | 桃園 | 2026-12-19T09:23:15+00:00 | View mode |
@@ -43,7 +44,6 @@
 | [HkAhuc3gfl](../../notes/OBh37o0iTgO-54U8y3OF3A.md) | [彙整蒐集] 藥品仿單白話文運動 專案素材 | 2026-12-05T01:15:35+00:00 | View mode |
 | [rkH7Ndlx7x](../../notes/HCUKHY4UTS2j2aQoPPWcyw.md) | 議題｜水環境｜工作文件 | 2026-12-04T18:58:00+00:00 | View mode |
 | [HJt-ZzgTGl](../../notes/1--0hK3sR56iH5YRxOXvrw.md) | Civic Tech Asia | 2026-12-04T18:37:24+00:00 | Book mode |
-| [HymEPDZHJg](../../notes/KvzHayP4SPqXRhtrn2QH0w.md) | Now Coming 2027 g0v 黑客松｜1月 ~ 5月 | 2026-12-04T18:08:41+00:00 | View mode |
 | [B1RUK6tb-e](../../notes/zkWf3uJDQA6mp7FfqzfIsQ.md) | <center>公民科技及數位工具應用指南與支持網絡</center> | 2026-12-04T18:08:08+00:00 | View mode |
 | [HygrolpOK](../../notes/nisX9Um-ROSJxgiqWghp3A.md) | g0v 社群介紹-共筆 | 2026-12-04T17:20:45+00:00 | Book mode |
 | [HyA7PeXXWx](../../notes/CFwfRCWzTf6B_c5Fj0_Sow.md) | 揪松團電子報 _ 工作文件 | 2026-12-04T15:47:53+00:00 | View mode |

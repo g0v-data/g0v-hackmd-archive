@@ -229,7 +229,12 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 不曉得是否適合放沒有人書籍
     - 20261206 chewei 有把面紙包放在信箱
 - 20261125 chewei 寄出面紙包至花蓮光復_彼心書店
-- 20261125 chewei 寄出面紙包至臺北市西門町飛地書店；11/30 chewei 有實際拜訪，店員有分享 2-3 天發完 20 包，之後可評估頻率數量；12/13 chewei 路過有寄放 10 包面紙包
+- 20261125 chewei 寄出面紙包至臺北市西門町飛地書店
+    - 11/30 chewei 有實際拜訪，店員有分享 2-3 天發完 20 包，之後可評估頻率數量；12/13 chewei 路過有寄放 10 包面紙包；12/19 有路過寄放
+    - 面紙包的頻率與數量：
+        - 滿版最大數量：10-15 個，空間有限，有照片於相簿
+            - 評估能否放垂直型態，協助店家節省空間
+        - 頻率：2 週可補充一次
 - 20261125 chewei 寄出面紙包至嘉義市東區洪雅書房
 - 20261205 Lulu 預計把面紙包放到國立陽明交通大學科技與社會研究所
 - 20261205 chewei 有提供面紙包在 臺北市萬華一碼 IMMA
@@ -243,7 +248,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 等待回報場所名稱
     - 感謝 yf 協助，已致贈一本沒有人給 加爾第咖啡店_莊敬店
 - 20261215 表單收到推薦場所 臺北市街階書店
-    - 感謝書店經營者填單分享場所
+    - 感謝書店經營者填單分享場所 https://www.facebook.com/share/1ETuhYhvNx/
     - 12/16 chewei 已寄送沒有人一書 & 面紙包
 - 20261216 表單收到推薦場所 高雄市一盞咖啡
     - 感謝 yen-chen 協助接洽與推薦
@@ -256,22 +261,30 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 感謝 師大白鹿洞 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出
     - 感謝 溫州街 欒樹下書店 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出
     - 感謝 溫州街 羊跳蚤 同意寄放面紙包，可再致贈沒有人一書；12/19 chewei 已寄出
-- 20261220 chewei 有臨櫃詢問 誠品松菸店，店員表示比較偏向藝文活動文宣，本次有同意寄放 10 個面紙包，之後也都是要再臨櫃詢問
+- 20261220 chewei 有臨櫃詢問 誠品松菸店，店員表示松菸誠品的文宣品比較偏向藝文活動文宣，本次有同意寄放 10 個面紙包，之後也都是要再臨櫃詢問
 
 
 ### 【待詢問】文宣品寄放地點
 
 - 企業 esg 名單 https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
-- 全台，待拆分指認
-    - https://team-taiwan.app/
-- 預計詢問 澎湖
+- 全台，待拆分指認 https://team-taiwan.app/
+- 澎湖
     - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
-- 預計詢問 金門
+- 金門
     - https://g0v.hackmd.io/@jothon/meetup/https%3A%2F%2Fg0v.hackmd.io%2FdfgqzLtBSraAjWSlpZxJZw%3Fview
 - 基隆
     - 魚曰 https://www.facebook.com/share/1Jakq2THe5/
+- 中永和
+    - 永和社區大學
+    - 楫文社 https://www.facebook.com/share/1ZkEAFifKz/
+    - 待詢問 永和小小書房
+    - 待詢問 永和綠書店
+        - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
 - 預計詢問 臺北
-    - 代拆分https://www.facebook.com/share/p/19zfHBhbwE/
+    - 台北場所清單，待拆分指認 
+        - https://www.facebook.com/share/p/19zfHBhbwE/
+        - https://storemap.puma.taipei/
+        - https://www.threads.com/share/_qiEqUqTS
     - NPOHUB 附近
         - 真的書店
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
@@ -289,7 +302,6 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 葉子咖啡
         - here 溫州街
         - 底加書店 https://www.facebook.com/share/p/1Fk5KkJQDi/
-        - 街階書店 https://www.facebook.com/share/1ETuhYhvNx/
     - 師大
         - here work&coffee 台電大樓店
         - 小白兔唱片行
@@ -324,9 +336,6 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 天母
         - 金鳳 https://www.facebook.com/share/19zRXdaBQG/
     - 北投
-    - 台北場所清單，待拆分指認 
-        - https://storemap.puma.taipei/
-        - https://www.threads.com/share/_qiEqUqTS
 - 淡水與北海岸
     - 淡海新市鎮，程氏古厝
     - 三芝 野渡書屋 https://www.facebook.com/share/1CBSUkENDM/
@@ -348,12 +357,6 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 花蓮市 017 cafe https://maps.app.goo.gl/8adnRrTrcBFpyX1J9
     - 鳳林 https://www.facebook.com/share/1YujZZgcBa/
     - 豐盛書店 https://www.facebook.com/share/1EXsDmChfi/
-- 中永和
-    - 永和社區大學
-    - 楫文社https://www.facebook.com/share/1ZkEAFifKz/
-    - 待詢問 永和小小書房
-    - 待詢問 永和綠書店
-        - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
 - 新竹
     - Codpy 北部分部，新竹市東區寶山路150巷3-2號 https://www.facebook.com/profile.php?id=61573927680100
 - 苗栗

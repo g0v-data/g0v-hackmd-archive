@@ -9,6 +9,8 @@ https://forms.gle/9gm3Jhtn4fZQ6kZy5
 
 ## 【一月 January】
 
+![](https://g0v.hackmd.io/_uploads/BJqQccHZXx.png)
+
 ### 2027/01/09 週六 Sat. 10:30-17:00 第柒拾陸次高屏共振黑客松 g0v Hackath76n
 - Location1_Kaohsiung：高雄市左營區 Le Phare 共享空間 | 新左營館 (高雄市左營區站前北路1號環球購物中心4樓) (4 F., No. 1, Zhanqian N. Rd., Zuoying Dist., Kaohsiung City, Taiwan) 
 - Location2_Taipei：g0v 台北社群空間 (台北市中正區重慶南路三段2號) g0v Community Hub, Taipei (No. 2, Section 3, Chongqing South Road, Zhongzheng District, Taipei City)
