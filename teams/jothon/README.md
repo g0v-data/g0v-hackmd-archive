@@ -2,9 +2,12 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-20T14:51:51+00:00 | View mode |
+| [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-20T14:44:19+00:00 | View mode |
+| [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-20T14:12:28+00:00 | View mode |
+| [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-12-20T14:08:37+00:00 | View mode |
 | [rkG-ktZbQe](../../notes/qt0hydnkTxGuJgKMQYA6ew.md) | 文宣品 | 2026-12-20T10:02:32+00:00 | View mode |
 | [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 | 2026-12-20T09:48:46+00:00 | View mode |
-| [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-20T07:39:25+00:00 | View mode |
 | [rkRYZt-9Ze](../../notes/ru-7S6xsQL-1pXmTRXPAmg.md) | 製作「面紙包」用於發送 | 2026-12-19T17:24:11+00:00 | View mode |
 | [rkWbVhDyfg](../../notes/OVCKhe3eTrOYYioJUuOvCA.md) | 社群小聚｜雲林 | 2026-12-19T16:29:48+00:00 | View mode |
 | [BJHF00i_Gg](../../notes/0k2xQac4Ru6zWpQX_naeDg.md) | 桃園 | 2026-12-19T09:23:15+00:00 | View mode |
@@ -28,7 +31,6 @@
 | [Byl8kKBkme](../../notes/AdfWG9kgSSKe3xe3L4jy1Q.md) | 漂書地點回饋 Bookcrossing | 2026-12-12T14:19:09+00:00 | View mode |
 | [SJK5A68lQx](../../notes/gwQvZrEDTryCnZaO_Vf7jA.md) | [歡迎推薦場所] 適合寄放「公民科技社群文宣品」<br>以及「內閱型書籍」供公眾瀏覽的場所空間 | 2026-12-11T16:11:47+00:00 | View mode |
 | [SyN63Zkq-x](../../notes/FfdQPrIvTHyYuH8XMzygCg.md) | 模擬遊戲 | 2026-12-10T21:07:36+00:00 | View mode |
-| [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-08T12:54:12+00:00 | View mode |
 | [H15AzGuqbl](../../notes/9j3nnWHZRbuXPH4HgscPRg.md) | 社群小聚｜宜蘭 | 2026-12-07T22:18:33+00:00 | View mode |
 | [H1tGn4LBS](../../notes/BNHyH7ESSxSlu12BV2U9TQ.md) | g0v 台北社群空間 _ 場地租借規則<br>g0v 社群小松歡迎借用 | 2026-12-07T21:55:41+00:00 | View mode |
 | [SyJi0ww7zg](../../notes/bHWPJT4YQve1VT36x5v4kQ.md) | 澎湖 | 2026-12-07T18:41:34+00:00 | View mode |
@@ -36,7 +38,6 @@
 | [S10SNQMj1x](../../notes/gj-iH-szRWypWKwt1glm_Q.md) | 地區社群支持方案 | 2026-12-05T16:46:37+00:00 | View mode |
 | [HkW4UYjcJx](../../notes/jjVPR63iRQWCe12jvaPKhg.md) | g0v Taipei Community Hub / g0v 台北社群空間 | 2026-12-05T13:47:13+00:00 | View mode |
 | [HkAhuc3gfl](../../notes/OBh37o0iTgO-54U8y3OF3A.md) | [彙整蒐集] 藥品仿單白話文運動 專案素材 | 2026-12-05T01:15:35+00:00 | View mode |
-| [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-05T01:10:04+00:00 | View mode |
 | [rkH7Ndlx7x](../../notes/HCUKHY4UTS2j2aQoPPWcyw.md) | 議題｜水環境｜工作文件 | 2026-12-04T18:58:00+00:00 | View mode |
 | [HJt-ZzgTGl](../../notes/1--0hK3sR56iH5YRxOXvrw.md) | Civic Tech Asia | 2026-12-04T18:37:24+00:00 | Book mode |
 | [HymEPDZHJg](../../notes/KvzHayP4SPqXRhtrn2QH0w.md) | Now Coming 2027 g0v 黑客松｜1月 ~ 5月 | 2026-12-04T18:08:41+00:00 | View mode |
@@ -78,7 +79,6 @@
 | [ryvfY7v5xe](../../notes/ARUbzVynRga6J8SUgiCgGw.md) | 交流推廣活動 Outreach & Exchange Events & Outcomes | 2026-11-03T14:20:31+00:00 | View mode |
 | [S1Nl-4JTfg](../../notes/1Kt7BUX7QbSfe8oyLSnKBg.md) | SPAR 2026 秋季研究計畫_Assessing Taiwan's Global Position for Transformative AI_20261102訪談共筆 | 2026-10-31T14:05:29+00:00 | View mode |
 | [SyGl1tPbxl](../../notes/lQoQZLwxSh29OdvMIBhnkA.md) | 2026／11 第柒拾伍次投出未來黑客松 G0Vote Hackath75n | 2026-10-30T11:55:07+00:00 | View mode |
-| [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-10-30T11:25:11+00:00 | View mode |
 | [H1fFF6AiGg](../../notes/y7g5eBS4RJ-QPul7siR0ug.md) | g0v 第柒拾伍次<br>投出未來黑客松<br>G0Vote Hackath75n | 2026-10-30T11:11:37+00:00 | Book mode |
 | [ryuGpT0eGx](../../notes/X-35BMf_QjW8NntAIGzuhQ.md) | COSCUP _ AI 開放治理 & Civic Tech 議程 | 2026-10-28T08:53:42+00:00 | View mode |
 | [HyBiNcJ1o](../../notes/ZwLI9V36Tmi-jFXWVtb1hQ.md) | 影響力報告線上版，內容可以呈現什麼？ | 2026-10-21T07:34:51+00:00 | View mode |

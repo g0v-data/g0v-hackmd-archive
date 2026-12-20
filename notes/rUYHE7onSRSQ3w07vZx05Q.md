@@ -189,6 +189,10 @@ https://guagua.happiness888.com.tw/
 兒童故事
 https://www.facebook.com/share/p/1ENhMFxEpu/
 
+教材
+https://classpick.ai/
+https://www.facebook.com/wu.cheng.ying.133018/posts/pfbid02MGzS94und353Vru9iSp2JisgCPuiFrKM98BeaanisfcUY6NUspPGvzAKLoFz5wQhl
+
 國中知行星系：https://jh-islands.web.app
 國小啟蒙星系：https://es-planets.web.app
 

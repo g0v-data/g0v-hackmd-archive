@@ -28,6 +28,7 @@ tags: edu,
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Nh9wqbxD040?si=kOX6IhGobHI76N04" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 介紹影片：https://youtu.be/Nh9wqbxD040
+網站雛形 (2026.12)：https://claude.ai/artifact/Xyi97D2w6zsR4GXtHmgFeS
 專案內容文件：https://g0v.hackmd.io/ye1kqdGkT0e6O37VuReXCQ?view
 
 ---
