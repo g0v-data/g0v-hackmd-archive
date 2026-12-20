@@ -1,0 +1,2 @@
+SC88  – Link Đăng Nhập SC 88 Uy Tín, Không Chặn
+[sc88](https://sc88.living/) là nền tảng giải trí trực tuyến uy tín với hơn 10 năm kinh nghiệm hoạt động, sở hữu lượng người truy cập đông đảo mỗi ngày. Truy cập trang chủ SC88 để khám phá kho trò chơi đa dạng gồm nổ hũ, thể thao, xổ số, game bài, bắn cá và đá gà. Đừng bỏ lỡ cơ hội tham gia các chương trình khuyến mãi hấp dẫn được cập nhật thường xuyên tại SC88.COM

@@ -114,6 +114,9 @@ https://photos.app.goo.gl/amrUaB3sHfCMUDVG8
 https://file.moc.gov.tw/001/Upload/OldFiles/AdminUploads/files/201912/660f5c52-6566-44c0-8c9d-5d43c4a8f334.pdf
 https://www.books.com.tw/products/0010979293
 
+1911 西鄉孤月 畫家
+https://www.facebook.com/share/p/1ETgWUsPim/
+
 1912 賴和與杜聰明，從台北走到彰化
 https://g0v.hackmd.io/rZcXZzpGQmWxguNhbCogPQ?view
 
