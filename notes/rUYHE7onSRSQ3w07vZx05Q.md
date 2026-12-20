@@ -68,7 +68,9 @@ https://gputw.ai/zh-TW/invite/e2xxtqe3
 
 商業產品_沒有免費使用版本 https://bleichrodersmessage.com/tc/parnassus/
 
-排班系統工具_訂閱方案註冊免費試用兩週 https://home.st2el.online/faq.html
+排班系統工具_訂閱方案註冊免費試用兩週 
+https://home.st2el.online/faq.html
+https://www.facebook.com/groups/3636001276437792?multi_permalinks=29566197892991442&hoisted_section_header_type=recently_seen
 
 碳行者 App https://carbon-walker.com/
 

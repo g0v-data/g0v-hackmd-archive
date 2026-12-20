@@ -2,10 +2,11 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-20T17:32:02+00:00 | View mode |
+| [H1y64TNxGe](../../notes/NBSIMct2RzmH2KZEAWj-LQ.md) | 報名系統評估 | 2026-12-20T17:16:37+00:00 | View mode |
 | [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-12-20T16:57:09+00:00 | View mode |
 | [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2026-12-20T16:46:25+00:00 | View mode |
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-20T16:40:39+00:00 | View mode |
-| [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-20T14:51:51+00:00 | View mode |
 | [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-20T14:44:19+00:00 | View mode |
 | [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-20T14:12:28+00:00 | View mode |
 | [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-12-20T14:08:37+00:00 | View mode |
@@ -152,7 +153,6 @@
 | [rJuLqpuIgl](../../notes/rywMmJtrSNa1w_pmsUJgzw.md) | AI 應用提案模板 | 2026-06-02T17:44:43+00:00 | View mode |
 | [rJWq9z_iJl](../../notes/3Cs0VrraTBOHqTGoDH3EUg.md) | 零世代資金池計畫 Generation Zero Vestment | 2026-05-31T23:41:43+00:00 | View mode |
 | [BJQltfPxMl](../../notes/T8BHGjiUTceSih2sHKUzbg.md) | 央廣法語節目記這者報導 g0v summit 2026 | 2026-05-29T13:48:40+00:00 | View mode |
-| [H1y64TNxGe](../../notes/NBSIMct2RzmH2KZEAWj-LQ.md) | 報名系統評估 | 2026-05-27T19:48:35+00:00 | View mode |
 | [rytTEsOwZe](../../notes/uNgW9NTVRyiuh9iH5vvvtQ.md) | 20260412 零時小學校專案孵化計畫成果分享暨數位公民教育論壇 | 2026-05-26T08:55:17+00:00 | View mode |
 | [SJwbQF_tee](../../notes/TFg-yum1S1SukuEL4yNOnQ.md) | 甜心便當工坊_環保餐具_廠商可回收 | 2026-05-26T07:46:17+00:00 | View mode |
 | [SkD58Vq1zg](../../notes/wo_JUd4WTtaSevzXcPvc8Q.md) | 群眾標註地圖 | 2026-05-19T19:15:56+00:00 | View mode |
