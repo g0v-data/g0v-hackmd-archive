@@ -466,7 +466,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - https://itcgs.tcgs.tc.edu.tw/library
     - 臺北市內湖高中圖書館
     - 永春高中圖書館
-        - https://www.ycsh.tp.edu.tw/nss/p/C36
+        - 已有致贈一本沒有人
+        - 可再詢問是否適合 面紙包寄放
 - 企劃參考：國小、國中
     - https://www.facebook.com/story.php?story_fbid=pfbid0nbqfc14Woy6sXKucabxTQshTuDzRyEJDn2gByJxpge8cDiwVaU2Np8M3KMp7Hm2Ml&id=100092873463570
 - [僅供內閱] 林百貨_林時光書屋，內閱書區
