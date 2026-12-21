@@ -2,6 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-21T08:35:57+00:00 | View mode |
 | [HJhT4Tt6zg](../../notes/rUYHE7onSRSQ3w07vZx05Q.md) | civictech.tw 資料登載工作頁面 & 收錄原則探討 | 2026-12-21T07:32:26+00:00 | View mode |
 | [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 | 2026-12-21T02:45:54+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-20T20:56:56+00:00 | View mode |
@@ -10,7 +11,6 @@
 | [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-12-20T16:57:09+00:00 | View mode |
 | [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2026-12-20T16:46:25+00:00 | View mode |
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-20T16:40:39+00:00 | View mode |
-| [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-20T14:44:19+00:00 | View mode |
 | [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-20T14:12:28+00:00 | View mode |
 | [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-12-20T14:08:37+00:00 | View mode |
 | [rkG-ktZbQe](../../notes/qt0hydnkTxGuJgKMQYA6ew.md) | 文宣品 | 2026-12-20T10:02:32+00:00 | View mode |

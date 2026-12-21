@@ -48,6 +48,7 @@ tags: jothon
     - 咩有人
         - 投票：
             - chewei +1
+            - yc +1
     - 公民不打烊
         - 投票：
             - chewei +1
