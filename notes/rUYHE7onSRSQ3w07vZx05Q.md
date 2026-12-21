@@ -108,6 +108,10 @@ https://www.facebook.com/share/g/1FVV1urKkd/
 台灣商業競賽列表，收錄大專生可報名的個案、金融、創業與黑客松競賽，附報名截止日與官方連結。
 https://bizcomp.tw/
 
+台灣物價、房價與薪資
+https://cyyeh.github.io/taiwan-cost-of-living-dashboard/
+https://www.threads.com/share/FShx104e-
+
 摘自網站文案：臺灣憲法 Lean 形式化計畫《中華民國憲法》的每一條，以及 5 個版本的臨時條款和 7 次修憲自 1947 年以來如何改變它，以及 813 號大法官解釋。300 則陳述已由 Lean 驗證。拖曳時間軸，或點選任一條文。
 https://taiwan-law-lean.ian-xiao.workers.dev/
 
