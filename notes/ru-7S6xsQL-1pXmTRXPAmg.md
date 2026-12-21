@@ -9,19 +9,23 @@ tags: booth,
 [TOC]
 :::
 
-## 面紙包 + 寄放盒
+## 評估：面紙包 + 寄放盒
+
+- 自 2026.03 面紙包製作並開始寄放於各類場所，主要會放在免費索取文宣區
+- 文宣區概略可分為
+
+### 案例蒐集
 
 寄放盒，案例蒐集
-https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
+- https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
+- 摺紙方式成型的收納盒，陳列架
+    - https://www.paper-love.com.tw/product_d.php?lang=tw&tb=1&id=242
+    - https://www.grassstudio.com.tw/sogood/category/12.aspx
+    - https://www.instagram.com/reel/DRNEXZyk6Sk/
+    - https://www.instagram.com/reel/DRH7rG-E18B/
 
-摺紙方式成型的收納盒，陳列架
-- https://www.paper-love.com.tw/product_d.php?lang=tw&tb=1&id=242
-- https://www.grassstudio.com.tw/sogood/category/12.aspx
-- https://www.instagram.com/reel/DRNEXZyk6Sk/
-- https://www.instagram.com/reel/DRH7rG-E18B/
-- 松果 https://youtu.be/jR9NJQzyfjA
 
-## 廠商與詢價
+## 面紙包 _ 廠商與詢價
 
 理想印刷
 - https://www.lixiangprint.com.tw/product/190/
@@ -63,6 +67,8 @@ https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
     - 其他參考素材蒐集
         - https://youtube.com/shorts/3QB0LEYS6C8
         - https://www.facebook.com/share/r/1MShXweYWz/
+        - 摺紙方式製作的的平面松果 https://youtu.be/jR9NJQzyfjA
+        - 松鼠 / 松果 / 繪本立體書 /松鼠再現，蒐集相簿：https://photos.app.goo.gl/DnGj8p48ZFSUjJRh6
 - 貓
     - 特點設定：直面世界法則，運算處理中
         - https://pets.ettoday.net/news/1346715
@@ -80,6 +86,10 @@ https://photos.app.goo.gl/AxMGp2bVNJjzpVUz7
     - https://www.facebook.com/share/1KdXr6ok7K/
 - 草鴞 
     - 提議 by 書磊
+- 小燕鷗
+    - https://www.facebook.com/share/v/1AH8Bjkz2i/
+    - 提議 by chewei
+
 
 ### TA 受眾設定
 
