@@ -274,6 +274,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 - 企業 esg 名單 https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
 - 全台，待拆分指認 https://team-taiwan.app/
+- 各個 數位機會中心 https://itaiwan.moe.gov.tw/
 - 澎湖
     - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 金門
@@ -347,6 +348,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 淡海新市鎮，程氏古厝
     - 三芝 野渡書屋 https://www.facebook.com/share/1CBSUkENDM/
     - 貢寮 https://shipyard175.com/
+    - 貢寮 https://www.facebook.com/share/1AbGWxnj27/
 - 宜蘭
     - 森本屋
     - 默默書店
@@ -368,6 +370,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - Codpy 北部分部，新竹市東區寶山路150巷3-2號 https://www.facebook.com/profile.php?id=61573927680100
 - 苗栗
     - 苗栗市 https://www.facebook.com/share/14x3qrtUjgX/
+    - 獅潭 https://www.facebook.com/share/1CWqJuzmUg/
     - 掀海風
 - 台中
     - https://www.facebook.com/share/1DJ4qUG7Ak/
