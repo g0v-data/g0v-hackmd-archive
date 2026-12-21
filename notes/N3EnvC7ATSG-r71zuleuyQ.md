@@ -355,14 +355,12 @@ https://forms.gle/ZLiAFoirzq8PEqB6A
 
 ---
 
-1/27 週三晚上 g0v 國會松 _ LyMeet 開放原始碼，免費提供給所有人使用。快來玩～👉 https://lymeet.openfun.app
-
-歐噴即將在 1/27（三）晚上，於 g0v 國會松舉辦 LyMeet 實作工作坊
+1/27 週三晚上 g0v 國會松 _ LyMeet 立法院會議逐字稿，網站工具教學工作坊
 - https://www.facebook.com/share/1A1YQGaYEP/
 - 時間：1/27（三）19:00–21:00
 - 地點：NPO HUB Taipei 2F（近捷運中正紀念堂），另有線上票
 - 報名 👉 https://g0vcongressthon.oen.tw/events/3NSdC0W5fj4rxJTuYdfhVt9vbaV
-
+- LyMeet 立法院會議逐字稿 https://lymeet.openfun.app
 
 ---
 
