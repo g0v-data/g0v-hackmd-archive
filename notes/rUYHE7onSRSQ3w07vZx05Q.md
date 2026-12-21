@@ -135,6 +135,9 @@ https://www.facebook.com/share/19t2FHNuEa/
 https://crowdmaps.com
 https://www.facebook.com/share/1CZUSTxHrU/
 
+宜蘭歷史內容遊戲化
+https://www.facebook.com/share/1GNdT81FCR/
+
 臺中歷史內容地圖
 https://www.facebook.com/share/p/1Cu9ZUnNgm/
 
@@ -299,6 +302,9 @@ https://www.facebook.com/share/r/1KNwqkDoHr/
 
 校園快速表單與報名收據系統
 https://www.facebook.com/share/p/1Jme13cs6f/
+
+教務輔助工具
+https://www.facebook.com/share/p/1ER1c96Gpm/
 
 校內平板管理
 https://www.facebook.com/share/1EVq2CSjrP/
