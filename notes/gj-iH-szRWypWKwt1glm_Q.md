@@ -90,26 +90,15 @@ Support for Local Communities / Initiatives
 chewei> 體感上的區域分群
 ![](https://g0v.hackmd.io/_uploads/BklYzdP_y7l.png)
 
+## 邀請社群貢獻者製作文宣品並協力寄送至響應場所 
+
+工作文件：https://g0v.hackmd.io/vCg_ZNIbSZ20dvC0kzqiYQ?view
+
 ## 案例經驗列舉
 
 ### g0ver Meetup
 
-南庄桐花松 2020, 2021, 2022, 2023
-https://g0v.hackmd.io/@jothon/tungflowerthon/
-
-Tainan 台南小松 2021 
-https://www.facebook.com/g0v.tw/photos/a.456791061028852/5337435176297725/
-
-美西灣區小聚 g0v Bay Area
-https://s.g0v.tw/bayarea
-
-嘉義市 
-https://g0v.hackmd.io/@jothon/20251207
-
-2026/07&08 宜花東
-- 7/18 宜蘭頭城大溪、7/19 宜蘭五結青年創生基地
-- 8/22 花蓮豐田火車站大同戲院、8/23 花蓮光復仁愛43、8/24 花蓮玉里
-- 8/26 臺東市市區
+請見側欄
 
 ### 參考經驗
 
