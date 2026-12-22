@@ -295,6 +295,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - https://g0v.hackmd.io/@jothon/meetup/https%3A%2F%2Fg0v.hackmd.io%2FdfgqzLtBSraAjWSlpZxJZw%3Fview
 - 基隆
     - 魚曰 https://www.facebook.com/share/1Jakq2THe5/
+    - 深藍色 https://www.facebook.com/blueimpression.bookstore
+    - 基隆社區大學 https://www.kcu.org.tw/
 - 中永和
     - 永和社區大學
     - 楫文社 https://www.facebook.com/share/1ZkEAFifKz/
@@ -331,6 +333,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 小白兔唱片行
         - 就諦書屋
             - 也詢問是否能致贈內閱書籍
+            - 臨街書櫃是不是 24 小時對外開放？
         - here work&coffee 台電大樓店
     - 景美萬隆
         - 山中客廳 https://www.facebook.com/share/p/1Ew6zU7BWZ/
@@ -349,6 +352,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 東區與信義計畫區
         - here 市政府松隆
         - 市民書店
+        - 博客來書店 DREAM PLAZA旗艦店 24 小時
     - 松山火車站附近，OCF 附近
         - 找 https://team-taiwan.app/ 
     - 南港
