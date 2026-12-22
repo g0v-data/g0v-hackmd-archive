@@ -42,3 +42,7 @@ https://g0v.hackmd.io/@jothon/g0v-hackathon/
 ．16:00-17:00 成果報告，每個報告 5 分鐘 Project Wrap-up (5 mins per presentation)
 ．17:00 活動結束 Event Ends
 :::
+
+## 更多活動資訊
+
+https://g0v.hackmd.io/@jothon/event

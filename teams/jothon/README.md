@@ -2,6 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2026-12-22T06:47:27+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2026-12-21T15:06:24+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-21T15:02:51+00:00 | View mode |
 | [rkRYZt-9Ze](../../notes/ru-7S6xsQL-1pXmTRXPAmg.md) | 製作「面紙包」用於發送 | 2026-12-21T14:30:05+00:00 | View mode |
@@ -11,7 +12,6 @@
 | [HymEPDZHJg](../../notes/KvzHayP4SPqXRhtrn2QH0w.md) | Now Coming 2027 g0v 黑客松｜1月 ~ 5月 | 2026-12-20T18:10:44+00:00 | View mode |
 | [H1y64TNxGe](../../notes/NBSIMct2RzmH2KZEAWj-LQ.md) | 報名系統評估 | 2026-12-20T17:16:37+00:00 | View mode |
 | [rko9liNjyg](../../notes/ODqsRO2OSz6I2-gS41lNnw.md) | 近期 g0v 黑客松活動 | 2026-12-20T16:57:09+00:00 | View mode |
-| [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2026-12-20T16:46:25+00:00 | View mode |
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-20T16:40:39+00:00 | View mode |
 | [Hy0H2n2AGg](../../notes/yIRJbjhgScCJoiwdHvUhog.md) | Civic Nest<br>零時小學校專案孵化計畫<br>第六屆專案團隊介紹 | 2026-12-20T14:12:28+00:00 | View mode |
 | [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-12-20T14:08:37+00:00 | View mode |
