@@ -12,12 +12,6 @@ https://www.vtaiwan.tw/jitsi
 
 自我介紹：
 
-- Peter: 實習律師, 要去東京參加研討會, 很高 興在機場也能參加
-- Bestian: vTaiwan工程開發, 休息, 自學家長
-- Tim: 我是 TFC 擔任 IT 工程師，對 網站開發、區塊鏈 感興趣
-- Kevin:
-- Thompson: 
-
 ::: success
 ## 專案儀表板：目前 vTaiwan 社群在進行的事情 
 以下是 vTaiwan 目前正在進行的幾個不同的專案！如果有興趣，可以在取得共筆編輯權限後+1，或者是
