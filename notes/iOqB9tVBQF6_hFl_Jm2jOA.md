@@ -31,4 +31,4 @@ tags: jothon,
 - [高雄 2026](https://g0v.hackmd.io/iq-HQJ_CSuaioLCm1bLyOA?view)
 - [屏東 2027](https://g0v.hackmd.io/A014I2MSQXS4aQB1NU_KuQ?view)
 - [澎湖](https://g0v.hackmd.io/bHWPJT4YQve1VT36x5v4kQ?view)
-- [金門](https://g0v.hackmd.io/dfgqzLtBSraAjWSlpZxJZw?view)
+- [金門 2027](https://g0v.hackmd.io/dfgqzLtBSraAjWSlpZxJZw?view)
