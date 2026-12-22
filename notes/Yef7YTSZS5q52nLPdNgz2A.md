@@ -62,13 +62,13 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.]
 - [No.] 0101 週五凌晨至上午 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
 
-2026 小松果 🌰 1️⃣6️⃣3️⃣ 🐿️ 
+2026 小松果 🌰 1️⃣6️⃣⁉️ 🐿️ 
 ===
 - [No.] 1231 週四晚上 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
 - [No.]
 - [No.] 1229 週二晚上 20:00 Cofacts 社群週會
 - [No.]
-- [No.] 1223 週三晚上 AAIF Taiwan 技術社群 "The AAIF Community Presents: AAIF 一週年・台北社群之夜｜Agentic AI 開源專案交流" https://luma.com/6csmchxl
+- [No.] 1223 週三傍晚晚上 AAIF Taiwan 技術社群 "The AAIF Community Presents: AAIF 一週年・台北社群之夜｜Agentic AI 開源專案交流" https://luma.com/6csmchxl
 - [No.163] 1222 週二晚上 20:00 Cofacts 社群週會
 - [No.162] 1220 週日下午 數位韌性兵推演練(接洽 by chewei, Teemo)
 - [No.161] 1219 週六晚上 [g0v 國會松｜台灣真的是亞洲的民主模範生嗎？](http://reurl.cc/rollXN)
@@ -78,7 +78,7 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.157] 1210 週四晚上 F4: functional thursday 社群活動 (接洽 by chewei)
 - [No.156] 1206 週日下午至晚上 wikidata 社群活動 (接洽 by chewei, allen)
 - [No.155] 1205 週六上下午 CRC 數位韌性活動 (接洽 by chewei, crc 團隊)
-- ⚠️ 注意 ! 12/04 週五晚上 18:30 聚落環境消毒
+- ⚠️ 注意 ! 1204 週五晚上 18:30 聚落環境消毒
 - [No.154] 1203 週四上午 河溪網交流會議 (接洽 by chewei)
 - [No.153] 1202 週三晚上 1700 - 1900 數位韌性松訪談
 - [No.152] 1201 週二晚上 20:00 Cofacts 社群週會
@@ -162,7 +162,7 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.89] 0611 週四晚上 F4: functional thursday 社群活動 (接洽 by chewei)
 - [No.88] 0609 週二晚上 20:00 Cofacts 社群週會
 - [No.87] 0608 週一晚上 CRC 活動 (接洽 by lulu, chewei)
-- 【注意!】6/5（五）18:30 聚落環境消毒，屆時所有夥伴請協助於 18:30 前離開聚落，並將桌面上的食物或寵物收起來，週一進聚落時，可以簡單擦拭桌面。
+- ⚠️ 注意 ! 0605 週五傍晚 18:30 聚落環境消毒，屆時所有夥伴請協助於 18:30 前離開聚落，並將桌面上的食物或寵物收起來，週一進聚落時，可以簡單擦拭桌面。
 - [No.86] 0605 週五 上午下午 青年探索工作坊 (接洽 by Corrie, chewei)
 - 0604 週四 下午晚上 青年探索工作坊場佈 (接洽 by Corrie, chewei)
 - [No.85] 0602 週二晚上 20:00 Cofacts 社群週會
@@ -248,7 +248,7 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.14] 0119 週一上午 [日本鹿兒島縣公務同仁來訪交流會議 with 揪松團, Cofacts, Dong, 奕達](https://g0v.hackmd.io/Q6JZlAsrR6-w9-vYHqTrZQ?view)
 - [No.13] 0118 週日下午 韌性松 by Irvin & Sean　(接洽 by Ronny)
 - [No.12] 0117 週六上下午 [運算子數位藝術節](https://ciosai.github.io/operator-digitalfest/timetable/)
-- ⚠️ 1/16 週五 18:30 NPOHub 整棟消毒 ⚠️ 
+- ⚠️ 注意 ! 1/16 週五 18:30 NPOHub 整棟消毒
 - [No.11] 0115 週四晚上 Cofacts 交流會議
 - [No.10] 0114 週三晚上 LawTrace NGO 推廣會
 - [No.09] 0113 週二晚上 Cofacts 社群週會
