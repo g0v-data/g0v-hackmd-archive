@@ -89,6 +89,7 @@ community governance
 
 2026 小松紀錄 2026 Weekly Meetup
 ----
+- [20261223小松](/_YoSOBqxTBeJPciqASWMHQ)
 - [20261216小松](/CfBLXdlFRN2pYHOP3LsKlw)
 - [20261209小松](/0MEWmlxMTiCPVriNtE9cxg)
 - [20261202小松](/iIejX4LzQ4OYkI3bwHAmmA)
