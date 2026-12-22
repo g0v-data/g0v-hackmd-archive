@@ -15,6 +15,7 @@ tags: jothon,
     - chewei> 可聯繫詢問 L
     - 建臺高中 https://news.ltn.com.tw/news/life/breakingnews/5676758
 - 苑裡+大甲
+    - 淺山綠 獨立書店，苗栗縣苑裡鎮南勢里南勢七鄰93號 
 - 后里+豐原
 - 臺中逢甲大學
     - chewei>可聯繫詢問 Tracey 
@@ -27,6 +28,9 @@ tags: jothon,
 - 蒸氣試驗所 https://www.facebook.com/share/1DGaPrwvx9/
 - 西苑高中，逢甲附近的高中
 - 東勢區大茅埔 https://www.facebook.com/share/p/1JSvuXHpoR/
+- MoWiki 編輯聚 - More Wiki, More Knowledge
+    - MoWiki定期編輯聚會，是台灣維基人以台中為主，在台灣各地舉辦的密集、小規模的維基聚會，主要以推廣包括維基百科在內、以及與維基媒體基金會所屬各項子計畫為社群經營目標。
+    - https://www.facebook.com/MoWikiTW
 
 ### 活動場地蒐集筆記
 

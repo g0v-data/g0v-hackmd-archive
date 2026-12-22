@@ -387,7 +387,18 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 苗栗
     - 苗栗市 https://www.facebook.com/share/14x3qrtUjgX/
     - 獅潭 https://www.facebook.com/share/1CWqJuzmUg/
-    - 掀海風
+    - 銅鑼微光書旅 
+        - https://linus154.wixsite.com/tungluowow
+        - 有 email 
+    - 栗色書房
+        - https://www.facebook.com/profile.php?id=61560731257074&locale=zh_TW#
+    - 南庄友書店
+        - https://www.facebook.com/p/%E5%8D%97%E5%BA%84%E5%8F%8B%E6%9B%B8%E5%BA%97-100092676498541/
+    - 苑裡掀海風
+        - https://www.facebook.com/taketheseawind/
+    - 苑裡淺山綠獨立書店
+        - https://www.facebook.com/PlantsCreateLife/
+        - 苗栗縣苑裡鎮南勢里南勢七鄰93號 
 - 台中
     - https://www.facebook.com/share/1DJ4qUG7Ak/
     - https://www.facebook.com/share/p/1JRiALsf9E/
@@ -412,7 +423,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 高雄
     - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
     - Second Space https://www.secondspace.dev/zh/
-    - 臺自所https://www.facebook.com/share/1EKZgLDuZw/
+    - 臺自所 https://www.facebook.com/share/1EKZgLDuZw/
 - 屏東
     - 職人町
     - 屏東青年旅創基地
@@ -432,6 +443,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 旅客住宿
     - 圖書館
     - 人文類單位
+    - 民族所
     - 資訊所
 - 高中
     - 高中資訊社團，寄送面紙包
