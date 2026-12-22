@@ -459,6 +459,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 有 email https://www.tngs.tn.edu.tw/feedback/
         - https://www.tngs.tn.edu.tw/department/lib/
         - 12/21 chewei 已寄信
+    - 數位實中
+        - https://www.facebook.com/tpeschool111
+        - 預計傳 FB 訊息詢問
     - 建中圖書館
         - https://www.ck.tp.edu.tw/nss/p/123
         - Todo 電話詢問 能否接受贈書

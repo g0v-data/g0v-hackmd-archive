@@ -6,6 +6,12 @@ tags:
 
 Nature _ Area / Organization _ Society
 
+:::info
+目錄
+[TOC]
+:::
+
+
 ## 需要建構詮釋地景構成、存續情境決策
 
 2025 TODO 素材整理：https://g0v.hackmd.io/@chewei/km
@@ -53,6 +59,30 @@ https://docs.google.com/document/d/1UnulKzX8hnkRpz7L4E51xJthYrJn_ENXIYoj3WgXjKk/
 待整理的參考來源：
 - 原則庫與判斷式 https://docs.google.com/spreadsheets/d/1ya77oTr3DMb8WG7EmeXYSXfGLtlaK0m_kzopDzF_Fug/edit
 - 群眾社會學  https://docs.google.com/document/d/18QkszuSfUzTsejCEjUJ2wEqC0tHXkKUj4PH-n0jop_8/edit?tab=t.0
+
+---
+
+## 資料待整理
+
+防鳥擊措施案例地圖與待改善地點
+https://g0v.hackmd.io/al-bZ1ThSM2DuDFS-r5iag?view
+
+道路標線改造案例地圖
+https://g0v.hackmd.io/@chewei/SyH6lxZZ3
+
+公共園圃資料
+https://www.facebook.com/groups/851321448229543/posts/7658113624216924?locale=zh_TW
+
+湧泉資料
+https://g0v.hackmd.io/-ymgY7vHRkG0CRw_AsU4ig?view
+
+廢校資料
+https://linktr.ee/reschool.tw
+
+吉祥物資料
+https://g0v.hackmd.io/@chewei/actor/
+
+
 
 
 

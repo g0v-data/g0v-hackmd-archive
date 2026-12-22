@@ -72,7 +72,9 @@ https://www.facebook.com/share/p/1G3doQ9dcn/
 - 高雄第一科大 https://www.facebook.com/share/p/98hopTiDhYum8D5T/
 - 和平電廠 https://www.facebook.com/share/p/19TDBu9zs4/
 - 雙峰國小 https://www.facebook.com/share/p/epS4odFVrmZXjsdk/
-- 屏東總圖 https://www.facebook.com/share/p/1MUKBWssPV/
+- 屏東總圖 
+    - https://www.facebook.com/share/p/1MUKBWssPV/
+    - https://www.facebook.com/Hsieh310101/posts/pfbid02Ki28Zx8posXbgJ1baPHcpxMumccyNPXukKYLRJGemEdJRFcg4xG1q4QzD7PnadoUl
 - 小琉球 https://www.facebook.com/share/p/1CLngQAQ7R/
 - 台泥 https://www.facebook.com/share/p/16wzr82ivP/?mibextid=wwXIfr
 - 香港 https://www.facebook.com/HKWBCCG/posts/pfbid0FqxJ7z9RyjLkfQDq5tLSjVCcgdaWM1ZNQDqcraMo98hn4p9hRQn9z8Bb2udMM9kol

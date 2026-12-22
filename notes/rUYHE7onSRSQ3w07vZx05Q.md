@@ -186,10 +186,14 @@ https://www.facebook.com/share/p/1H2uR6YZ3b/
 https://nightframe-astro-weng.humblehawk10.chatgpt.site/
 https://www.facebook.com/groups/845755203508432/?multi_permalinks=1612215050195773&hoisted_section_header_type=recently_seen&locale=zh_TW
 
+
 先進感知
 https://apps.apple.com/tw/developer/kang-wu/id1261000921
 https://play.google.com/store/apps/developer?id=ABCsense&hl=zh_TW
 https://www.youtube.com/watch?v=1vM9WozwU3c
+
+亞東醫院災難醫療救護隊
+https://www.facebook.com/share/18eFbgsALW/
 
 鹿茸產業推廣
 https://www.facebook.com/share/p/1DinQ2STcG/
