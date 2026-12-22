@@ -33,9 +33,12 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.]
 - 🌲 0307 週日上下午 g0v 嘉南羊年黑客松，臺南好想工作室，歡迎來揪台北場地
 - 🌲 0306 週六上下午 g0v 嘉南羊年黑客松，嘉義謐巷空間，歡迎來揪台北場地
+- [No.] 
 - [No.] 0220 週二下午 g0v 國會松 (預訂)
 - [No.] 0202 週二晚上 20:00 Cofacts 社群週會
+- [No.] 
 - [No ] 0131 週日下午晚上 15:00 - 19:00 iPlayground Podcast 錄製（接洽 by chewei, Yao）
+- [No.] 
 - [No.] 0127 週三晚上 g0v 國會松，使用二樓大間
 - [No.] 0127 週三傍晚晚上 日本東京世田谷區役所的交流會議 (接洽：vTaiwan、揪松團)
 - ⚠️ [若有需要使用此時段再請聯繫揪松團] 0127 週三上午下午 揪松團 場佈當晚的交流會議場地 
@@ -58,13 +61,13 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.]
 - [No.] 0101 週五凌晨至上午 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
 
-2026 小松果 🌰 🐿️
+2026 小松果 🌰 1️⃣6️⃣3️⃣ 🐿️ 
 ===
 - [No.] 1231 週四晚上 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
 - [No.]
 - [No.] 1229 週二晚上 20:00 Cofacts 社群週會
 - [No.] 1223 週三晚上 AAIF Taiwan 技術社群 "The AAIF Community Presents: AAIF 一週年・台北社群之夜｜Agentic AI 開源專案交流" https://luma.com/6csmchxl
-- [No.] 1222 週二晚上 20:00 Cofacts 社群週會
+- [No.163] 1222 週二晚上 20:00 Cofacts 社群週會
 - [No.162] 1220 週日下午 數位韌性兵推演練(接洽 by chewei, Teemo)
 - [No.161] 1219 週六晚上 [g0v 國會松｜台灣真的是亞洲的民主模範生嗎？](http://reurl.cc/rollXN)
 - [No.160] [1219 週六下午 Cofacts 小聚](https://g0v.hackmd.io/135LoL1rRq-1m_ePEip6Uw)
