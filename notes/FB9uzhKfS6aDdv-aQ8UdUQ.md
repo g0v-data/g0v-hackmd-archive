@@ -82,7 +82,11 @@ https://linktr.ee/reschool.tw
 吉祥物資料
 https://g0v.hackmd.io/@chewei/actor/
 
+秒懂
+https://g0v.hackmd.io/@chewei/CultureandRisk/
 
+災害復原相關中繼居住與社區重建資料蒐集建檔
+https://g0v.hackmd.io/olnqQ0J_SFat0aaScjUDRw?view
 
 
 

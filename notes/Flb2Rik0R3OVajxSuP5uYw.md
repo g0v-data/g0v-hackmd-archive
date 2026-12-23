@@ -26,6 +26,8 @@ tags: GIS
 - 新店溪 秀朗橋北側
     - https://www.facebook.com/share/p/MFDsrh5zNtyk74dR/
     - https://www.facebook.com/share/p/ABmnxTGaX55yaawT/
+- 新竹 新豐掩埋場
+    - https://www.facebook.com/share/1T9UUZnetb/
 - 202302 臺東縣建農掩埋場火災 https://www.facebook.com/story.php?story_fbid=pfbid0Arw4zreAN1yPDwG83UJrJg3x8VzaDuW7PHa5nvidqcUSpHGywCnL6fKdP6pWGXzNl&id=100000161416462&mibextid=tejx2t
 - 20240707 苗栗縣西山垃圾掩埋場火災 https://www.facebook.com/share/p/zwTsp1aY9xCya6x9/
 - 臺中大里掩埋場

@@ -18,9 +18,14 @@ tags: edu,
 介紹影片：https://youtu.be/tY2WZgtJJBc
 補充影片：https://youtu.be/mW4wKC7uY6w
 
+Cool Map 臺灣吸血鬼地圖 landing page：https://coolmap.tw/
+Cool Map 臺灣吸血鬼地圖：https://coolmap.tw/map/
+(目前台北、新北、台中已上線)
+
 聯繫：
 - Discord https://discord.com/invite/KE8uQRfBzE
-
+- Email：coolmaptw@gmail.com
+- linktree：https://portaly.cc/coolmaptw
 ---
 
 ## 諸羅風土誌 _ 桃城聽脈
