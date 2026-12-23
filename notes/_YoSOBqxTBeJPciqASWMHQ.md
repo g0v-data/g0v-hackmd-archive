@@ -69,12 +69,12 @@ https://www.vtaiwan.tw/jitsi
 
 ## 協作指南
 
+### [Civic Talk專案協作守則](https://github.com/g0v/civic-talk-hono/discussions/50)：
 
-設計協作原則：
-
-1. 公民角色是手機體驗優先，志願者角色是電腦體驗優先。
-2. 資料結構不易頻繁異動
-3. 
+1. 公民角色是「手機」體驗優先(mobile-first design)，志願者角色是「電腦」體驗優先。
+2. 界面設計可自由實驗，底層資料結構不宜頻繁改動。
+3. 從Discussion收歛到Issue，再從Issue具體化成PR。
+4. Open Issues上限為「10」，一旦接近或達到上限，請優先幫忙開PR解現有的票，避免再開新票。
 
 
 > 因為生成式AI的關係，在溝通方面會有一種鴻溝，這個是Teemo在一次演講中有提過的，就是現在AI可以很快地讓使用者把自己想要的介面，生出具體的HTML來目視。
