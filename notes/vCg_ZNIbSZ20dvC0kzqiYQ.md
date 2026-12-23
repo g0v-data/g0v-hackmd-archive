@@ -300,7 +300,6 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 中永和
     - 永和社區大學
     - 楫文社 https://www.facebook.com/share/1ZkEAFifKz/
-    - 待詢問 永和小小書房
     - 待詢問 永和綠書店
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
 - 預計詢問 臺北
@@ -320,6 +319,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 朋丁 pon ding 臺北市中山區正得里中山北路一段53巷6號
     - 大安站
         - 看守所 https://www.facebook.com/share/18q2efsggd/
+    - 師大地區
+        - 24 小時古著店
+        - here 浦城街附近
     - 台大公館
         - 臺大圖資系 https://www.lib.ntu.edu.tw/node/1937
             - 12/23 chewei 已寄信詢問 
@@ -335,6 +337,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
             - 也詢問是否能致贈內閱書籍
             - 臨街書櫃是不是 24 小時對外開放？
         - here work&coffee 台電大樓店
+        - 24 小時古著店
+here 浦城街附近
     - 景美萬隆
         - 山中客廳 https://www.facebook.com/share/p/1Ew6zU7BWZ/
     - 木柵政大
