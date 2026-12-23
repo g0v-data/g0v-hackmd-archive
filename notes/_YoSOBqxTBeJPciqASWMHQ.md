@@ -5,7 +5,7 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants:
+參與者 Participants: Peter, Tim, Soth Kai
 
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
@@ -54,21 +54,31 @@ https://www.vtaiwan.tw/jitsi
 
 
 ## 小小的分享
-
+### 40C3 
+- 簡報連結：https://www.canva.com/design/DAHa_JhBvoA/8aaIqrxJSu6EvrFgRgiPqw/edit
+- 
 
 
 ## TAIDE手冊進展 
 ### 行政事項：
 - 目前正在完成簽約流程，爭取 TWNIC 的補助款
 - 參考別組的計劃書發現，自籌款不一定要留到一半，明年投件的話，可以做多一點的事情。
-- 
 
+### 實體事項：
+- 手冊的架構生出來啦！
+https://docs.google.com/document/d/1QMyAHqymuhlRGLLstv0vSF2nPVgpHg_qHxMVOCxACsQ/edit?usp=sharing
+- 接下來的步驟
+    - 確認手冊產出內容的大綱
+    - 確認訪談名單與邀請
+    - 確認訪綱
+    - 開始訪問
+    - 文獻回顧與第一部分的撰寫開始
 
 ## 工程進展
 
 - 冬季工程季報
 - https://g0v.hackmd.io/OPZbVjnHTqGl0dlwRvpvWQ?view
-
+- 感謝 bestian!! [name=peter]
 
 ## 協作指南
 
