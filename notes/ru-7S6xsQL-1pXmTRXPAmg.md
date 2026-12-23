@@ -112,6 +112,8 @@ tags: booth,
     - 特點設定：憂心
         - ![](https://g0v.hackmd.io/_uploads/r1xzSq3agml.png)
         - 來源：https://youtube.com/shorts/0KzujUpQZvE
+    - 貓吉拉 https://youtube.com/shorts/alBZdD0mDZ0
+    - Be Water https://youtube.com/shorts/beg9zGHYvqU
 - 穿山甲
     - 提議 by 婉玲
     - https://www.facebook.com/share/1KdXr6ok7K/

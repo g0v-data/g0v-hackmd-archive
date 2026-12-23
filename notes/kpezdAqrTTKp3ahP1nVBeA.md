@@ -1,0 +1,2 @@
+alo8 club 
+<a href="https://alo8.club/">alo8.club</a><br/> ghi điểm nhờ hệ thống pháp lý minh bạch với loạt giấy phép danh giá từ các tổ chức quản lý cờ bạc toàn cầu. Các chứng nhận như PAGCOR, Curaçao eGaming, MGA, BMM Testlabs Certification, Isle of Man… đều được cấp sau quy trình kiểm định nghiêm ngặt. Hơn 98% giao dịch tại nền tảng được xác nhận minh bạch, đảm bảo quyền lợi và mức độ an toàn cao cho hội viên.
