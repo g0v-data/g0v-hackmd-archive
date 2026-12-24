@@ -338,12 +338,14 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
             - 臨街書櫃是不是 24 小時對外開放？
         - here work&coffee 台電大樓店
         - 24 小時古著店
-here 浦城街附近
+        - here 浦城街附近
     - 景美萬隆
         - 山中客廳 https://www.facebook.com/share/p/1Ew6zU7BWZ/
     - 木柵政大
         - 木柵樹屋 https://www.facebook.com/share/1KBx6dRbuz/
         - 找 https://team-taiwan.app/
+    - 新店
+        - https://www.facebook.com/share/1GCweMNKXY/
     - 西門町
         - 草率書店 Pretty Fly Books 
     - 赤峰街
