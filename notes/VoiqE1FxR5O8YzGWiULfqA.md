@@ -1,0 +1,48 @@
+<h1>Royaldogs access and terms for GB readers</h1>
+<figure style="margin:2em 0"><img src="https://i.ibb.co/KxD3vpbB/77411d672b17.png" alt="RoyalDogs casino — welcome bonus 250% up to £2,500, payments: Visa, Mastercard, PayPal, USDT" width="1200" height="675" decoding="async" style="max-width:100%;height:auto;display:block"></figure>
+<p>Royaldogs has one defining fact for readers in Great Britain: the site lists the United Kingdom as a restricted jurisdiction. We put that access rule first because it determines whether its games, offers and account features have any practical use here.</p>
+<p>The terms say people in restricted jurisdictions cannot register or use the website. The list names the UK, and the identity checks exclude documents issued here too. That is the key point!</p>
+<p> This guide is for understanding the offer, not a route around the restriction; UK readers should not try to open or use an account.</p>
+
+<h2>Access and regulation</h2>
+<p>Royaldogs does not accept players from the United Kingdom, and it does not hold a UK Gambling Commission licence. The site refers to a valid licence, but the terms do not name its issuer or give a licence number. They state that disputes are governed by the law of the Autonomous Island of Anjouan.</p>
+<p>That distinction matters! A general claim about a licence is not the same as permission to serve customers in Great Britain. The UK is specifically excluded, so UK-specific protections and complaint routes do not apply to this brand.</p>
+<p>The UKGC regulates gambling in the United Kingdom. Its <a href="https://www.gamblingcommission.gov.uk">Gambling Commission</a> website explains the regulator’s role and provides information about licensed gambling businesses. We recommend checking that official source when assessing any operator that claims to serve people in Great Britain.</p>
+<p>Age terms set the minimum at 18, or the higher legal age in a person’s jurisdiction. That general rule does not override the UK restriction. The terms further name countries and regions beyond the UK, including the United States, France, Australia, Germany and several other jurisdictions.</p>
+<p>For a fuller account of the brand’s stated features, we have prepared a guide to <a href="https://royaldogscasino.uk/">royaldogs casino</a> and its published terms. Read it as background only: the UK exclusion remains the decisive point for people here.</p>
+
+<h2>Games and features</h2>
+<p>The site describes a casino offering slots, live casino games, crash games and table games. Its published material names many individual slots, including The Dog House, The Dog House Megaways, Book of Dead, Sweet Bonanza and Gonzo’s Quest. These examples indicate the range described by the site, not games available to UK users.</p>
+<p>Sports betting is mentioned in the terms and in bonus conditions. The material does not set out a clear list of sports, leagues, odds formats or bet types. Football and horse racing are familiar parts of British betting, but we cannot confirm that either has particular coverage at Royaldogs.</p>
+<p>Some features are described as part of a loyalty system. The listed levels run from Bronze through Silver, Gold and Platinum to Diamond. Activity earns XP and RoyalDogs Points, with points described as redeemable for real money in the Bonus Shop; exact level thresholds are not supplied.</p>
+<ul>
+<li>The site names slots, live casino, crash games and table games.</li>
+<li>Its terms refer to sports betting, but do not detail the sports or markets.</li>
+<li>VIP material describes cashback, level rewards, raffles and personal support at higher tiers.</li>
+<li>No UK-specific game or loyalty offer is available to people in the restricted market.</li>
+</ul>
+<p>The mobile information comes from a third-party review. It describes browser access on phones and tablets, with a home-screen shortcut rather than an app-store download. That account reports stable use on tested devices, but it does not change the eligibility terms.</p>
+<p>For a practical rule, separate a feature list from a permission to play: a game appearing in promotional material does not make it available to a UK resident. Keep that boundary clear!</p>
+
+<h2>Bonuses and loyalty</h2>
+<figure style="margin:2em 0"><img src="https://i.ibb.co/0jwF9MBv/fc999e7131a8.png" alt="RoyalDogs — Bonus terms: 250% up to £2,500" width="1200" height="500" loading="lazy" decoding="async" style="max-width:100%;height:auto;display:block"></figure>
+<p>Promotional pages show a five-part slots welcome package advertised at up to £10,000. The stated percentages range from 100% to 250%, with wagering requirements listed as 5x for the first offer and 35x for the later offers. Those figures are promotional terms, not an invitation for UK players to claim them.</p>
+<p>Weekly reload promotions are named Pitbull’s Monday, Lassie’s Wednesday, Friday Treat and Bulldog’s Saturday. The published terms show different percentages and wagering requirements for each. VIP offers are described separately, alongside weekly cashback, monthly rewards and level-up bonuses, though some reward amounts are not specified.</p>
+<p>There are conditions beyond the headline figures. Only one bonus may be active at a time, wagering must be completed before withdrawal, and some bets do not count. The terms also prohibit bonus-feature purchases during active play with a bonus and set a maximum bet while wagering.</p>
+<p>The site’s rules list many games as restricted during bonus play, along with live casino, crash games, table games and sports betting. Its sports bonus conditions say eligible wagers must meet minimum decimal odds of 2.0; lower-odds wagers do not count and related winnings may be forfeited.</p>
+<p>There is a currency mismatch worth noticing. Promotional bonuses are shown in pounds, while some limits and thresholds in the terms use euros. The documents do not explain whether the pound amounts are fixed or approximate conversions, so the figures should not be treated as a clear GBP account of all conditions.</p>
+<p>For readers in Great Britain, the most useful conclusion is that these promotions are out of reach under the site’s own eligibility rules. Their presence on a page does not make them applicable to UK residents. A clear boundary!</p>
+
+<h2>Payments and verification</h2>
+<figure style="margin:2em 0"><img src="https://i.ibb.co/gFMvryDB/f88aa25d7ef5.png" alt="RoyalDogs — Payments: Visa, Mastercard, PayPal, USDT" width="1200" height="500" loading="lazy" decoding="async" style="max-width:100%;height:auto;display:block"></figure>
+<p>The payment information names Visa debit cards, Open Banking through Faster Payments, Pay by Phone, PayPal and cryptocurrencies. A third-party review says debit card and Faster Payments deposits can process in under a minute, but it does not provide full fees or transaction limits. Pay by Phone is listed with a £30 daily maximum.</p>
+<p>Those details are not a UK cashier menu for Royaldogs, since the site excludes UK users. In the regulated British market, debit cards, PayPal, Apple Pay and Paysafecard are familiar payment options, but the supplied Royaldogs information does not confirm Apple Pay or Paysafecard support. Credit cards are banned for gambling in the UK and should not be presented as a payment choice.</p>
+<p>The terms say verification may be requested at any time. They describe checks involving identity, proof of address and payment method, with evidence of source of funds requested in some cases. The stated processing period is typically within 48 working hours, and withdrawals require completed verification.</p>
+<p>The account rules set verification triggers for lifetime deposits above €2,000, any withdrawal request, or suspected suspicious activity. Enhanced checks may apply to high-risk customers or large transactions. These are the brand’s stated conditions; they do not create access rights for people in an excluded country.</p>
+<p>Account creation is described as a single-stage process requiring contact details, a username, a password and accurate personal information. Registration also requires confirmation of age and eligibility, then acceptance of the terms. We stress that a simple sign-up process does not bypass the geographic restriction.</p>
+
+<h2>Safer gambling in Britain</h2>
+<p>Royaldogs describes several control tools, including deposit, betting, loss and session limits. Its terms also mention cool-down periods from one to 48 hours, plus temporary or permanent self-exclusion requested by email. These are the brand’s own stated tools, not UK-regulated protections for people in Great Britain.</p>
+<p>GamStop self-exclusion is part of the UK’s regulated gambling framework. It is not applicable to this operator because Royaldogs excludes the UK and has no UKGC licence. Affordability checks are standard for licensed operators in Britain, but readers should not assume that the same UK safeguards govern an unlicensed site.</p>
+<p>The NHS runs the <a href="https://www.nhs.uk/live-well/addiction-support/gambling-addiction/">NHS — Gambling addiction support</a> page, which offers public-health information and help for people affected by gambling. It is an independent resource, separate from any casino or operator.</p>
+<p>If gambling is causing concern, the safest response is to pause and seek support rather than chase losses or try to get around an exclusion. For a practical next step, check the UKGC register before choosing any gambling site. We have set out the facts plainly so the market restriction is clear!</p>

@@ -308,6 +308,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - https://storemap.puma.taipei/
         - https://www.threads.com/share/_qiEqUqTS
     - NPOHUB 附近
+        - 這島 深夜咖啡甜點店
+            - 12/24 chewei 有提供面紙包樣品，再請店員評估，之後可以再找時間至店家詢問是否可寄放
         - 真的書店
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
             - 20261207 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
