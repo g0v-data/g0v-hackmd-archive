@@ -144,6 +144,9 @@ https://www.taiwanembassy.org/jpfuk/post/8697.html
 
 九州森林 https://q-fn.org/
 
+福岡
+- 福岡市「九州大學箱崎校區跡地地區（第 1 期）」 https://www.facebook.com/share/1JCP2qzVG7/
+
 鹿兒島縣
 - 2024 鹿兒島縣町長交流 https://maps.app.goo.gl/qEqYau321AVMRCv16
 - 鹿兒島農業大學交流 https://www.facebook.com/share/p/1JWbBawgfS/
