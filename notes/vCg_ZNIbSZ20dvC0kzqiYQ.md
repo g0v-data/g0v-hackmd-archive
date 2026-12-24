@@ -354,6 +354,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 新店
         - https://www.facebook.com/share/1GCweMNKXY/
     - 西門町
+        - 武昌街 collaplay https://www.threads.com/share/GtXMBk7ib
         - 德立莊旅館一樓書架區
         - 草率書店 Pretty Fly Books 
     - 赤峰街
