@@ -378,3 +378,8 @@ https://www.facebook.com/share/p/16roNk8otn/
 ## 課程
 
 https://g0v.hackmd.io/trchTXbxQ8qa4p7RwF8Shw?view
+
+## 矽樣本模擬 / 民意預測
+
+https://www.facebook.com/share/p/1F3W7K9KNc/
+https://www.facebook.com/share/p/1AZ9rytkKZ/

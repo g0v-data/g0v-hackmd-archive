@@ -318,7 +318,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
             - 20261207 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
     - 小南門
-    - 中山區伊通街街區，chewei 預計寄信詢問
+    - 中山區伊通街街區，chewei 預計詢問
+        - 桌遊布萊梅
         - 重本書店 Weight Books
         - here 伊通街
     - 臺北市條通，屯屯附近
