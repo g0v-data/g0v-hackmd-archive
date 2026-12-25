@@ -722,6 +722,7 @@ https://g0v.hackmd.io/WP05tZfcR9eADJFDHQKfpA?view
 
 # 廣告管道
 
+https://photos.app.goo.gl/dtDWghYC3mz6qaVaA
 
 
 # [場域探討] 夜市 (如饒河街)、商圈 (如西門町) 有適合寄放的場所嗎？

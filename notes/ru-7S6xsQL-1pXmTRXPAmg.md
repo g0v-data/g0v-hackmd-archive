@@ -122,6 +122,11 @@ tags: booth,
 - 小燕鷗
     - https://www.facebook.com/share/v/1AH8Bjkz2i/
     - 提議 by chewei
+- 鵝
+    - 特點設定：派
+        - ![](https://g0v.hackmd.io/_uploads/HkxQkwNsZXx.jpg)
+        - 出處：https://www.icash.com.tw/Home/NewsDetail/?ID=12959
+    - 提議 by chewei
 
 
 ### TA 受眾設定
