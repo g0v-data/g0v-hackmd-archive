@@ -422,6 +422,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 台中
     - 逢甲大學圖書館
     - 南屯 羅布森圖書館
+    - https://www.facebook.com/share/r/18zdYuYPHo/
     - https://www.facebook.com/share/1DJ4qUG7Ak/
     - https://www.facebook.com/share/p/1JRiALsf9E/
 - 彰化

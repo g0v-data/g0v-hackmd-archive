@@ -42,6 +42,7 @@ tags: jothon,
 - 臺中咖啡店 https://cafenomad.tw/taichung/map
     - 台中不限時咖啡廳推薦 | 有插座、WIFI 穩定、捷運旁讀書工作首選 - 法雅 Faya 法雅｜台中生日蛋糕推薦｜義式冰淇淋 Gelato 專賣｜台中伴手禮、親子餐廳 https://share.google/JLXf5rS8Oxq61mtBK
 - 逢甲永續中心場地
+- https://www.facebook.com/share/r/18zdYuYPHo/
 
 ## 具體場次
 
