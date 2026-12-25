@@ -434,6 +434,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 土庫 三閱書店 
         - https://www.facebook.com/share/p/1EJ6LaeZhU/
         - https://www.facebook.com/groups/1004226636433094?multi_permalinks=3345428348979566&hoisted_section_header_type=recently_seen&locale=zh_TW
+- 嘉義
+    - 鹿草 圖書館 https://www.facebook.com/share/1EcTAZM86K/
 - 台南
     - 政大書店
     - 不不 https://www.facebook.com/share/p/1JVHfuSWCS/
