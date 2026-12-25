@@ -282,6 +282,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261220 chewei 有臨櫃詢問 誠品松菸店，店員表示松菸誠品的文宣品比較偏向藝文活動文宣，本次有同意寄放 10 個面紙包，之後也都是要再臨櫃詢問
 - 20261222 chewei 有寄放面紙包在 新北市永和區 小小書房
     - 之後可再路過一次，看看面紙包索取頻率
+    - 12/25 傍晚路過，數量差不多，至少不像西門町飛地，2-3 天後數量銳減
 - 20261224 chewei 有致贈一本沒有人並寄放面紙包於 圖南社
     - 位於小南門站附近，開到晚上 23:30 thanks 
     - 面紙包的頻率與數量：
@@ -306,6 +307,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 楫文社 https://www.facebook.com/share/1ZkEAFifKz/
     - 待詢問 永和綠書店
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
+- 新莊
+    - 爛泥發芽音樂節
+https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC34mUy4u4FRgfADnSeXtD4VKKSCRFZxLl?locale=zh_TW
 - 預計詢問 臺北
     - 台北場所清單，待拆分指認 
         - https://www.facebook.com/share/p/19zfHBhbwE/
