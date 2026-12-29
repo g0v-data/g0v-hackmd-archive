@@ -74,6 +74,8 @@ Todo
             - n004 (20261127 by chewei @就諦書屋 )
             - n005 (20261127 by chewei @就諦書屋 )
             - n006 (20261127 by chewei @就諦書屋 )
+            - n007 (20261228 by chewei @g0v 台北社群空間)
+            - n008 ((
 - 回報工具，評估使用 commutag 
 
 如何促進沒有人漂書
@@ -113,3 +115,10 @@ https://linktr.ee/g0vjothon
 照片：
 ![](https://g0v.hackmd.io/_uploads/rkgN1_0cgQg.jpg)
 
+書籍編號：n007、n008
+時間：20261228
+地點：g0v 臺北社群空間
+回報者：chewei
+照片：
+![](https://g0v.hackmd.io/_uploads/rJlZLx7-GQl.jpg)
+![](https://g0v.hackmd.io/_uploads/r1WIl7ZG7e.jpg)
