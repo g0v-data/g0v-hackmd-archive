@@ -318,7 +318,7 @@ https://forms.gle/ZLiAFoirzq8PEqB6A
 ---
 
 2026-12-31 跨年松
-- 時間：待確認
+- 時間：約 2026/12/31 13:00 左右開放入場
 - 地點：NPO Hub 202
 - 地址：臺北市中正區重慶南路三段2號2樓
 - 共筆：https://g0v.hackmd.io/@Percy314159/croissant-bookmode/%2F%40Percy314159%2Fcroissant-introduce

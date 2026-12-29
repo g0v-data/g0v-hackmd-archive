@@ -329,6 +329,8 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - 桌遊布萊梅
         - 重本書店 Weight Books
         - here 伊通街
+    - 中山雙連
+        - 一間書店，預計採用書格子出租 https://www.facebook.com/share/p/1Fev1uXbqL/
     - 臺北市條通，屯屯附近
         - 濕地，一樓的文宣品牆面
         - 朋丁 pon ding 臺北市中山區正得里中山北路一段53巷6號

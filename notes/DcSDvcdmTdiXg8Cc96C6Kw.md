@@ -46,7 +46,8 @@ https://photos.app.goo.gl/MCLScATKMdYaDuYF9
 https://www.villagetaipei.net/Post?PId=15210&fbclid=IwZnRzaAMy4T9leHRuA2FlbQIxMQABHglMFwGqFMoCOs-gkeGv3UHbxOVI4L1B5eYZbIxkL6moAt3jMs2GFY8HZYLK_aem_GrDNMRRhVM_-w8kMSiE3tQ
 
 電梯 3D 展示
-https://learninvest.co/industry/3d/building
+- https://learninvest.co/industry/3d/building
+- 菊元百貨電梯 https://www.facebook.com/share/1EXoCqi6TY/
 
 ## 組織
 
