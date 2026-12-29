@@ -378,6 +378,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
     - 東區與信義計畫區
         - here 市政府松隆
         - 市民書店
+        - 信義安好https://www.threads.com/share/GVcX2hfQN
         - 博客來書店 DREAM PLAZA旗艦店 24 小時
     - 松山火車站附近，OCF 附近
         - 找 https://team-taiwan.app/ 
@@ -505,7 +506,9 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - https://hongkong.library.utoronto.ca/zh-hant/about-library
         - https://www.facebook.com/reel/2062205484704359
     - 洛杉磯 https://doctork.pixnet.net/blog/posts/11395533648
-- [僅供內閱] 圖書館列表 https://www.lac.org.tw/webresource/2
+- [僅供內閱] 圖書館列表 
+    - https://libstat.ncl.edu.tw/libraryData/dad8fffffcd64bee97b64520adb9d83e
+    - https://www.lac.org.tw/webresource/2
     - 國家圖書館 https://www.ncl.edu.tw/content_115.html
 - [僅供內閱] 縣市鄉鎮區圖書館
     - 高雄市圖書館 https://www.ksml.edu.tw/faq/Details.aspx?Parser=27,8,64,,,,133,,,,4
