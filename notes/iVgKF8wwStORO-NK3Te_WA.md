@@ -5,15 +5,13 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter, Tim, Soth Kai
+參與者 Participants: Peter,
 
 會議連結：https://www.vtaiwan.tw/online-meeting（新會議連結）
 備用連結：https://meet.google.com/ouo-uzgc-ndx
 
 (請用Google登入以參與視訊並啟用轉錄功能)
 
-
-![](https://g0v.hackmd.io/_uploads/H1q4c1MMQx.png)
 
 ::: success
 ## 專案儀表板：目前 vTaiwan 社群在進行的事情 
@@ -60,3 +58,17 @@ tags: vTaiwan
 
 ### 40C3 混沌通訊大會演講分享
 - 今年在諾曼自由基金會的支持之下，前往德國漢堡
+
+
+
+
+
+## Civic Talk 工程進展
+
+- 議題懶人包prompt功能上線
+
+
+
+## vTaiwan 主站工程進展
+
+- Terry Lin 及 Bestian 協作，以 Cloudflare Realtime Kit 搶修視訊平台，感謝 Terry Lin 的研究與實作搶修工程。
