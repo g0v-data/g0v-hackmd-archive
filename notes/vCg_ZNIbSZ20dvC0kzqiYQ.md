@@ -291,8 +291,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 滿版最大數量：10 個
         - 頻率：一個月可補充一次
 - 20261228 chewei 有拿面紙包寄放在 小白兔唱片行，有文宣品區在半戶外庭院，有照片
-- 20261230 臺北市立圖書館天母分館回覆：您好，該本贈書歡迎寄送至本館(地址：士林區中山北路七段154巷6號3樓)，並請註明為贈書，收到後本館將進行後續相關作業。另因文宣空間有限，恕無法提供文宣品寄放，謝謝您~
+- 20261230 臺北市立圖書館天母分館 FB 訊息回覆：您好，該本贈書歡迎寄送至本館(地址：士林區中山北路七段154巷6號3樓)，並請註明為贈書，收到後本館將進行後續相關作業。另因文宣空間有限，恕無法提供文宣品寄放，謝謝您~
     - todo chewei 預計寄出
+- 20261230 宜蘭縣立圖書館有透過 email 回覆，chewei 有進一步確認書籍數量總數
 
 ### 【待詢問】文宣品寄放地點
 
@@ -460,7 +461,9 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - https://www.facebook.com/share/1FBC7NXMDw/
         - https://youtu.be/Uu18Ck71bOY
 - 高雄
-    - 高雄苓雅 日閱書局 https://www.facebook.com/share/1A1iuENkvs/
+    - 高雄日閱書局
+        - 決定搬到鳳山第二公有市場內 https://www.facebook.com/share/p/19C4rppPY5/
+        - https://www.facebook.com/share/1A1iuENkvs/
     - Second Space https://www.secondspace.dev/zh/
     - 臺自所 https://www.facebook.com/share/1EKZgLDuZw/
 - 屏東

@@ -33,6 +33,9 @@ https://g0v.hackmd.io/
         - 大學科系與社團，盤點相關系辦信箱、學生社團信箱，加入到揪松團的信件群組「大專院校科系 & 大學社團」 https://docs.google.com/spreadsheets/d/1r8lQiNTov7L3vfrwFQZOZ6OJtAlCSe7dfy2HdowOYs8/edit
 - 活動主持 Event Hosting：chewei, ronny
 - 專案導覽團 Project Tour：
+- 午茶講座合作籌辦：
+    - 劉致昕
+    - 加拿大駐台北貿易辦事處 Canadian Trade Office in Taipei
 - 場地：g0v 台北社群空間
     - 餐飲籌劃：
     - 場地布置志工：Percy,
