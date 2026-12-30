@@ -12,6 +12,8 @@ tags: vTaiwan
 
 (請用Google登入以參與視訊並啟用轉錄功能)
 
+![](https://g0v.hackmd.io/_uploads/ryTo7emfml.png)
+
 
 自我介紹:
 
