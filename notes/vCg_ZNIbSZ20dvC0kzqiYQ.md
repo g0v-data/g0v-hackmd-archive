@@ -378,7 +378,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
     - 東區與信義計畫區
         - here 市政府松隆
         - 市民書店
-        - 信義安好https://www.threads.com/share/GVcX2hfQN
+        - 信義安和附近 https://www.threads.com/share/GVcX2hfQN
         - 博客來書店 DREAM PLAZA旗艦店 24 小時
     - 松山火車站附近，OCF 附近
         - 找 https://team-taiwan.app/ 
