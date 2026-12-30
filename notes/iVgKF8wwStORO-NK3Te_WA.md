@@ -1,16 +1,20 @@
 ---
 tags: vTaiwan
 ---
-# 20261223 小松
+# 20261230 小松
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter,
+參與者 Participants: Peter, Bestian
 
 會議連結：https://www.vtaiwan.tw/online-meeting（新會議連結）
 備用連結：https://meet.google.com/ouo-uzgc-ndx
 
 (請用Google登入以參與視訊並啟用轉錄功能)
+
+
+自我介紹:
+
 
 
 ::: success
@@ -61,14 +65,31 @@ tags: vTaiwan
 
 
 
+### 日本東京大學教授 Arisa Ema（江間有沙） 訪談研究 Civic Talk 專案
 
+- [Bestian 的部份 - Google 文件](https://docs.google.com/document/d/1NlLl3l_HPZ-ggajzUhvVCIpGJkc1qmFZnRcL3CJ23zI/edit?tab=t.lodkghs7sgx3#heading=h.c6dwgn8zhbpw
+)
+- Peter 的部份
 
 ## Civic Talk 工程進展
 
 - 議題懶人包prompt功能上線
+    - [按此看實例](https://civic.vtaiwan.tw/issues/13)
 
 
 
 ## vTaiwan 主站工程進展
 
 - Terry Lin 及 Bestian 協作，以 Cloudflare Realtime Kit 搶修視訊平台，感謝 Terry Lin 的研究與實作搶修工程。
+    - [PR 183: feat: 新增 Cloudflare RealtimeKit 視訊會議服務 - 已 merge 並部署](https://github.com/g0v/vTaiwan-hono/pull/183)
+    - [PR 185: feat: 加入 RealtimeKit 視訊會議舉手功能 - 已 merge 並部署](https://github.com/g0v/vTaiwan-hono/pull/185)
+    - [PR 189: feat: 加入視訊開場限制與散會轉錄收尾 - 待 review](https://github.com/g0v/vTaiwan-hono/pull/189)
+
+
+- 待討論決策：是否退訂 Jitsi as a service 的服務？ (估計省四成經費)
+
+
+
+##  community-meeting-template 視訊模版專案啟動
+
+https://github.com/g0v/community-meeting-template

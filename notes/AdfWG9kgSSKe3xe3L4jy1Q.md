@@ -76,6 +76,7 @@ Todo
             - n006 (20261127 by chewei @就諦書屋 )
             - n007 (20261228 by chewei @g0v 台北社群空間)
             - n008 (20261228 by chewei @g0v 台北社群空間)
+            - n009 (20261230 by chewei @寧波西街 90 號騎樓結緣品桌檯)
 - 回報工具，評估使用 commutag 
 
 如何促進沒有人漂書
@@ -135,3 +136,5 @@ https://linktr.ee/g0vjothon
 地點：臺北市中正區南福里寧波西街90號，騎樓內的結緣品桌臺
 回報者：chewei
 照片：
+![](https://g0v.hackmd.io/_uploads/r1g7QdIGfml.jpg)
+
