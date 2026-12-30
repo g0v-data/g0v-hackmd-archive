@@ -66,8 +66,7 @@ Cool Map 臺灣吸血鬼地圖：https://coolmap.tw/map/
 
 簡介：最大的變數是天氣。先看月份、再決定搭機或搭船，最後把備案準備好。
 
-https://explorematsu.netlify.app/
-
+網站：https://explorematsu.netlify.app/
 
 ---
 
@@ -75,15 +74,27 @@ https://explorematsu.netlify.app/
 
 簡介：把分散的社群消息整理在一起，讓你從摘要了解近況，再回到原文深入閱讀。 摘要由程式與語言模型整理，請以連結中的原文為準。圖卡保留原文語言，長文會節錄。篩選目前頁面的報導；日期以台北時間計算。 主題依內容關鍵字自動分類，可搭配搜尋字詞縮小範圍。
 
-https://rep0rter.observe.tw/
+網站：https://rep0rter.observe.tw/
+
+---
+
+## (預計提案) 注音 PDF
+
+簡介：孩子剛開始自己讀的時候，很多想給他看的小短文、講義、學習單都沒有注音，所以我做了「注音 PDF」：上傳 PDF，就會自動加上注音，下載後可以直接列印。
+
+網站：https://zhuyinpdf.com
+GitHub：https://github.com/sodasmile1121/zhuyin-pdf
+聯繫：
+- https://zhuyinpdf.com/contact
+- https://www.facebook.com/share/p/1ABZXMXuDd/
 
 ---
 
 ## (預計提案) karamome 唱歌學台語
 
-簡介：karamome 是台語歌曲跟唱網站，名稱結合 Kamome（海鷗）與 Karaoke。本站收錄 13,106 首台語歌曲，歌詞參照教育部《臺灣台語常用詞辭典》的用字（下稱正字）書寫，並附上台羅與白話字兩種羅馬字，三種文字可以自由切換。每首歌都有逐句時間軸，播放時會自動標示目前唱到的歌詞，點選任一句也能直接跳到那個位置。
+簡介：karamome 是台語歌曲跟唱網站，名稱結合 Kamome（海鷗）與 Karaoke。本站收錄 13,106 首台語歌曲，歌詞參照教育部《臺灣台語常用詞辭典》的用字書寫，並附上台羅與白話字兩種羅馬字，三種文字可以自由切換。每首歌都有逐句時間軸，播放時會自動標示目前唱到的歌詞，點選任一句也能直接跳到那個位置。
 
-https://karamome.com/
+網站：https://karamome.com/
 
 ---
 
@@ -91,7 +102,7 @@ https://karamome.com/
 
 簡介：在 108 課綱的迷霧中，為你點亮一盞燈。自主學習、學習歷程檔案、大學學群、競賽和線上課程的資料原本散在各處，這裡把它們整理在一起。
 
-https://thc1006.github.io/sch001-108platform/
+網站：https://thc1006.github.io/sch001-108platform/
 
 ---
 
@@ -99,5 +110,5 @@ https://thc1006.github.io/sch001-108platform/
 
 簡介：解構艱深藥品仿單，幫助患者理解，減少民眾、醫療人員負擔。
 
-https://g0v.hackmd.io/OBh37o0iTgO-54U8y3OF3A?view
+專案共筆：https://g0v.hackmd.io/OBh37o0iTgO-54U8y3OF3A?view
 
