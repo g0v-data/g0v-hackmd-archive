@@ -10,7 +10,8 @@ tags: vTaiwan
 https://www.vtaiwan.tw/jitsi 
 (請用Google登入以參與視訊並啟用轉錄功能)
 
-自我介紹：
+
+![](https://g0v.hackmd.io/_uploads/H1q4c1MMQx.png)
 
 ::: success
 ## 專案儀表板：目前 vTaiwan 社群在進行的事情 
