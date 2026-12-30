@@ -108,3 +108,8 @@ tags: vTaiwan
 ##  community-meeting-template 視訊模版專案啟動
 
 https://github.com/g0v/community-meeting-template
+
+## 視訊問題
+- 舉手：舉手圖是可以用比較醒目的黃線手掌嗎? 目前為白線黑底圖
+- 舉手：目前沒有音效，建議加上音效
+- 聊天室打字：以注音輸入法輸入時，只要中間按 Enter 就會自動送出（似乎 Mac 才會遇到）
