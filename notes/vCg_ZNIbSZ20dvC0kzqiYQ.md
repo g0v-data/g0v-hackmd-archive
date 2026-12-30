@@ -321,6 +321,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - https://storemap.puma.taipei/
         - https://www.threads.com/share/_qiEqUqTS
     - NPOHUB 附近
+        - 寧波西街90號，騎樓內的結緣品桌臺 https://photos.app.goo.gl/h215SeHu3uXX8Bps9
         - 赤色衝擊 https://maps.app.goo.gl/PN12dJPndm44ccWy9
         - 這島 深夜咖啡甜點店
             - 12/24 chewei 有提供面紙包樣品，再請店員評估，之後可以再找時間至店家詢問是否可寄放

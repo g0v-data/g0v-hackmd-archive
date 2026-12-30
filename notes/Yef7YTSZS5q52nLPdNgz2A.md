@@ -54,22 +54,21 @@ g0v 台北社群空間_小松果 🌰 🐿️
 - [No.]
 - [No.] 0112 週二晚上 20:00 Cofacts 社群週會
 - [No ] 
-- [No.] 🌲 0110 週日上下午 g0v 黑客松_臺北場地 (接洽 by Percy, chewei)
+- [No.] 
 - [No.] 0110 週日晚上 18:00 - 21:00 開源出海中：海外研討會參與經驗分享
-- [No ] 🌲 0109 週六上下午 g0v 黑客松_臺北場地 (接洽 by Percy, chewei)
+- [No.] 🌲 0110 週日上下午 g0v 黑客松_臺北場地 (接洽 by Percy, chewei) 
+- [No.] 🌲 0109 週六上下午 g0v 黑客松_臺北場地 (接洽 by Percy, chewei)
 - ⚠️ 0108 週五下午晚上 g0v 黑客松場地佈置
 - [No ] 
 - [No.] 0105 週二晚上 20:00 Cofacts 社群週會
 - [No.]
 - [No.] 0101 週五凌晨至上午 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
 
-2026 小松果 🌰 1️⃣6️⃣⁉️ 🐿️ 
+2026 小松果 🌰 1️⃣6️⃣6️⃣ 🐿️ 
 ===
-- [No.] 1231 週四晚上 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
-- [No.]
-- [No.] 1229 週二晚上 20:00 Cofacts 社群週會
-- [No.]
-- [No.] 1223 週三傍晚晚上 AAIF Taiwan 技術社群 "The AAIF Community Presents: AAIF 一週年・台北社群之夜｜Agentic AI 開源專案交流" https://luma.com/6csmchxl
+- [No.166] 1231 週四晚上 [2026-2027 跨年松](https://g0v.hackmd.io/Ovzw0J5LQKmwWDGyfT5fMQ?view)
+- [No.165] 1229 週二晚上 20:00 Cofacts 社群週會
+- [No.164] 1223 週三傍晚晚上 AAIF Taiwan 技術社群 "The AAIF Community Presents: AAIF 一週年・台北社群之夜｜Agentic AI 開源專案交流" https://luma.com/6csmchxl
 - [No.163] 1222 週二晚上 20:00 Cofacts 社群週會
 - [No.162] 1220 週日下午 數位韌性兵推演練(接洽 by chewei, Teemo)
 - [No.161] 1219 週六晚上 [g0v 國會松｜台灣真的是亞洲的民主模範生嗎？](http://reurl.cc/rollXN)

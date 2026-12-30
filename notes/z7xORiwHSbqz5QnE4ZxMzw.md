@@ -2,10 +2,15 @@
 tags: GIS
 ---
 
-# 與修理相關的資料
+# 與修理相關的資料 / 專案
 
 社團討論串
 https://www.facebook.com/groups/2819127468115692/posts/3023098794385224/
+
+## AI 對話工具
+
+
+https://www.facebook.com/gutter2ndchance/posts/pfbid0SHc4UQqSX8uhLXysWatw2U5cTRb7XiZ5fwKFoFqkXQE91tEtrGXrwytXypDNV8Pql
 
 ## 地點資料
 

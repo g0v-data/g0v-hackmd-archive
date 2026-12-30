@@ -11,6 +11,10 @@ https://github.com/FroggyTaipei/froggy-service
 https://www.facebook.com/share/p/19yHh2F5AZ/
 https://youtu.be/L5KXYopqpv8
 
+新北市林口區新林里謝誌謙里長，
+https://newlinkou.com/
+https://www.facebook.com/share/p/1E8MZwv7U5/
+
 ## 回顧整理
 
 凌子楚，將過往陳情案件地點整理在地圖上

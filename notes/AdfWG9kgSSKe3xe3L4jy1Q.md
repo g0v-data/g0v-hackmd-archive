@@ -100,6 +100,7 @@ https://linktr.ee/g0vjothon
 照片：
 ![](https://g0v.hackmd.io/_uploads/r1ATGcSJml.jpg)
 
+---
 
 書籍編號：n004, n005, n006
 時間：20261127
@@ -108,12 +109,16 @@ https://linktr.ee/g0vjothon
 照片：
 ![](https://g0v.hackmd.io/_uploads/rJpLKq8kQl.jpg)
 
+---
+
 書籍編號：這本忘記進行編號 ..
 時間：20261213
 地點：牯嶺街創意市集_免費商店
 回報者：chewei
 照片：
 ![](https://g0v.hackmd.io/_uploads/rkgN1_0cgQg.jpg)
+
+---
 
 書籍編號：n007、n008
 時間：20261228
@@ -122,3 +127,11 @@ https://linktr.ee/g0vjothon
 照片：
 ![](https://g0v.hackmd.io/_uploads/rJlZLx7-GQl.jpg)
 ![](https://g0v.hackmd.io/_uploads/r1WIl7ZG7e.jpg)
+
+---
+
+書籍編號：n009
+時間：20261230
+地點：臺北市中正區南福里寧波西街90號，騎樓內的結緣品桌臺
+回報者：chewei
+照片：
