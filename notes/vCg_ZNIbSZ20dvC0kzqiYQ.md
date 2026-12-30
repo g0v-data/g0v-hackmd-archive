@@ -462,6 +462,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
     - https://www.facebook.com/share/p/1JRiALsf9E/
 - 彰化
     - 二林 https://www.facebook.com/share/18jSSwFqwu/
+    - 北斗鎮 有冊店 書店 https://www.facebook.com/share/1GSEBYri4Q/
 - 台東
     - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
     - 太麻里 https://www.facebook.com/share/1N6TEB94qy/

@@ -2,7 +2,8 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2026-12-30T10:43:12+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2026-12-30T11:20:13+00:00 | View mode |
+| [H1IgVnPkGg](../../notes/G2NrbqCXR2u7VQnl5SG9UQ.md) | 社群小聚｜彰化 | 2026-12-30T11:18:52+00:00 | View mode |
 | [Byl8kKBkme](../../notes/AdfWG9kgSSKe3xe3L4jy1Q.md) | 漂書地點回饋 Bookcrossing | 2026-12-30T10:11:48+00:00 | View mode |
 | [Sysbm0ydyl](../../notes/msOc-1-ZTnGCHJys5Z45Vg.md) | g0v hackathon 大松合作單位與貢獻者 Contributors & Donors | 2026-12-30T07:41:56+00:00 | View mode |
 | [HJYW2wvPr](../../notes/Yef7YTSZS5q52nLPdNgz2A.md) | g0v 台北社群空間_小松果 🌰 🐿️ | 2026-12-30T06:32:36+00:00 | View mode |
@@ -31,7 +32,6 @@
 | [BJg_mi-nkl](../../notes/f1KKTwurT5GMdbqhfF477g.md) | 2030 g0v hackathon | 2026-12-20T16:40:39+00:00 | View mode |
 | [SyHqsxMTMe](../../notes/ye1kqdGkT0e6O37VuReXCQ.md) | 桃城聽脈 _ 專案相關內容 | 2026-12-20T14:08:37+00:00 | View mode |
 | [HyNCdGuGfe](../../notes/A014I2MSQXS4aQB1NU_KuQ.md) | 屏東 | 2026-12-18T23:30:34+00:00 | View mode |
-| [H1IgVnPkGg](../../notes/G2NrbqCXR2u7VQnl5SG9UQ.md) | 社群小聚｜彰化 | 2026-12-18T16:57:04+00:00 | View mode |
 | [rynx5kfbml](../../notes/F-meczx3QF-g-3UPh-3fkQ.md) | g0v Telegram | 2026-12-17T23:06:10+00:00 | View mode |
 | [Hk-gPS11h](../../notes/2RWVgOYrRUOsTwvajuR1aQ.md) | 數位防禦 / 資訊安全 / 斷網因應 | 2026-12-17T19:21:20+00:00 | View mode |
 | [BymubzgTzg](../../notes/RkYqGDleQQine_lSVRBreg.md) | Civic Tech Asia | 2026-12-17T12:08:12+00:00 | View mode |

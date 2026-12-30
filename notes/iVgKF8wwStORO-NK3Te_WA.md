@@ -5,7 +5,7 @@ tags: vTaiwan
 
 時間 Time ：19:00 - 20:00
 地點 Location ：線上 Online
-參與者 Participants: Peter, Bestian
+參與者 Participants: Peter, Bestian, Thompson, Tim
 
 會議連結：https://www.vtaiwan.tw/online-meeting（新會議連結）
 備用連結：https://meet.google.com/ouo-uzgc-ndx
@@ -61,20 +61,35 @@ tags: vTaiwan
 ## 小小的分享
 
 ### 40C3 混沌通訊大會演講分享
-- 今年在諾曼自由基金會的支持之下，前往德國漢堡
+- 今年在諾曼自由基金會的支持之下，參加混沌通訊大會進行演講，還有帶一場一個半小時，弄得很像是g0v 黑客松
+![](https://g0v.hackmd.io/_uploads/SkX2Bwff7x.jpg)
+![](https://g0v.hackmd.io/_uploads/r1a3SwGG7g.jpg)
+![](https://g0v.hackmd.io/_uploads/BkGTrwGzQl.jpg)
 
-
+- 德國：
 
 ### 日本東京大學教授 Arisa Ema（江間有沙） 訪談研究 Civic Talk 專案
 
 - [Bestian 的部份 - Google 文件](https://docs.google.com/document/d/1NlLl3l_HPZ-ggajzUhvVCIpGJkc1qmFZnRcL3CJ23zI/edit?tab=t.lodkghs7sgx3#heading=h.c6dwgn8zhbpw
 )
 - Peter 的部份
+   - 預計下周回國後，會跟教授約1/5上午進行討論
 
 ## Civic Talk 工程進展
 
 - 議題懶人包prompt功能上線
     - [按此看實例](https://civic.vtaiwan.tw/issues/13)
+
+- 關於 AI 協助搜集資料的想法討論：
+    - Peter: 偏好折衷的做法
+        - AI 製作懶人包圖文的做法可以再討論，考量到 AI 圖文在社群上過載的問題
+    - Tim: 先前健保年長者議題整理過程中，發現人力成本繁瑣，若自動化的話可以提高使用意願。Ronny 也有提到 MCP 做法。
+        - 會不會失去主控性？作為管理員可以制定規則，例如調整主題、資料搜集方向等等
+        - 即使 AI 跑偏，建議也都可以留下編輯紀錄。作為紀錄限制，還有處置流程的公開透明
+        - 交由 AI 來篩選每日 3-5 個熱門議題，由人工選題可能主觀因素而同質性高，但交給 AI（e.g. 特定量化公式、或是當前流量較高的重要公共議題等）來選擇並建立，會比較客觀且有自動化的效益；可以同步整理懶人包圖文，作為社群媒體上的宣傳亮點＆作為化解爭議的原料
+
+    - Bestian：有看過 Ronny MCP 的提案，很值得閱讀。有疑慮的是完全交給 AI 開議題、自動爬資料；但 MCP 的做法就滿好的，仍然是由人主導。但這段時間會先專注在防濫用的工程，預計下下週回來處理 MCP 的相關任務。
+        - 一般使用者即使關注議題，不一定會想積極參與討論，因此 AI 自動化的做法不一定能發揮最大效益。此外，使用者也能透過 dots 或是 muse 等 agent 幫忙開議題搜集（日後也會有 MCP 加速），這樣一來仍舊是回歸個人做這件事，而非平台來執行這件事。
 
 
 
