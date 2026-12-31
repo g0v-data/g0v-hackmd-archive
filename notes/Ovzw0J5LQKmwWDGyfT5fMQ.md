@@ -15,6 +15,7 @@ tags: 2026 跨年松,
 報名簽到：
 - Percy
 - Dong
+- RSChiang
 
 :::
 
