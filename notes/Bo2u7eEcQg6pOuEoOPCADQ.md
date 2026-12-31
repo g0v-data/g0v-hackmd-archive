@@ -140,6 +140,10 @@ https://www.facebook.com/hsinyu.shan/posts/pfbid02aK1ZBFkTzSUwqDro9PtHDnx3oYA9o4
 
 ### 民防整備
 
+〈成為防衛共同體：戰爭風險下草根民防組織與安全感知的興起〉《科技醫療與社會》 Issue 42 (2026/04) Pp. 1-58。
+https://www.facebook.com/share/p/1AKzydcmQg/
+https://drive.google.com/file/d/1hTedqhf2DvCiYB4TbiMu8zjRd7H8HcTC/view?usp=drive_link
+
 公民行動指南
 https://watchout.tw/projects/civilguide
 

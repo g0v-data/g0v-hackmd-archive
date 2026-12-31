@@ -19,6 +19,15 @@ tags: 2026 跨年松,
 
 :::
 
+## 已結束活動
+本活動已結束，感謝大家的參與！
+
+
+![](https://g0v.hackmd.io/_uploads/ryggspgVMQg.png)
+
+本活動產出的專案：
+[Dong 的可頌計時器](https://github.com/cooldongdong/croissant-countdown)
+
 ## 緣起
 - 2026/11/08 [投出未來黑客松](https://g0v.hackmd.io/y7g5eBS4RJ-QPul7siR0ug) 中，一些人 ( [name=Percy] [name=Dong] [name=SeanGau]) 在主活動快結束時，討論到今年是否也要像去年一樣，在跨年時辦一場 [跨松](https://g0v.hackmd.io/iLOgozRcSBCoQ3A_2vf1RQ)。於是就有了這篇共筆（？
 
