@@ -41,6 +41,7 @@ https://g0v.hackmd.io/
     - 場地布置志工：Percy,
     - 直播志工：
     - 攝影志工：
+        - 1/10 hugh
     - 協助參加者報到 Check-in：
     - 當天場務志工：
     - 現場提供英語解說協助 On-site English Interpretation Support：
