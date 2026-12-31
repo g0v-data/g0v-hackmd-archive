@@ -42,4 +42,4 @@ tags: 都市農耕
 - 粽葉 [https://kmweb.coa.gov.tw/subject/ct.asp?xItem=176728&ctNode=4169&mp=263&kpi=0&hashid=](https://kmweb.coa.gov.tw/subject/ct.asp?xItem=176728&ctNode=4169&mp=263&kpi=0&hashid=)
 - 青草
 - 染作，大菁 藍染 太平國小 https://www.facebook.com/100001784651707/posts/pfbid0vEUYU8sTLzs9AkhcMsaWobUjrM8nB44ueidbtsZYNYFZrm3DuwcZ9TLMehBuHMSyl/
-
+- 真菌器具 https://www.facebook.com/share/1eeVD4tbNM/
