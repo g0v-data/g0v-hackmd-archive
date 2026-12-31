@@ -457,6 +457,8 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - https://www.facebook.com/PlantsCreateLife/
         - 苗栗縣苑裡鎮南勢里南勢七鄰93號 
 - 台中
+    - 諾貝爾書局 文心店，大里店
+        - https://www.threads.com/share/G0pECMLso
     - 逢甲大學圖書館
     - 南屯 羅布森圖書館
     - https://www.facebook.com/share/r/18zdYuYPHo/
