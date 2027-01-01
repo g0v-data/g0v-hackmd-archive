@@ -16,6 +16,7 @@ tags: jothon,
     - 建臺高中 https://news.ltn.com.tw/news/life/breakingnews/5676758
 - 苑裡+大甲
     - 淺山綠 獨立書店，苗栗縣苑裡鎮南勢里南勢七鄰93號 
+    - 苑裡數位機會中心 https://itaiwan.moe.gov.tw/doc/index.php?doc=407
 - 后里+豐原
 - 臺中逢甲大學
     - chewei>可聯繫詢問 Tracey 
