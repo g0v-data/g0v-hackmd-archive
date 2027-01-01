@@ -359,15 +359,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 魚曰 https://www.facebook.com/share/1Jakq2THe5/
     - 深藍色 https://www.facebook.com/blueimpression.bookstore
     - 基隆社區大學 https://www.kcu.org.tw/
-- 中永和
-    - 永和社區大學
-    - 楫文社 https://www.facebook.com/share/1ZkEAFifKz/
-    - 待詢問 永和綠書店
-        - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
-- 新莊
-    - 爛泥發芽音樂節
-https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC34mUy4u4FRgfADnSeXtD4VKKSCRFZxLl?locale=zh_TW
-- 預計詢問 臺北
+- 臺北
     - 台北場所清單，待拆分指認 
         - https://www.facebook.com/share/p/19zfHBhbwE/
         - https://storemap.puma.taipei/
@@ -433,9 +425,10 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - 季風帶書店 https://www.facebook.com/share/p/19xGGapDwn/
         - https://www.facebook.com/share/1KpQn4H1Da/
     - 東區與信義計畫區
-        - here 市政府松隆
         - 市民書店
+        - 貓吧 https://www.facebook.com/NekkoBar/
         - 信義安和附近 https://www.threads.com/share/GVcX2hfQN
+        - here 市政府松隆
         - 博客來書店 DREAM PLAZA旗艦店 24 小時
     - 松山火車站附近，OCF 附近
         - 找 https://team-taiwan.app/ 
@@ -454,23 +447,18 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
     - 三芝 野渡書屋 https://www.facebook.com/share/1CBSUkENDM/
     - 貢寮 https://shipyard175.com/
     - 貢寮 https://www.facebook.com/share/1AbGWxnj27/
-- 宜蘭
-    - 森本屋
-    - 默默書店
-    - 春陽號
-    - 嶼伴書間
-    - 小間書菜
-    - 哲思書棧
-    - 文邑二手書店
-    - 旅人書店
-    - 舊書櫃
-    - 冬瓜山塾 https://www.facebook.com/share/185VC647Vc/
-- 花蓮場所
-    - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
-    - https://www.facebook.com/share/1Lpt4Y8X7e/
-    - 花蓮市 017 cafe https://maps.app.goo.gl/8adnRrTrcBFpyX1J9
-    - 鳳林 https://www.facebook.com/share/1YujZZgcBa/
-    - 豐盛書店 https://www.facebook.com/share/1EXsDmChfi/
+- 中永和
+    - 永和社區大學
+    - 楫文社 https://www.facebook.com/share/1ZkEAFifKz/
+    - 待詢問 永和綠書店
+        - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
+- 板橋
+- 蘆洲三重
+- 新莊
+    - 爛泥發芽音樂節
+https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC34mUy4u4FRgfADnSeXtD4VKKSCRFZxLl?locale=zh_TW
+- 桃園中壢
+    - https://www.facebook.com/l.h.bookstore
 - 新竹
     - Codpy 北部分部，新竹市東區寶山路150巷3-2號 https://www.facebook.com/profile.php?id=61573927680100
 - 苗栗
@@ -499,9 +487,6 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
 - 彰化
     - 二林 https://www.facebook.com/share/18jSSwFqwu/
     - 北斗鎮 有冊店 書店 https://www.facebook.com/share/1GSEBYri4Q/
-- 台東
-    - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
-    - 太麻里 https://www.facebook.com/share/1N6TEB94qy/
 - 雲林
     - 土庫 三閱書店 
         - https://www.facebook.com/share/p/1EJ6LaeZhU/
@@ -526,11 +511,36 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
 - 屏東
     - 職人町
     - 屏東青年旅創基地
-- 馬來西亞 季風三三 https://www.facebook.com/share/1E9brSyZ7k/
+- 宜蘭
+    - 森本屋
+    - 默默書店
+    - 春陽號
+    - 嶼伴書間
+    - 小間書菜
+    - 哲思書棧
+    - 文邑二手書店
+    - 旅人書店
+    - 舊書櫃
+    - 冬瓜山塾 https://www.facebook.com/share/185VC647Vc/
+- 花蓮場所
+    - https://maps.app.goo.gl/3Jg2MrSgXgtV8ZHUA
+    - https://www.facebook.com/share/1Lpt4Y8X7e/
+    - 花蓮市 017 cafe https://maps.app.goo.gl/8adnRrTrcBFpyX1J9
+    - 鳳林 https://www.facebook.com/share/1YujZZgcBa/
+    - 豐盛書店 https://www.facebook.com/share/1EXsDmChfi/
+- 台東
+    - 待詢問 台東市_檔案室裡的小村閱讀 能否寄放面紙包
+    - 太麻里 https://www.facebook.com/share/1N6TEB94qy/
+- 馬來西亞 
+    - 季風三三 https://www.facebook.com/share/1E9brSyZ7k/
 - 日本福岡
     - https://engineercafe.jp/
-- 日本東京飛地書店
-    - https://nowherebookstore.io/overseas_tokyo
+- 日本東京
+    - 飛地書店 https://nowherebookstore.io/overseas_tokyo
+    - https://www.threads.com/@sasa_xiu/post/DhVXvlqI38C
+- 日本關西
+- 美國灣區
+
 
 ### 【待詢問】已知屬於「僅供內閱型場所」
 

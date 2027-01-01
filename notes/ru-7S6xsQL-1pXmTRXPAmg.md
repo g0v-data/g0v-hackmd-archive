@@ -112,6 +112,8 @@ tags: booth,
     - 特點設定：憂心
         - ![](https://g0v.hackmd.io/_uploads/r1xzSq3agml.png)
         - 來源：https://youtube.com/shorts/0KzujUpQZvE
+        - 咖啡店剛被偷，貓店長桑心
+        - 來源：https://www.facebook.com/photo/?fbid=10165840754716357&set=pcb.29799539036364965
     - 貓吉拉 https://youtube.com/shorts/alBZdD0mDZ0
     - Be Water https://youtube.com/shorts/beg9zGHYvqU
 - 穿山甲
