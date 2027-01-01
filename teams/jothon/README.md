@@ -2,7 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T14:25:48+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T15:26:23+00:00 | View mode |
 | [rkRYZt-9Ze](../../notes/ru-7S6xsQL-1pXmTRXPAmg.md) | 製作「面紙包」用於發送 | 2027-01-01T14:04:43+00:00 | View mode |
 | [r17EsOYrex](../../notes/71J-oG2VThSDQomGVzi0HA.md) | 社群小聚｜在嘉義舉辦社群小聚 | 2027-01-01T11:59:54+00:00 | View mode |
 | [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2027-01-01T11:31:33+00:00 | View mode |

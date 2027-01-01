@@ -296,6 +296,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 - 20261228 chewei 有拿面紙包寄放在 小白兔唱片行，有文宣品區在半戶外庭院，有照片
 - 20261230 寧波西街 90 號騎樓有一個結緣品檯面，當天有看到一個大娃娃，有照片
     - 12/30 chewei 有放一些面紙包，以及一本沒有人漂書版，之後看看是否真的能持續放
+    - 12/31 chewei 路過已沒看到面紙包與漂書
 - 20261230 臺北市立圖書館天母分館 FB 訊息回覆：您好，該本贈書歡迎寄送至本館(地址：士林區中山北路七段154巷6號3樓)，並請註明為贈書，收到後本館將進行後續相關作業。另因文宣空間有限，恕無法提供文宣品寄放，謝謝您~
     - 12/30 chewei 已寄出
 - 20261230 宜蘭縣立圖書館有透過 email 回覆，總館以及鄉鎮各館，共 14 本
@@ -321,25 +322,21 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 ### 【待詢問】文宣品寄放地點
 
 #### 批次名單
-- 企業 esg 名單 https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
-- 全台，待拆分指認 https://team-taiwan.app/
-- 各個 數位機會中心 https://itaiwan.moe.gov.tw/
-- 全台 待用餐餐廳 https://efoood.org/
-- 獨立書店清單
-    - https://twcp.moc.gov.tw/prec-u/project/rows/獨立書店點數放大專案專區
-    - https://fribooker.wordpress.com/bookstore/
-- 自造中心
-    - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
-- 大學，適合中文、英文、日文書籍都放
-    - 淡江
-    - 北科大
-    - 政大？
-- 社區大學
-    - 板橋社大
-    - 羅東社大、宜蘭社大
-- 旅客住宿
+
+企業 esg 名單
+- https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
+
+高中
 - 高中圖書館
 - 高中資訊社團，寄送面紙包
+
+大學，適合中文、英文、日文書籍都放
+- 淡江
+- 北科大
+- 政大？
+
+青年事務
+- 青年培力工作站們 https://www.twrr.ndc.gov.tw/teen-workshop
 - 青年發展署體系單位
     - https://www.facebook.com/share/p/1DngXA7HB3/?mibextid=wwXIfr
 - 縣市青年局處
@@ -348,7 +345,26 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 高雄市青年局
     - 屏東縣
     - https://www.facebook.com/share/1CMqsVicKb/
-- 青年培力工作站們 https://www.twrr.ndc.gov.tw/teen-workshop
+
+- 自造中心
+    - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
+
+數位學習
+- 各個 數位機會中心 https://itaiwan.moe.gov.tw/
+- 中華電信數位好厝邊-94個據點：https://www.chtf.org.tw/page/713
+- 社區大學
+    - 板橋社大
+    - 羅東社大、宜蘭社大
+
+民權意識
+- 全台，待拆分指認 https://team-taiwan.app/
+- 獨立書店清單
+    - https://twcp.moc.gov.tw/prec-u/project/rows/獨立書店點數放大專案專區
+    - https://fribooker.wordpress.com/bookstore/
+
+旅宿餐廳
+- 旅客住宿
+- 全台 待用餐餐廳 https://efoood.org/
 
 #### 地區指認
 - 澎湖
@@ -454,6 +470,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - 20251221 chewei 致贈一本沒有人給牯嶺街書香市集攤位_綠書店
 - 板橋
 - 蘆洲三重
+    - 三蘆島博物館 https://www.facebook.com/LudiCommunityCultureCenter
 - 新莊
     - 爛泥發芽音樂節
 https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC34mUy4u4FRgfADnSeXtD4VKKSCRFZxLl?locale=zh_TW
@@ -503,11 +520,16 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - https://www.facebook.com/share/1FBC7NXMDw/
         - https://youtu.be/Uu18Ck71bOY
 - 高雄
-    - 高雄日閱書局
-        - 決定搬到鳳山第二公有市場內 https://www.facebook.com/share/p/19C4rppPY5/
-        - https://www.facebook.com/share/1A1iuENkvs/
+    - 左營 
+        - le phare 共享空間 | 新左營館
+    - 鳳山
+        - 高雄日閱書局
+            - 決定搬到鳳山第二公有市場內 https://www.facebook.com/share/p/19C4rppPY5/
+            - https://www.facebook.com/share/1A1iuENkvs/
     - Second Space https://www.secondspace.dev/zh/
     - 臺自所 https://www.facebook.com/share/1EKZgLDuZw/
+    - 旗山 
+        - 山豬窩文創 https://www.facebook.com/boarhome
 - 屏東
     - 職人町
     - 屏東青年旅創基地
