@@ -2,7 +2,8 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [By8R5AED1l](../../notes/jVVaW4VVS7qV51Af_OGV7g.md) | Jothon SNS | 2027-01-01T20:42:37+00:00 | View mode |
+| [B1RUK6tb-e](../../notes/zkWf3uJDQA6mp7FfqzfIsQ.md) | <center>公民科技及數位工具應用指南與支持網絡</center> | 2027-01-01T21:59:47+00:00 | View mode |
+| [By8R5AED1l](../../notes/jVVaW4VVS7qV51Af_OGV7g.md) | Jothon SNS | 2027-01-01T21:30:49+00:00 | View mode |
 | [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T20:04:38+00:00 | View mode |
 | [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2027-01-01T19:41:06+00:00 | View mode |
 | [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2027-01-01T19:02:33+00:00 | Book mode |
@@ -55,7 +56,6 @@
 | [HkAhuc3gfl](../../notes/OBh37o0iTgO-54U8y3OF3A.md) | [彙整蒐集] 藥品仿單白話文運動 專案素材 | 2026-12-05T01:15:35+00:00 | View mode |
 | [rkH7Ndlx7x](../../notes/HCUKHY4UTS2j2aQoPPWcyw.md) | 議題｜水環境｜工作文件 | 2026-12-04T18:58:00+00:00 | View mode |
 | [HJt-ZzgTGl](../../notes/1--0hK3sR56iH5YRxOXvrw.md) | Civic Tech Asia | 2026-12-04T18:37:24+00:00 | Book mode |
-| [B1RUK6tb-e](../../notes/zkWf3uJDQA6mp7FfqzfIsQ.md) | <center>公民科技及數位工具應用指南與支持網絡</center> | 2026-12-04T18:08:08+00:00 | View mode |
 | [HygrolpOK](../../notes/nisX9Um-ROSJxgiqWghp3A.md) | g0v 社群介紹-共筆 | 2026-12-04T17:20:45+00:00 | Book mode |
 | [HyA7PeXXWx](../../notes/CFwfRCWzTf6B_c5Fj0_Sow.md) | 揪松團電子報 _ 工作文件 | 2026-12-04T15:47:53+00:00 | View mode |
 | [HJeJifQjgl](../../notes/_kuWKonIRvW6HU9o09eEWg.md) | 2027／05 g0v 大松命名 | 2026-12-04T15:30:12+00:00 | View mode |

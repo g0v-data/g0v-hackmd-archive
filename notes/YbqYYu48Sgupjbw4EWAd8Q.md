@@ -16,7 +16,7 @@ tags: GIS
 - https://www.facebook.com/share/r/1D21sweD4e/
 - https://www.facebook.com/share/18yrunE7Tu/
 
-負面影響列舉整理
+### 負面影響列舉整理
 - 鞭炮擺放位置，造成公共環境髒汙
     - 交通安全風險
         - 造成標線或路面污痕
@@ -31,7 +31,7 @@ tags: GIS
     - https://www.facebook.com/share/r/1LW7ENiVu9/
 
 
-法規與義務
+### 法規與義務
 - 各項規範可參年放鞭炮小心違法傷荷包！哪些地點禁止施放？過年放鞭炮還要注意什麼？ 
     - https://www.legis-pedia.com/article/More/1478
     - https://ynews.page.link/mZse3
@@ -47,7 +47,9 @@ tags: GIS
 - 網友分享 日本鞭炮箱，把炮竹放在箱內後，點燃並蓋上 
     - https://www.facebook.com/share/r/15JgCsUzei/
     - https://www.facebook.com/story.php?story_fbid=745201703633748&id=100044317759867&mibextid=tejx2t
-- 泡泡機搭配聲光 https://www.enjoy-thelife.com/products/paopao-festival-1
+- 泡泡機搭配聲光
+    - https://www.enjoy-thelife.com/products/paopao-festival-1
+    - https://www.facebook.com/share/r/19iPLr2hJ6/
 - 用木片相互交叉來組成類似鞭炮的帶狀木片組構方式，且也可以產生依序一片一片蹦跳的效果 
     - https://www.facebook.com/share/r/wcy1LoSKXvAv5Azz/
     - https://youtube.com/shorts/ejEpE8iFPYs
