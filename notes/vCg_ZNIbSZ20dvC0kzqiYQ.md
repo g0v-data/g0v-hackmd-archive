@@ -313,11 +313,14 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 三星鄉立圖書館
     - 大同鄉立圖書館
     - 南澳鄉立圖書館
+- 20261231 收到 南投縣政府文化局圖書館 填寫推薦表單，可接受贈書
+    - todo chewei 預計寄出沒有人書籍
+
 
 
 ### 【待詢問】文宣品寄放地點
 
-批次名單
+#### 批次名單
 - 企業 esg 名單 https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
 - 全台，待拆分指認 https://team-taiwan.app/
 - 各個 數位機會中心 https://itaiwan.moe.gov.tw/
@@ -347,7 +350,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - https://www.facebook.com/share/1CMqsVicKb/
 - 青年培力工作站們 https://www.twrr.ndc.gov.tw/teen-workshop
 
-地區指認
+#### 地區指認
 - 澎湖
     - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 金門
@@ -529,7 +532,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
 - 日本東京飛地書店
     - https://nowherebookstore.io/overseas_tokyo
 
-### 【待詢問】僅供內閱型場所
+### 【待詢問】已知屬於「僅供內閱型場所」
 
 - [僅供內閱] 非臺灣的中文圖書館，適合中文、英文、日文書籍都放，歡迎列舉推薦
     - 多倫多大學利銘澤典宬 
