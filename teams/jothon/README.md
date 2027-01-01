@@ -2,8 +2,9 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T18:48:28+00:00 | View mode |
+| [By8R5AED1l](../../notes/jVVaW4VVS7qV51Af_OGV7g.md) | Jothon SNS | 2027-01-01T18:03:34+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2027-01-01T17:30:07+00:00 | View mode |
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T15:26:23+00:00 | View mode |
 | [rkRYZt-9Ze](../../notes/ru-7S6xsQL-1pXmTRXPAmg.md) | 製作「面紙包」用於發送 | 2027-01-01T14:04:43+00:00 | View mode |
 | [r17EsOYrex](../../notes/71J-oG2VThSDQomGVzi0HA.md) | 社群小聚｜在嘉義舉辦社群小聚 | 2027-01-01T11:59:54+00:00 | View mode |
 | [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2027-01-01T11:31:33+00:00 | View mode |
@@ -62,7 +63,6 @@
 | [rJM8gCVge7g](../../notes/nj7oz0eBStm2LXH2YGCzZg.md) | 2030 年各場次大松命名 | 2026-12-04T15:25:38+00:00 | View mode |
 | [By1dTVglml](../../notes/w-LMu6YbRk6GQx3B8kHp8Q.md) | 2029 年各場次大松命名 | 2026-12-04T15:24:21+00:00 | View mode |
 | [B1erzPwRMe](../../notes/jDcns09jQB-FGawwddNLkQ.md) | 2028 年各場次大松命名 | 2026-12-04T15:23:44+00:00 | View mode |
-| [By8R5AED1l](../../notes/jVVaW4VVS7qV51Af_OGV7g.md) | Jothon SNS | 2026-12-04T14:54:43+00:00 | View mode |
 | [BJDfgwvDr](../../notes/UIsjQ30LTFiThPmfa8UeAw.md) | g0v jothon @ NPO Hub 簡介 | 2026-12-04T14:42:36+00:00 | Book mode |
 | [rJ_a81PlMg](../../notes/Mld-V2fHRL2Mh8HDVOgxqA.md) | 台南 | 2026-12-04T11:10:05+00:00 | View mode |
 | [ByV45GdcZe](../../notes/LvivQwz1TT20JqfRA-U0sQ.md) | 社群小聚｜台東 | 2026-11-30T11:19:49+00:00 | View mode |

@@ -562,21 +562,27 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
     - https://www.threads.com/@sasa_xiu/post/DhVXvlqI38C
 - 日本關西
 - 美國灣區
-
-
-### 【待詢問】已知屬於「僅供內閱型場所」
-
-- [僅供內閱] 非臺灣的中文圖書館，適合中文、英文、日文書籍都放，歡迎列舉推薦
+- 洛杉磯
+    - https://doctork.pixnet.net/blog/posts/11395533648
+- 多倫多
     - 多倫多大學利銘澤典宬 
         - https://hongkong.library.utoronto.ca/zh-hant/about-library
         - https://www.facebook.com/reel/2062205484704359
-    - 洛杉磯 https://doctork.pixnet.net/blog/posts/11395533648
+
+### 【待詢問】已知屬於「僅供內閱型場所」
+
 - [僅供內閱] 圖書館列表 
     - https://libstat.ncl.edu.tw/libraryData/dad8fffffcd64bee97b64520adb9d83e
     - https://www.lac.org.tw/webresource/2
     - 國家圖書館 https://www.ncl.edu.tw/content_115.html
 - [僅供內閱] 縣市鄉鎮區圖書館
-    - 高雄市圖書館 https://www.ksml.edu.tw/faq/Details.aspx?Parser=27,8,64,,,,133,,,,4
+    - [讚] 宜蘭縣相關鄉鎮市立圖書館都已致贈：宜蘭縣立圖書館、宜蘭市立圖書館、羅東鎮立圖書館、蘇澳鎮立圖書館、頭城鎮立圖書館、礁溪鄉立圖書館、壯圍鄉立圖書館、員山鄉立圖書館、冬山鄉立圖書館、五結鄉立圖書館、三星鄉立圖書館、大同鄉立圖書館、南澳鄉立圖書館
+    - 南投縣
+        - 南投總圖有接受，可能要再問問看能否協助分配給分館 
+    - 臺北市
+        - 台北市立天母分館有接受贈書，FB 訊息接洽
+    - 高雄市
+        - 高雄市圖書館 https://www.ksml.edu.tw/faq/Details.aspx?Parser=27,8,64,,,,133,,,,4
 - [僅供內閱] 大學圖書館，有清單嗎？
 - [僅供內閱] 大學科系圖書館
     - 國立政治大學公共行政學系
@@ -587,35 +593,42 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - 12/23 chewei 已寄信詢問
     - 國立政治大學資訊科學系 
         - 12/23 chewei 已寄信詢問
-- [僅供內閱] 高中圖書館
-    - 中山女中圖書館
-        - 有 email https://www.csghs.tp.edu.tw/category/contact/
-        - 12/21 chewei 已寄信
-    - 台中一中圖書館
-        - 有 email https://tcfsh.tc.edu.tw/p/404-1076-473278.php
-        - 12/21 chewei 已寄信
-    - 國立臺南女子高級中學圖書館
-        - 有 email https://www.tngs.tn.edu.tw/feedback/
-        - https://www.tngs.tn.edu.tw/department/lib/
-        - 12/21 chewei 已寄信
-    - 數位實中
-        - https://www.facebook.com/tpeschool111
-        - 12/22 已傳 FB 訊息詢問
-    - 建中圖書館
-        - https://www.ck.tp.edu.tw/nss/p/123
-        - Todo 電話詢問 能否接受贈書
-    - 臺北市大同高中
-        - 12/23 chewei 已寄信詢問
-    - 雄中圖書館
-        - https://www.kshs.kh.edu.tw/Sub/content/index?Parser=1,26,71
-    - 台中女中圖書館
-        - https://itcgs.tcgs.tc.edu.tw/library
-    - 臺北市內湖高中圖書館
-    - 永春高中圖書館
-        - 已有致贈一本沒有人
-        - 可再詢問是否適合 面紙包寄放
+
+[僅供內閱] 高中圖書館
+- [已寄信] 中山女中圖書館
+    - 有 email https://www.csghs.tp.edu.tw/category/contact/
+    - 12/21 chewei 已寄信
+- [已寄信] 台中一中圖書館
+    - 有 email https://tcfsh.tc.edu.tw/p/404-1076-473278.php
+    - 12/21 chewei 已寄信
+- [已寄信] 國立臺南女子高級中學圖書館
+    - 有 email https://www.tngs.tn.edu.tw/feedback/
+    - https://www.tngs.tn.edu.tw/department/lib/
+    - 12/21 chewei 已寄信
+- [已寄信] 臺北市大同高中
+    - 12/23 chewei 已寄信詢問
+- [已寄 FB 訊息] 數位實中
+    - https://www.facebook.com/tpeschool111
+    - 12/22 已傳 FB 訊息詢問
+    - 1/17-1/18 去活動現場詢問看看
+- 建中圖書館
+    - https://www.ck.tp.edu.tw/nss/p/123
+    - Todo 電話詢問 能否接受贈書
+- 雄中圖書館
+    - https://www.kshs.kh.edu.tw/Sub/content/index?Parser=1,26,71
+- 台中女中圖書館
+    - https://itcgs.tcgs.tc.edu.tw/library
+- 臺北市內湖高中圖書館
+    - 詢問認識的人
+- [已致贈內閱書籍] 永春高中圖書館
+    - 已有致贈一本沒有人
+    - 可再詢問是否適合 面紙包寄放
+
+國中國小
 - 企劃參考：國小、國中
     - https://www.facebook.com/story.php?story_fbid=pfbid0nbqfc14Woy6sXKucabxTQshTuDzRyEJDn2gByJxpge8cDiwVaU2Np8M3KMp7Hm2Ml&id=100092873463570
+
+
 - [僅供內閱] 林百貨_林時光書屋，內閱書區
     - https://photos.app.goo.gl/EDF9xB8vKXkDd4fe8
     - 待詢問 http://www.hayashi.com.tw/guest.asp
@@ -624,7 +637,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - 3/31 chewei 電話聯繫，有跟對方說「沒有人的運動」這款書，對方說一兩天內會再回覆總數量；本次得到的回覆是 50 間單位
             - 不過，基金會不方便對外透漏明確定單位清單
             - 之後可以再問問看有沒有大概的單位類型型態種類
-        - 4/16 chewei 捐贈 50 本給誠品藝術文化基金會
+        - 4/16 chewei 已捐贈 50 本給誠品藝術文化基金會
     - 其他筆記
         - https://photos.app.goo.gl/U6oeF3NPyWPMQDm76
 - [僅供內閱 & 漂書] 臺北市大安區師大浦城街就諦書屋
@@ -805,15 +818,18 @@ https://g0v.hackmd.io/WP05tZfcR9eADJFDHQKfpA?view
 
 https://photos.app.goo.gl/dtDWghYC3mz6qaVaA
 
-
 # [場域探討] 夜市 (如饒河街)、商圈 (如西門町) 有適合寄放的場所嗎？
 
 月租一台娃娃機，免費遊玩，內附小物
 - 出租台位訊息社團 https://www.facebook.com/share/g/1EDY114tEz/
 - 中和捷運站 https://goshoot.com.tw/rental.html 
-- 北科大光華商圈
 - 臺北車站地下街
+- 北科大光華商圈
+    - 此場域 TA 初步設想較接近資訊領域
 
 找沿街型商家，洽談寄放免費文宣品於適合的區店內位，評估月費
+- 24 小時古著店 
+    - 📍師大店→ 台北市大安區龍泉街48號
+    - 📍西門店→ 台北市萬華區中華路一段114巷17號
+    - https://www.instagram.com/mujin.no.furugiya/
 - 西門町的直立式宣旋轉掛物柱
-- 師大夜市龍泉街 24 小時古著店
