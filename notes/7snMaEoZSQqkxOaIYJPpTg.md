@@ -22,6 +22,7 @@ tags: GIS　
     - https://envir3.epd.ntpc.gov.tw/
 - 定點收集煙蒂的方式，以及吸煙熱點場域型態記錄
     - 相簿：https://photos.app.goo.gl/oC8w7dTz7cRAV3v1A
+    - 一次性煙灰缸 https://www.jessica94daily.tw/MOC
 - 禁菸區相關探討與研究
     - https://hackmd.io/@bruhthisisbad/HJcH5wDl9
 - 民眾回報垃圾的地圖
