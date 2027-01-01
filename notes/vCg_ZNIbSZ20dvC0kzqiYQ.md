@@ -317,9 +317,37 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 ### 【待詢問】文宣品寄放地點
 
+批次名單
 - 企業 esg 名單 https://cgc.twse.com.tw/corpSocialResponsibility/chPage?offset=240&max=30&format=
 - 全台，待拆分指認 https://team-taiwan.app/
 - 各個 數位機會中心 https://itaiwan.moe.gov.tw/
+- 全台 待用餐餐廳 https://efoood.org/
+- 獨立書店清單
+    - https://twcp.moc.gov.tw/prec-u/project/rows/獨立書店點數放大專案專區
+    - https://fribooker.wordpress.com/bookstore/
+- 自造中心
+    - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
+- 大學，適合中文、英文、日文書籍都放
+    - 淡江
+    - 北科大
+    - 政大？
+- 社區大學
+    - 板橋社大
+    - 羅東社大、宜蘭社大
+- 旅客住宿
+- 高中圖書館
+- 高中資訊社團，寄送面紙包
+- 青年發展署體系單位
+    - https://www.facebook.com/share/p/1DngXA7HB3/?mibextid=wwXIfr
+- 縣市青年局處
+    - 臺北市青年局
+    - 新北市青年局
+    - 高雄市青年局
+    - 屏東縣
+    - https://www.facebook.com/share/1CMqsVicKb/
+- 青年培力工作站們 https://www.twrr.ndc.gov.tw/teen-workshop
+
+地區指認
 - 澎湖
     - 馬公市_植隱冊室 https://www.facebook.com/penghubookstore/
 - 金門
@@ -410,6 +438,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - 找 https://team-taiwan.app/ 
     - 南港
         - 中信園區 金石堂書店 https://www.facebook.com/share/p/1K8pLkX2H2/
+    - 中研院
     - 士林
         - 小船254號，台北市士林區福港街254號 https://www.facebook.com/profile.php?id=61581184477317
         - here work&coffee 士林中正店
@@ -494,36 +523,6 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
 - 屏東
     - 職人町
     - 屏東青年旅創基地
-- 獨立書店清單
-    - https://twcp.moc.gov.tw/prec-u/project/rows/%E7%8D%A8%E7%AB%8B%E6%9B%B8%E5%BA%97%E9%BB%9E%E6%95%B8%E6%94%BE%E5%A4%A7%E5%B0%88%E6%A1%88%E5%B0%88%E5%8D%80
-    - https://fribooker.wordpress.com/bookstore/
-- 自造中心
-    - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
-- 大學，適合中文、英文、日文書籍都放
-    - 淡江
-    - 北科大
-    - 政大？
-- 社區大學
-    - 板橋社大
-    - 羅東社大、宜蘭社大
-- 中研院院區，也是否也有適合的地點
-    - 旅客住宿
-    - 圖書館
-    - 人文類單位
-    - 民族所
-    - 資訊所
-- 高中
-    - 高中資訊社團，寄送面紙包
-- 青年發展署體系單位
-    - https://www.facebook.com/share/p/1DngXA7HB3/?mibextid=wwXIfr
-- 縣市青年局處
-    - 臺北市青年局
-    - 新北市青年局
-    - 高雄市青年局
-    - 屏東縣
-        - https://www.facebook.com/share/1CMqsVicKb/
-- 青年培力工作站們
-    - https://www.twrr.ndc.gov.tw/teen-workshop
 - 馬來西亞 季風三三 https://www.facebook.com/share/1E9brSyZ7k/
 - 日本福岡
     - https://engineercafe.jp/
@@ -777,6 +776,8 @@ https://photos.app.goo.gl/dtDWghYC3mz6qaVaA
 月租一台娃娃機，免費遊玩，內附小物
 - 出租台位訊息社團 https://www.facebook.com/share/g/1EDY114tEz/
 - 中和捷運站 https://goshoot.com.tw/rental.html 
+- 北科大光華商圈
+- 臺北車站地下街
 
 找沿街型商家，洽談寄放免費文宣品於適合的區店內位，評估月費
 - 西門町的直立式宣旋轉掛物柱
