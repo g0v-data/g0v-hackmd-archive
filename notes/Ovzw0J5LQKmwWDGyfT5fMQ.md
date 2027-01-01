@@ -8,7 +8,7 @@ tags: 2026 跨年松,
 本篇筆記屬於 [跨年松 BookMode](/@Percy314159/croissant-bookmode/%2F%40Percy314159%2Fcroissant-introduce) 系列共筆，若想瞭解往年的跨年松，可以點選 [連結](/@Percy314159/croissant-bookmode/%2F%40Percy314159%2Fcroissant-introduce) 前往 BookMode 共筆。
 
 :::info
-跳坑簽到：Percy、Hau、Dong、、
+跳坑簽到：Percy、Hau、Dong、
 :::
 
 :::warning
@@ -19,14 +19,18 @@ tags: 2026 跨年松,
 
 :::
 
-## 已結束活動
+## 活動已結束
 本活動已結束，感謝大家的參與！
 
 
 ![](https://g0v.hackmd.io/_uploads/ryggspgVMQg.png)
 
 本活動產出的專案：
-[Dong 的可頌計時器](https://github.com/cooldongdong/croissant-countdown)
+- [Dong 的可頌計時器](https://github.com/cooldongdong/croissant-countdown)
+
+感謝活動志工：
+- 感謝 Dong 協助開門、製作可頌倒數計時器、帶可頌給大家吃
+- 感謝 小侯 協助處理廢棄物、場地復原指導
 
 ## 緣起
 - 2026/11/08 [投出未來黑客松](https://g0v.hackmd.io/y7g5eBS4RJ-QPul7siR0ug) 中，一些人 ( [name=Percy] [name=Dong] [name=SeanGau]) 在主活動快結束時，討論到今年是否也要像去年一樣，在跨年時辦一場 [跨松](https://g0v.hackmd.io/iLOgozRcSBCoQ3A_2vf1RQ)。於是就有了這篇共筆（？

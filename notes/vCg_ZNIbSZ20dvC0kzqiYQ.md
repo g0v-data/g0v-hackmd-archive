@@ -357,6 +357,7 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
 
 民權意識
 - 全台，待拆分指認 https://team-taiwan.app/
+    - 3740 個單位
 - 獨立書店清單
     - https://twcp.moc.gov.tw/prec-u/project/rows/獨立書店點數放大專案專區
     - https://fribooker.wordpress.com/bookstore/
