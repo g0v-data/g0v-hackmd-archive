@@ -27,6 +27,7 @@ tags: jothon,
     - https://www.facebook.com/share/1Ftggsyzvv/
 - 蒸氣試驗所 https://www.facebook.com/share/1DGaPrwvx9/
 - 西苑高中，逢甲附近的高中
+- 台中社會企業 https://www.facebook.com/share/p/1AqRnzTNQo/
 - 東勢區大茅埔 https://www.facebook.com/share/p/1JSvuXHpoR/
 - MoWiki 編輯聚 - More Wiki, More Knowledge
     - MoWiki定期編輯聚會，是台灣維基人以台中為主，在台灣各地舉辦的密集、小規模的維基聚會，主要以推廣包括維基百科在內、以及與維基媒體基金會所屬各項子計畫為社群經營目標。

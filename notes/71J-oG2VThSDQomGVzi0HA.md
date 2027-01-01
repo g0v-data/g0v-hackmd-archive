@@ -69,6 +69,7 @@ tags: chiayi, jothon,
 - 下港女子 https://ekangwoman.com/ekangwoman/
 - 朴子 https://www.facebook.com/story.php?story_fbid=pfbid0zMWX4ZYsH17GQLvzdgHVhhKUikmFgRp6uYpCfjgPn9PCWGreLGZkY38B6aWKCmqal&id=100003318143965&mibextid=NOb6eG
 - https://grant-direction.com.tw/index.php?route=product/product&product_id=3731
+- 個人 https://www.facebook.com/share/p/1ARAXcQvR7/
 
 大學體系
 - 相關系辦信箱、學生社團信箱，加入到揪松團的信件群組「大專院校科系 & 大學社團」
