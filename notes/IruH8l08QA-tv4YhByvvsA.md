@@ -14,10 +14,10 @@ tags: booth, infras, jothon
 
 # 近期籌備 / 提出申請中
 
-- [2026/08/8-9<br>COSCUP 擺攤](https://g0v.hackmd.io/fnVPK_1zSDagP7RiacyZ9w?view)
-- [2026/12/12-13 青年公益計畫<br>發表活動_擺攤](https://g0v.hackmd.io/zF4VeQSvQ-24zJVfVsR9fA?view)
 
 # 已完成
+- [2026/12/12-13 青年公益計畫<br>發表活動_擺攤](https://g0v.hackmd.io/zF4VeQSvQ-24zJVfVsR9fA?view)
+- [2026/08/8-9<br>COSCUP 擺攤](https://g0v.hackmd.io/fnVPK_1zSDagP7RiacyZ9w?view)
 - [20260712 SITCON Camp<br>社群博覽會 _ 擺攤 ](https://g0v.hackmd.io/TtTBDAu3T124JhL4jPC3Nw?view)
 - [2026/05/23-24<br>g0v Summit 2026](https://g0v.hackmd.io/g9CD-XBKRnOUXEPlMnJxEQ?view)
 - [2026/03/28<br>SITCON 擺攤](/KZVvYOn3TIyMInZI0jrwbg?view)

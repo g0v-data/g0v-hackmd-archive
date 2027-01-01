@@ -2,7 +2,9 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
-| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T18:48:28+00:00 | View mode |
+| [S1ewzYSQ-e](../../notes/vCg_ZNIbSZ20dvC0kzqiYQ.md) | 物品通路｜社群文宣品與摺頁寄放 /《沒有人的運動》贈書推廣紀錄 / 機構單位推薦接洽 / 探討各類場域宣傳方式 | 2027-01-01T19:55:01+00:00 | View mode |
+| [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2027-01-01T19:41:06+00:00 | View mode |
+| [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2027-01-01T19:02:33+00:00 | Book mode |
 | [By8R5AED1l](../../notes/jVVaW4VVS7qV51Af_OGV7g.md) | Jothon SNS | 2027-01-01T18:03:34+00:00 | View mode |
 | [HJcr3Xh4kl](../../notes/N3EnvC7ATSG-r71zuleuyQ.md) | 大松小松活動訊息不漏接 🔔 Event Info | 2027-01-01T17:30:07+00:00 | View mode |
 | [rkRYZt-9Ze](../../notes/ru-7S6xsQL-1pXmTRXPAmg.md) | 製作「面紙包」用於發送 | 2027-01-01T14:04:43+00:00 | View mode |
@@ -21,7 +23,6 @@
 | [HJiDSv76Ge](../../notes/Dm4FpkkTRQ-uWN1SAiOmnA.md) | 學區地理資料 | 2026-12-25T12:38:11+00:00 | View mode |
 | [rkWbVhDyfg](../../notes/OVCKhe3eTrOYYioJUuOvCA.md) | 社群小聚｜雲林 | 2026-12-25T09:00:41+00:00 | View mode |
 | [SyN63Zkq-x](../../notes/FfdQPrIvTHyYuH8XMzygCg.md) | 模擬遊戲 | 2026-12-24T19:26:49+00:00 | View mode |
-| [SJAaSX7dMl](../../notes/dfgqzLtBSraAjWSlpZxJZw.md) | 金門 | 2026-12-24T18:50:52+00:00 | View mode |
 | [rkG-ktZbQe](../../notes/qt0hydnkTxGuJgKMQYA6ew.md) | 文宣品 | 2026-12-23T05:41:09+00:00 | View mode |
 | [S10SNQMj1x](../../notes/gj-iH-szRWypWKwt1glm_Q.md) | 地區社群支持方案 | 2026-12-22T15:53:50+00:00 | View mode |
 | [SyuU7Md9Zg](../../notes/iOqB9tVBQF6_hFl_Jm2jOA.md) | 共辦效應 Meetup<br> Accompanied Effect | 2026-12-22T11:17:23+00:00 | Book mode |
@@ -40,7 +41,6 @@
 | [Hk-gPS11h](../../notes/2RWVgOYrRUOsTwvajuR1aQ.md) | 數位防禦 / 資訊安全 / 斷網因應 | 2026-12-17T19:21:20+00:00 | View mode |
 | [BymubzgTzg](../../notes/RkYqGDleQQine_lSVRBreg.md) | Civic Tech Asia | 2026-12-17T12:08:12+00:00 | View mode |
 | [SJHCpLY9Wl](../../notes/zF4VeQSvQ-24zJVfVsR9fA.md) | 2026/12/12-13 青年公益計畫發表活動_擺攤 | 2026-12-14T16:16:52+00:00 | View mode |
-| [ByybLn6nye](../../notes/IruH8l08QA-tv4YhByvvsA.md) | 社群擺攤 Booth | 2026-12-14T15:56:53+00:00 | Book mode |
 | [ByWsVqbgXe](../../notes/zLjglX48RXOcZmEV_4BEsg.md) | 窗戶版位與方案評估 | 2026-12-13T23:46:56+00:00 | View mode |
 | [SkL1dHSCyl](../../notes/Ovl0MYOsQCKECQ9Ig4HOVA.md) | AI 麻瓜共學團 | 2026-12-13T23:43:55+00:00 | Book mode |
 | [SJsDmxPfGe](../../notes/1thatkFaTByXWPkbi8JcZQ.md) | 2027／07 至 10 月 第柒拾玖次公民科技跑咖松 | 2026-12-13T19:44:41+00:00 | View mode |

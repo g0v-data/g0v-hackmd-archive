@@ -345,7 +345,6 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 高雄市青年局
     - 屏東縣
     - https://www.facebook.com/share/1CMqsVicKb/
-
 - 自造中心
     - 花蓮光復 https://www.facebook.com/share/p/1C3NNDi47v/
 
@@ -389,6 +388,9 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
             - 20261207 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
     - 小南門
+    - 花博圓山
+        - Fablab https://www.facebook.com/FablabTaipei/
+            - 20270102 chewei 已寄信
     - 中山區伊通街街區，chewei 預計詢問
         - 桌遊布萊梅
         - 重本書店 Weight Books
@@ -432,7 +434,11 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
     - 西門町
         - 武昌街 collaplay https://www.threads.com/share/GtXMBk7ib
         - 德立莊旅館一樓書架區
+            - https://www.midtownrichardson.com/zh-tw/%E5%BE%B7%E7%AB%8B%E8%8E%8A+Midtown-Ximen
+            - 有信箱
         - 草率書店 Pretty Fly Books 
+            - https://www.instagram.com/prettyflybooks/
+            - 20270102 chewei 有傳 IG 訊息詢問
     - 赤峰街
         - 奎府聚書店 Kimotsi
         - 春秋書店

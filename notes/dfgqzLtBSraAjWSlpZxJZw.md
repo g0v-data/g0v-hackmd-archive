@@ -10,6 +10,7 @@ tags:
 - https://www.facebook.com/share/1EPCLCUYNi/
 - https://www.facebook.com/share/v/1DhzC1JQja/
 - 村復號 https://www.vivavillagesgoods.com/
+- 序室 Narrative https://maps.app.goo.gl/uXJnrk44ATA3qrWNA
 
 
 ## 活動場地
