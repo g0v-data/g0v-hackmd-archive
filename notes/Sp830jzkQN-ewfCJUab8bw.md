@@ -18,6 +18,9 @@ tags: 公民科學, LASS
     - 儀器現場，也可能適合作為地區環境教育的場域
         - 高鐵IoT邊坡監測-苗栗段 https://youtu.be/Z3up7O4Pw4o
 - 被偷、被破壞
+    - 「紅外線自動相機」https://www.facebook.com/LCAT2017/posts/pfbid02zu1r6u7M3EaRkxZZHrgXtA3n7Sr221oQF26h3r1H8MKP6ZFPGXdZ5p9w9W7E3mxcl?locale=zh_TW
+        - 金屬外殼
+- 「紅外線自動相機」大面積的焚草開地，導致自動相機遭燒傷；或是伐木清理河道，導致整片樹林倒伏消失、相機被埋住。
 - 風險
     - 空品感測器的鋰電池失火
         - https://www.facebook.com/esri.tw/posts/pfbid02buELAT7fJaXhfM6ofEHraEscminxw8ss2NKGJ9WK83xGdaQU5ZL7dq9xytDFwrGYl?locale=zh_TW

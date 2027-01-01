@@ -179,6 +179,11 @@ https://docs.google.com/document/d/1QMyAHqymuhlRGLLstv0vSF2nPVgpHg_qHxMVOCxACsQ/
 - **未來方向**  
   - 結合公民意見、網路鄉民聲音，補足新聞報導的缺口。  
   - 作為實體審議活動的前置資料（議題手冊）供參與者預先閱讀。  
+  
+- **相關連結**
+  - [Github 討論區](https://github.com/g0v/civic-talk-hono/discussions/283)
+  - [樹狀圖 視覺化範例](https://github.com/user-attachments/files/36612499/v1.16.2-.html)
+  - [三段式 視覺化範例](https://github.com/user-attachments/files/36621365/_.html)
 
 ---
 
