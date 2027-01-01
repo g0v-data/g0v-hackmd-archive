@@ -39,7 +39,7 @@ https://linktr.ee/g0vjothon
 
 ---
 
-1/4 週一晚上 20:00-21:30 AI Monday 線上活動
+1/4 週一晚上 20:00-21:30 AI Monday 線上活動｜影音與 3D 模型建置經驗分享 
 - https://g0v.hackmd.io/@jothon/ai/
 
 
@@ -117,7 +117,15 @@ https://linktr.ee/g0vjothon
 
 ### 2027.02
 
+02/01 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
 ### 2027.03
+
+03/01 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
+---
 
 2027 3/6-3/7 g0v 第柒拾柒次嘉南羊年黑客松 Hackath77n
 - https://g0v.hackmd.io/@jothon/g0v-hackathon
@@ -141,7 +149,15 @@ https://linktr.ee/g0vjothon
 
 ### 2027.04
 
+04/05 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
 ### 2027.05
+
+05/03 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
+---
 
 2027/05/23 週日 g0v 第柒拾捌次黑客松 Hackath78n
 - https://g0v.hackmd.io/@jothon/g0v-hackathon
@@ -152,7 +168,15 @@ https://linktr.ee/g0vjothon
 
 ### 2027.06
 
+06/07 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
 ### 2027.07
+
+07/05 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
+---
 
 7/17 週六 + 7/18 週日，公民科技社群活動，籌辦地點待評估
 - https://g0v.hackmd.io/@jothon/meetup
@@ -165,12 +189,22 @@ https://linktr.ee/g0vjothon
 
 ### 2027.08
 
+08/02 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
+---
+
 8/21 週六 + 8/22 週日，公民科技社群活動，籌辦地點待評估
 - https://g0v.hackmd.io/@jothon/meetup
 
 ---
 
 ### 2027.09
+
+09/06 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
+---
 
 9/18 週六 + 9/19 週日，公民科技社群活動，籌辦地點待評估
 - https://g0v.hackmd.io/@jothon/meetup
@@ -180,9 +214,17 @@ https://linktr.ee/g0vjothon
 ### 2027.10
 
 
+10/04 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
 ---
 
 ### 2027.11
+
+11/02 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
+
+---
 
 11/07 週日 g0v 黑客松暨公民科技主題日
 - https://g0v.hackmd.io/@jothon/g0v-hackathon
@@ -191,6 +233,9 @@ https://linktr.ee/g0vjothon
 ---
 
 ### 2027.12
+
+12/06 週一晚上 20:00-21:30 AI Monday 線上活動
+- https://g0v.hackmd.io/@jothon/ai
 
 ### 2028.01
 
