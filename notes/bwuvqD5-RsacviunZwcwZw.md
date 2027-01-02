@@ -1,0 +1,1 @@
+<a href="https://socolive78.live/">socolive</a> là điểm đến dành cho những người yêu thích bóng đá và muốn cập nhật các trận cầu hấp dẫn. Nền tảng mang đến trải nghiệm theo dõi bóng đá trực tuyến, thông tin trận đấu và những diễn biến đáng chú ý từ các giải đấu trong nước lẫn quốc tế. 
