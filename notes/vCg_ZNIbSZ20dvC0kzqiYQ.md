@@ -389,6 +389,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
             - 20261205 chewei 有拿面紙包樣品給店家，預計再聯繫詢問能否寄放，及是否可捐贈內閱書籍
             - 20261207 chewei 使用公版信件內容，寄 email 詢問，有提供表單，等回覆
     - 小南門
+    - 大龍峒
+        - 唐青古物商行
     - 花博圓山
         - Fablab https://www.facebook.com/FablabTaipei/
             - 20270102 chewei 已寄信
@@ -527,6 +529,7 @@ https://www.facebook.com/yolongli/posts/pfbid02w1vsE5qw7dUgVayDCTSuVcNa9v5XWQkmC
         - https://www.facebook.com/share/1FBC7NXMDw/
         - https://youtu.be/Uu18Ck71bOY
 - 高雄
+    - 待拆分 https://www.instagram.com/p/DcGjClimvCe/
     - 左營 
         - le phare 共享空間 | 新左營館
     - 鳳山
