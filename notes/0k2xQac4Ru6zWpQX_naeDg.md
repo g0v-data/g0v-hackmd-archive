@@ -7,6 +7,8 @@ tags: jothon
 ## 籌辦工作區
 
 地區
+- 各市民活動中心的租借
+https://place.tycg.gov.tw/venue/app/customize/venuespace/list/short
 - 桃園市政府，桃園火車站
 - 中壢平鎮
 - 中壢
@@ -20,7 +22,7 @@ https://docs.google.com/forms/d/e/1FAIpQLScsJsZDdGrbVU7NXXeRqRfIvgGhnEsXeToisbTL
 - 龜山
     - [龜山地陪所](https://maps.app.goo.gl/tS381nbiK5psejCSA?g_st=ic)
     - IG：https://www.instagram.com/guishan_action_lab
-    - 9坪；可容納：20位。
+    - 9坪；可容納20位。
 
 
 ## 宣傳管道

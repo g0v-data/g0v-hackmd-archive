@@ -2,6 +2,7 @@
 
 | 代碼 | 標題 | 編輯時間 | 模式 |
 | ---- | --- | ------ | -- | 
+| [BJHF00i_Gg](../../notes/0k2xQac4Ru6zWpQX_naeDg.md) | 桃園 | 2027-01-02T02:06:35+00:00 | View mode |
 | [By8R5AED1l](../../notes/jVVaW4VVS7qV51Af_OGV7g.md) | Jothon SNS | 2027-01-02T01:57:55+00:00 | View mode |
 | [B17hjPWufg](../../notes/zlgYN4KdR_a4bsOVPdOr1w.md) | 社群小聚｜臺中與苗栗 | 2027-01-01T22:46:07+00:00 | View mode |
 | [B1RUK6tb-e](../../notes/zkWf3uJDQA6mp7FfqzfIsQ.md) | <center>公民科技及數位工具應用指南與支持網絡</center> | 2027-01-01T22:34:45+00:00 | View mode |
@@ -28,7 +29,6 @@
 | [S10SNQMj1x](../../notes/gj-iH-szRWypWKwt1glm_Q.md) | 地區社群支持方案 | 2026-12-22T15:53:50+00:00 | View mode |
 | [SyuU7Md9Zg](../../notes/iOqB9tVBQF6_hFl_Jm2jOA.md) | 共辦效應 Meetup<br> Accompanied Effect | 2026-12-22T11:17:23+00:00 | Book mode |
 | [BkvonSxemx](../../notes/9JoM0eZqQ0eIa1Bpqd6WuA.md) | 淡水河口與北海岸 | 2026-12-22T10:42:56+00:00 | View mode |
-| [BJHF00i_Gg](../../notes/0k2xQac4Ru6zWpQX_naeDg.md) | 桃園 | 2026-12-22T10:30:25+00:00 | View mode |
 | [SkD58Vq1zg](../../notes/wo_JUd4WTtaSevzXcPvc8Q.md) | 群眾標註地圖 | 2026-12-22T09:22:58+00:00 | View mode |
 | [HJ4s1ZVjkl](../../notes/-48BUOm2S7uHhGFfnhjmpw.md) | g0v 黑客松報名網址 Registration | 2026-12-22T06:47:27+00:00 | View mode |
 | [ry5TjRBhD](../../notes/hkqwwNqfQ9OPLIamC5QW-g.md) | g0v 賀年卡與賀年詞募集<br>New Year's Cards and Greeting Phrases | 2026-12-21T08:35:57+00:00 | View mode |
