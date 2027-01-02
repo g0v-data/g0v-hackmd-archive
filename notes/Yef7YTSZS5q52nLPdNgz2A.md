@@ -17,21 +17,36 @@ g0v 台北社群空間_小松果 🌰 🐿️
 2027 松果場次預定 🐿️
 ===
 - 【注意】2027 小松場地，想填寫的話 ok，但不確保一定有場地哦 ! 因為涉及臺北市政府青年局的政策，全棟委託經營案期程為 2025 年初至 2026 年底；揪松團 2026.06 已有先詢問經營單位 2027 動態，等待回覆中
+- [No.] 1209 週四晚上 Functional Thursday
+- [No.]
+- [No.] 1111 週四晚上 Functional Thursday
 - [No.]
 - 🌲 1106 週六 g0v 黑客松 & Civic Tech Day，地點待確認
 - [No.]
+- [No.] 1014 週四晚上 Functional Thursday
+- [No.]
 - 評估 🌲 0919 週日 g0v 黑客松暫定，也考慮 0918+0919 非台北的地區，跑咖松
+- [No.] 0909 週四晚上 Functional Thursday
 - [No.] 
 - 評估 0821+0822 非台北的地區，跑咖松
+- [No.] 0812 週四晚上 Functional Thursday
 - [No.] 
 - 留意 7月底 8月初 會有 COSCUP
 - [No.] 
 - 評估 🌲 0718 週日 g0v 黑客松暫定，也考慮 0717+0718 非台北的地區，跑咖松
+- [No.] 0708 週四晚上 Functional Thursday
+- [No.]
+- [No.] 0610 週四晚上 Functional Thursday
 - [No.] 
 - [No.] 🌲 0523 週日上下午 g0v 黑客松，g0v 台北社群空間
 - ⚠️ 0522 週六下午晚上 g0v 黑客松場地佈置
 - 評估 0522 週六下午 公民科技小聚評估中，基隆港區
 - [No.]
+- [No.] 0513 週四晚上 Functional Thursday
+- [No.]
+- [No.] 0408 週四晚上 Functional Thursday
+- [No.]
+- [No.] 0311 週四晚上 Functional Thursday
 - 🌲 0307 週日上下午 g0v 嘉南羊年黑客松，臺南好想工作室，歡迎來揪台北場地
 - 🌲 0306 週六上下午 g0v 嘉南羊年黑客松，嘉義謐巷空間，歡迎來揪台北場地
 - [No.] 
