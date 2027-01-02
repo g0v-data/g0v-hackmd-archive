@@ -77,6 +77,13 @@ https://linktr.ee/g0vjothon
 
 ---
 
+1/14 週四晚上 Functional Thursday ▶︎ 主題：牙籤序列的對稱性與 Tree Fold Fusion
+- 牙籤序列是一個簡單的二維序列，重複的將「牙籤」排列於空缺處。這樣簡單的規則卻能產生複雜的碎形結構。這次分享將介紹用樹和 fold fusion 證明牙籤序列的對稱性質。
+- ▶︎ 分享者：陳茗祐，中正資工系四年級，正在探索 functional programming 的相關理論和運用。
+- https://luma.com/user/usr-qe358TgCHsTQZ1K?hosting=evt-g1o8cB7RqZ1KkHl
+
+---
+
 1/16 週六下午 立法院會議逐字稿工作坊
 - 這堂課是【免費】，主要給「做倡議，需要看議事轉播」的工作者，透過面對面的方式，示範使用新工具–立法院會議逐字稿（lymeet）輸入關鍵字就能找到發言段落和立委/官員攻防的精彩畫面。
 - 報名表單：https://forms.gle/VQqpPjCYq9iv3v5v6
