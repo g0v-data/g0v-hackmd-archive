@@ -426,7 +426,8 @@ Photo 各個現場的相簿 https://photos.app.goo.gl/hW4M5VQBAUVhQPyC9
         - here work&coffee 台電大樓店
         - 24 小時古著店
         - here 浦城街附近
-    - 青田街
+    - 永康街青田街
+        - 月半咖啡
         - 貳月咖啡 https://maps.app.goo.gl/ghm1yNanDru2Rnww5
     - 景美萬隆
         - 山中客廳 https://www.facebook.com/share/p/1Ew6zU7BWZ/

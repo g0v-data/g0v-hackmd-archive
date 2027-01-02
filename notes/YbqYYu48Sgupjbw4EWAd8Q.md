@@ -40,6 +40,8 @@ tags: GIS
 - 街道鋪面清洗，尚能清除燒痕 https://www.facebook.com/liqingl3/posts/5669513776397904?comment_id=5726986753983939&reply_comment_id=5727007420648539&notif_id=1644146241419946&notif_t=comment_mention&ref=notif
 
 ## 替代方案與對策
+- 紐約街谷紙片灑出
+    - https://youtube.com/shorts/XXtJ3rORxmM
 - 懸空吊掛方式燃放，減少造成公共鋪面污痕
 - 發想：放一個墊子在鞭炮下方，避免公共鋪面產生污痕
     - 墊子所蒐集的相關灰燼碎屑，作為垃圾丟棄至焚化爐，避免流入自然水體
